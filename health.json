@@ -4,10 +4,10 @@
    "fails": 0,
    "last_error": "run की canary-जाँच में बिगाड़ी नक़ल नहीं पकड़ी",
    "last_error_at": "2026-11-24T00:50:34Z",
-   "last_ok": "2026-11-29T00:31:11Z",
-   "output_tokens": 1595,
-   "requests": 1,
-   "window": "2026-11-28"
+   "last_ok": "2026-11-30T00:50:37Z",
+   "output_tokens": 3966,
+   "requests": 5,
+   "window": "2026-11-29"
   },
   "google_ai_studio:gemma-4-31b-it": {
    "fails": 0,
@@ -20,10 +20,10 @@
    "fails": 0,
    "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4035, Requested 4534. Please try again in 4.2",
    "last_error_at": "2026-11-24T00:50:34Z",
-   "last_ok": "2026-11-29T00:31:11Z",
-   "output_tokens": 26833,
+   "last_ok": "2026-11-30T00:50:37Z",
+   "output_tokens": 27578,
    "requests": 29,
-   "window": "2026-11-29"
+   "window": "2026-11-30"
   },
   "groq:qwen/qwen3.8-27b": {
    "fails": 0,
@@ -36,39 +36,41 @@
    "fails": 0,
    "last_error": "दिन का हमारा हिस्सा पूरा",
    "last_error_at": "2026-11-18T09:40:37Z",
-   "last_ok": "2026-11-29T00:31:11Z",
-   "output_tokens": 54974,
-   "requests": 5,
-   "window": "2026-11-29"
+   "last_ok": "2026-11-30T00:50:37Z",
+   "output_tokens": 96282,
+   "requests": 7,
+   "window": "2026-11-30"
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "fails": 0,
    "last_error": "दिन का हमारा हिस्सा पूरा",
    "last_error_at": "2026-11-18T09:40:37Z",
    "last_ok": "2026-11-29T00:31:11Z",
-   "output_tokens": 1947,
-   "requests": 1,
-   "window": "2026-11-29"
+   "output_tokens": 38000,
+   "requests": 2,
+   "window": "2026-11-30"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "fails": 0,
+   "cooldown_until": "2026-11-30T01:00:37Z",
+   "fails": 1,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-11-28T00:39:33Z",
+   "last_error_at": "2026-11-30T00:50:37Z",
    "last_ok": "2026-11-29T00:31:11Z",
-   "output_tokens": 8601,
-   "requests": 1,
-   "window": "2026-11-29"
+   "output_tokens": 11548,
+   "reason": "rate_limited",
+   "requests": 6,
+   "window": "2026-11-30"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-11-29T00:41:11Z",
-   "fails": 4,
+   "cooldown_until": "2026-11-30T01:00:37Z",
+   "fails": 5,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-11-29T00:31:11Z",
+   "last_error_at": "2026-11-30T00:50:37Z",
    "last_ok": "2026-11-25T01:11:11Z",
-   "output_tokens": 0,
+   "output_tokens": 5360,
    "reason": "rate_limited",
-   "requests": 5,
-   "window": "2026-11-29"
+   "requests": 6,
+   "window": "2026-11-30"
   },
   "ovh:Qwen3.8-27B": {
    "fails": 0,
@@ -78,43 +80,43 @@
    "window": "2026-11-17"
   },
   "ovh:gpt-oss-120b": {
-   "cooldown_until": "2026-11-29T00:41:11Z",
-   "fails": 3,
+   "cooldown_until": "2026-11-30T01:00:37Z",
+   "fails": 4,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-11-29T00:31:11Z",
+   "last_error_at": "2026-11-30T00:50:37Z",
    "last_ok": "2026-11-25T01:11:11Z",
-   "output_tokens": 0,
+   "output_tokens": 2738,
    "reason": "rate_limited",
-   "requests": 5,
-   "window": "2026-11-29"
+   "requests": 6,
+   "window": "2026-11-30"
   }
  },
  "providers": {
   "google_ai_studio": {
-   "output_tokens": 1595,
-   "requests": 1,
-   "window": "2026-11-28"
+   "output_tokens": 3966,
+   "requests": 5,
+   "window": "2026-11-29"
   },
   "groq": {
-   "output_tokens": 26833,
+   "output_tokens": 27578,
    "requests": 29,
-   "window": "2026-11-29"
+   "window": "2026-11-30"
   },
   "openrouter": {
    "exhausted_until": "2026-11-18T00:05:00Z",
-   "output_tokens": 56921,
-   "reported_at": "2026-11-29T00:03:06Z",
+   "output_tokens": 134282,
+   "reported_at": "2026-11-30T00:01:38Z",
    "reported_used": 0,
-   "reported_window": "2026-11-29",
-   "requests": 6,
-   "window": "2026-11-29"
+   "reported_window": "2026-11-30",
+   "requests": 9,
+   "window": "2026-11-30"
   },
   "ovh": {
-   "output_tokens": 8601,
-   "requests": 11,
-   "window": "2026-11-29"
+   "output_tokens": 19646,
+   "requests": 18,
+   "window": "2026-11-30"
   }
  },
- "updated_at": "2026-11-29T00:31:11Z",
+ "updated_at": "2026-11-30T00:50:37Z",
  "version": 1
 }
