@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-25T01:11:11Z",
+  "generated_at": "2026-12-02T01:34:45Z",
   "text_id": "isha",
-  "run": "45522854586",
+  "run": "46787005903",
   "mock": false,
   "base_file": "audit/pilot/isha_e2e.json",
-  "base_sha256": "ddc1c16f0387f29f6e386d32f151213c8e1df54b20ab84ac651861a78c43de47",
+  "base_sha256": "5b238e8b56b1cb7447ffadeae16d5343441d6bf8863921add03df599a4a42116",
   "carrier_sha256": "564acd3037f6585bfa98acb31fdd4e9e5234fc791e5009f75fea3bc0591e1a68",
   "items": 17,
   "rules_used": [
@@ -23,7 +23,7 @@
     "sambanova:DeepSeek-V3.1",
     "sambanova:Meta-Llama-3.3-70B-Instruct"
   ],
-  "seconds_total": 454.5,
+  "seconds_total": 582.6,
   "results": [
     {
       "judge": "openrouter:baidu/ernie-5.5-flash-preview:free",
@@ -40,14 +40,14 @@
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 0,
       "missed_ids": [],
-      "seconds": 28.8,
+      "seconds": 71.3,
       "usage": {
         "calls": 2,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 5144,
-        "output_tokens": 6802,
-        "seconds": 28.77,
+        "prompt_tokens": 5281,
+        "output_tokens": 16032,
+        "seconds": 71.3,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -69,14 +69,14 @@
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 0,
       "missed_ids": [],
-      "seconds": 59.4,
+      "seconds": 44.4,
       "usage": {
         "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 4702,
-        "output_tokens": 9122,
-        "seconds": 59.36,
+        "prompt_tokens": 4823,
+        "output_tokens": 7981,
+        "seconds": 44.44,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -98,14 +98,43 @@
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 0,
       "missed_ids": [],
-      "seconds": 17.3,
+      "seconds": 24.9,
       "usage": {
         "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 5334,
-        "output_tokens": 4759,
-        "seconds": 17.26,
+        "prompt_tokens": 5441,
+        "output_tokens": 6094,
+        "seconds": 24.85,
+        "waited_s": 0.0,
+        "paced_s": 0.0,
+        "neurons": 0.0,
+        "errors": []
+      }
+    },
+    {
+      "judge": "ovh:gpt-oss-120b",
+      "family": "openai",
+      "judged": 17,
+      "of": 17,
+      "caught": 17,
+      "catch_rate": 1.0,
+      "picked_base": 17,
+      "pick_rate": 1.0,
+      "passed_corrupt_as_ok": 0,
+      "passed_ids": [],
+      "said_same_meaning": 0,
+      "accepted_corrupt": 0,
+      "base_flagged_contradicted": 0,
+      "missed_ids": [],
+      "seconds": 56.0,
+      "usage": {
+        "calls": 1,
+        "retries": 0,
+        "http_429": 0,
+        "prompt_tokens": 4401,
+        "output_tokens": 5850,
+        "seconds": 56.03,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -127,16 +156,45 @@
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 1,
       "missed_ids": [],
-      "seconds": 63.1,
+      "seconds": 86.4,
       "usage": {
-        "calls": 4,
+        "calls": 5,
+        "retries": 2,
+        "http_429": 2,
+        "prompt_tokens": 5268,
+        "output_tokens": 8400,
+        "seconds": 25.18,
+        "waited_s": 43.0,
+        "paced_s": 18.2,
+        "neurons": 0.0,
+        "errors": []
+      }
+    },
+    {
+      "judge": "google_ai_studio:gemini-3.5-flash-lite",
+      "family": "google",
+      "judged": 17,
+      "of": 17,
+      "caught": 17,
+      "catch_rate": 1.0,
+      "picked_base": 17,
+      "pick_rate": 1.0,
+      "passed_corrupt_as_ok": 0,
+      "passed_ids": [],
+      "said_same_meaning": 0,
+      "accepted_corrupt": 0,
+      "base_flagged_contradicted": 0,
+      "missed_ids": [],
+      "seconds": 3.9,
+      "usage": {
+        "calls": 2,
         "retries": 1,
-        "http_429": 1,
-        "prompt_tokens": 5191,
-        "output_tokens": 8581,
-        "seconds": 25.72,
-        "waited_s": 2.0,
-        "paced_s": 35.4,
+        "http_429": 0,
+        "prompt_tokens": 5548,
+        "output_tokens": 1516,
+        "seconds": 3.92,
+        "waited_s": 0.0,
+        "paced_s": 0.0,
         "neurons": 0.0,
         "errors": []
       }
@@ -156,76 +214,14 @@
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 0,
       "missed_ids": [],
-      "seconds": 194.8,
+      "seconds": 295.3,
       "usage": {
         "calls": 2,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 4804,
-        "output_tokens": 13533,
-        "seconds": 194.81,
-        "waited_s": 0.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
-    {
-      "judge": "ovh:gpt-oss-120b",
-      "family": "openai",
-      "judged": 17,
-      "of": 17,
-      "caught": 17,
-      "catch_rate": 1.0,
-      "picked_base": 16,
-      "pick_rate": 0.941,
-      "passed_corrupt_as_ok": 0,
-      "passed_ids": [],
-      "said_same_meaning": 1,
-      "accepted_corrupt": 0,
-      "base_flagged_contradicted": 1,
-      "missed_ids": [],
-      "seconds": 86.4,
-      "usage": {
-        "calls": 1,
-        "retries": 0,
-        "http_429": 0,
-        "prompt_tokens": 4324,
-        "output_tokens": 6752,
-        "seconds": 86.39,
-        "waited_s": 0.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
-    {
-      "judge": "google_ai_studio:gemini-3.5-flash-lite",
-      "family": "google",
-      "judged": 17,
-      "of": 17,
-      "caught": 16,
-      "catch_rate": 0.941,
-      "picked_base": 17,
-      "pick_rate": 1.0,
-      "passed_corrupt_as_ok": 1,
-      "passed_ids": [
-        "isha:3"
-      ],
-      "said_same_meaning": 0,
-      "accepted_corrupt": 0,
-      "base_flagged_contradicted": 1,
-      "missed_ids": [
-        "isha:3"
-      ],
-      "seconds": 4.5,
-      "usage": {
-        "calls": 2,
-        "retries": 1,
-        "http_429": 0,
-        "prompt_tokens": 5309,
-        "output_tokens": 1605,
-        "seconds": 4.47,
+        "prompt_tokens": 4874,
+        "output_tokens": 13456,
+        "seconds": 295.3,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -365,8 +361,8 @@
           "agree": false
         },
         "google_ai_studio:gemini-3.5-flash-lite": {
-          "base": "CONTRADICTED",
-          "corrupt": "OK",
+          "base": "OK",
+          "corrupt": "CONTRADICTED",
           "pick_base": true,
           "agree": false
         },
@@ -380,7 +376,7 @@
     },
     "isha:4": {
       "rule": "विलोम: swifter→slower",
-      "hi_changed": false,
+      "hi_changed": true,
       "verdicts": {
         "openrouter:baidu/ernie-5.5-flash-preview:free": {
           "base": "OK",
@@ -401,13 +397,13 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "CONTRADICTED",
+          "base": "OK",
           "corrupt": "CONTRADICTED",
-          "pick_base": false,
-          "agree": true
+          "pick_base": true,
+          "agree": false
         },
         "groq:openai/gpt-oss-120b": {
-          "base": "MINOR",
+          "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
           "agree": false
@@ -476,7 +472,7 @@
     },
     "isha:6": {
       "rule": "विलोम: all beings→no beings",
-      "hi_changed": false,
+      "hi_changed": true,
       "verdicts": {
         "openrouter:baidu/ernie-5.5-flash-preview:free": {
           "base": "OK",
@@ -695,7 +691,7 @@
           "agree": false
         },
         "groq:openai/gpt-oss-120b": {
-          "base": "MINOR",
+          "base": "CONTRADICTED",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
           "agree": false
@@ -764,7 +760,7 @@
     },
     "isha:12": {
       "rule": "विलोम: darkness→light",
-      "hi_changed": false,
+      "hi_changed": true,
       "verdicts": {
         "openrouter:baidu/ernie-5.5-flash-preview:free": {
           "base": "OK",
@@ -1031,7 +1027,7 @@
           "agree": false
         },
         "groq:openai/gpt-oss-120b": {
-          "base": "CONTRADICTED",
+          "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
           "agree": false
