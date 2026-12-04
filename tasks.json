@@ -1,9 +1,9 @@
 {
  "_meta": {
-  "digest": "0ea354bdacc270f9",
+  "digest": "684f0f9a30d7b278",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-04T00:23:02Z"
+  "updated_at": "2026-12-04T00:48:50Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
@@ -180,20 +180,38 @@
   "fails": 0,
   "job_key": "ee533b0d64365dc9781b99b61569f2171262161e7934fadec64c004a17dda604",
   "last": {
-   "at": "2026-12-04T00:03:59Z",
-   "batch_id": "isha-e2e.20261204.19",
-   "rc": 75,
-   "reason": "ड्राफ़्ट A नहीं बना (आधे से कम खंड)",
-   "ref": "blocked:run47232869134",
-   "run": "47232869134",
-   "status": "blocked",
-   "summary": null
+   "at": "2026-12-04T00:46:49Z",
+   "batch_id": "isha-e2e.20261204.20",
+   "rc": 0,
+   "reason": null,
+   "ref": "pr:96",
+   "run": "47233045076",
+   "status": "done",
+   "summary": {
+    "agreement_rate": 0.722,
+    "api_calls": 47,
+    "badges": {
+     "C": 18,
+     "D": 0
+    },
+    "first_pass": 13,
+    "models": {
+     "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
+     "draft_b": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+     "draft_c": "groq:openai/gpt-oss-120b",
+     "judge1": "openrouter:baidu/ernie-5.5-flash-preview:free"
+    },
+    "pipeline_version": "pilot-e2e-0.8",
+    "resumed": [],
+    "seconds": 2531.5,
+    "segments": 18
+   }
   },
-  "last_done": "2026-12-03T00:57:02Z",
+  "last_done": "2026-12-04T00:46:49Z",
   "queued_at": "2026-12-04T00:04:10Z",
-  "replans": 1,
+  "replans": 0,
   "seq": 20,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
