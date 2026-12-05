@@ -1,9 +1,9 @@
 {
  "_meta": {
-  "digest": "bf23414148644016",
+  "digest": "67c25baf8931af53",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-05T00:41:37Z"
+  "updated_at": "2026-12-05T00:47:53Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
@@ -180,38 +180,38 @@
   "fails": 0,
   "job_key": "97db712def3ba0e5a95ba4fe91dd209a069d72252d282d1a4f3bdafd1266f6a7",
   "last": {
-   "at": "2026-12-04T00:46:49Z",
-   "batch_id": "isha-e2e.20261204.20",
+   "at": "2026-12-05T00:47:36Z",
+   "batch_id": "isha-e2e.20261205.21",
    "rc": 0,
    "reason": null,
-   "ref": "pr:96",
-   "run": "47233045076",
+   "ref": "pr:97",
+   "run": "47451276667",
    "status": "done",
    "summary": {
     "agreement_rate": 0.722,
-    "api_calls": 47,
+    "api_calls": 45,
     "badges": {
-     "C": 18,
-     "D": 0
+     "C": 16,
+     "D": 2
     },
     "first_pass": 13,
     "models": {
-     "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
-     "draft_b": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-     "draft_c": "groq:openai/gpt-oss-120b",
+     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+     "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
+     "draft_c": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
      "judge1": "openrouter:baidu/ernie-5.5-flash-preview:free"
     },
     "pipeline_version": "pilot-e2e-0.8",
     "resumed": [],
-    "seconds": 2531.5,
+    "seconds": 2753.9,
     "segments": 18
    }
   },
-  "last_done": "2026-12-04T00:46:49Z",
+  "last_done": "2026-12-05T00:47:36Z",
   "queued_at": "2026-12-05T00:01:26Z",
   "replans": 0,
   "seq": 21,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
