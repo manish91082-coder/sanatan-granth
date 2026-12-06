@@ -1,9 +1,9 @@
 {
  "_meta": {
-  "digest": "88ebd496b8094a19",
+  "digest": "6ff10c1995b3f95b",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-06T00:45:01Z"
+  "updated_at": "2026-12-06T01:05:06Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
