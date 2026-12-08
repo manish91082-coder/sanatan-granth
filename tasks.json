@@ -1,9 +1,10 @@
 {
  "_meta": {
-  "digest": "c9c40bba62996c61",
+  "alert_sha": "4d0efbf8e9ffe856",
+  "digest": "b4fe04a5990763ac",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-08T00:41:55Z"
+  "updated_at": "2026-12-08T00:53:22Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
@@ -180,16 +181,16 @@
   "fails": 0,
   "job_key": "c28a9f6ed838910e275901b12776a16db4df26807df5c472cfc5b537e8d35c95",
   "last": {
-   "at": "2026-12-07T00:45:35Z",
-   "batch_id": "isha-e2e.20261207.23",
+   "at": "2026-12-08T00:53:08Z",
+   "batch_id": "isha-e2e.20261208.24",
    "rc": 0,
    "reason": null,
-   "ref": "pr:99",
-   "run": "47719850532",
+   "ref": "pr:100",
+   "run": "47949963158",
    "status": "done",
    "summary": {
     "agreement_rate": 0.778,
-    "api_calls": 42,
+    "api_calls": 58,
     "badges": {
      "C": 14,
      "D": 4
@@ -199,19 +200,19 @@
      "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
      "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
      "draft_c": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-     "judge1": "openrouter:baidu/ernie-5.5-flash-preview:free"
+     "judge1": "groq:openai/gpt-oss-120b"
     },
     "pipeline_version": "pilot-e2e-0.8",
     "resumed": [],
-    "seconds": 2519.5,
+    "seconds": 3058.9,
     "segments": 18
    }
   },
-  "last_done": "2026-12-07T00:45:35Z",
+  "last_done": "2026-12-08T00:53:08Z",
   "queued_at": "2026-12-08T00:01:50Z",
   "replans": 0,
   "seq": 24,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
