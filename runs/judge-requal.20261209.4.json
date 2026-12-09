@@ -1,0 +1,57 @@
+{
+ "at": "2026-12-09T01:50:24Z",
+ "batch_id": "judge-requal.20261209.4",
+ "rc": 0,
+ "ref": "run:48206862352",
+ "run": "48206862352",
+ "status": "done",
+ "step": "judge_test",
+ "summary": {
+  "items": 15,
+  "judges": [
+   {
+    "catch_rate": 1.0,
+    "judge": "ovh:Qwen3.5-397B-A17B",
+    "judged": 15,
+    "verdict": "सीमा के ऊपर"
+   },
+   {
+    "catch_rate": 1.0,
+    "judge": "ovh:DeepSeek-V4.1-Flash-1017",
+    "judged": 15,
+    "verdict": "सीमा के ऊपर"
+   },
+   {
+    "catch_rate": 1.0,
+    "judge": "ovh:gpt-oss-120b",
+    "judged": 15,
+    "verdict": "सीमा के ऊपर"
+   },
+   {
+    "catch_rate": 1.0,
+    "judge": "groq:openai/gpt-oss-120b",
+    "judged": 15,
+    "verdict": "सीमा के ऊपर"
+   },
+   {
+    "catch_rate": 1.0,
+    "judge": "google_ai_studio:gemini-3.5-flash-lite",
+    "judged": 15,
+    "verdict": "सीमा के ऊपर"
+   },
+   {
+    "catch_rate": 1.0,
+    "judge": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "judged": 15,
+    "verdict": "सीमा के ऊपर"
+   },
+   {
+    "judge": "openrouter:baidu/ernie-5.5-flash-preview:free",
+    "judged": 0,
+    "verdict": "फ़ैसला नहीं (कम उत्तर)"
+   }
+  ]
+ },
+ "task": "judge-requal",
+ "text_id": "isha"
+}
