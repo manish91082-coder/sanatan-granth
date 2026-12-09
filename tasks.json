@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "d31e675a4d81f258",
+  "digest": "f413e2caa06bfc23",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-09T01:40:39Z"
+  "updated_at": "2026-12-09T01:50:38Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
@@ -221,66 +221,65 @@
   "fails": 0,
   "job_key": "c73cdafbdd908dad921225e0a90fe9617fcd04ab9e7d5df56f226a80f98569c5",
   "last": {
-   "at": "2026-12-02T01:34:51Z",
-   "batch_id": "judge-requal.20261202.3",
+   "at": "2026-12-09T01:50:24Z",
+   "batch_id": "judge-requal.20261209.4",
    "rc": 0,
    "reason": null,
-   "ref": "run:46787005903",
-   "run": "46787005903",
+   "ref": "run:48206862352",
+   "run": "48206862352",
    "status": "done",
    "summary": {
-    "items": 17,
+    "items": 15,
     "judges": [
      {
       "catch_rate": 1.0,
-      "judge": "openrouter:baidu/ernie-5.5-flash-preview:free",
-      "judged": 17,
-      "verdict": "सीमा के ऊपर"
-     },
-     {
-      "catch_rate": 1.0,
       "judge": "ovh:Qwen3.5-397B-A17B",
-      "judged": 17,
+      "judged": 15,
       "verdict": "सीमा के ऊपर"
      },
      {
       "catch_rate": 1.0,
       "judge": "ovh:DeepSeek-V4.1-Flash-1017",
-      "judged": 17,
+      "judged": 15,
       "verdict": "सीमा के ऊपर"
      },
      {
       "catch_rate": 1.0,
       "judge": "ovh:gpt-oss-120b",
-      "judged": 17,
+      "judged": 15,
       "verdict": "सीमा के ऊपर"
      },
      {
       "catch_rate": 1.0,
       "judge": "groq:openai/gpt-oss-120b",
-      "judged": 17,
+      "judged": 15,
       "verdict": "सीमा के ऊपर"
      },
      {
       "catch_rate": 1.0,
       "judge": "google_ai_studio:gemini-3.5-flash-lite",
-      "judged": 17,
+      "judged": 15,
       "verdict": "सीमा के ऊपर"
      },
      {
       "catch_rate": 1.0,
       "judge": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "judged": 17,
+      "judged": 15,
       "verdict": "सीमा के ऊपर"
+     },
+     {
+      "judge": "openrouter:baidu/ernie-5.5-flash-preview:free",
+      "judged": 0,
+      "verdict": "फ़ैसला नहीं (कम उत्तर)"
      }
     ]
    }
   },
-  "last_done": "2026-12-02T01:34:51Z",
+  "last_done": "2026-12-09T01:50:24Z",
   "queued_at": "2026-12-09T01:40:39Z",
   "replans": 0,
   "seq": 4,
-  "status": "queued",
+  "status": "done",
   "step": "judge_test"
  }
 }
