@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "afe36dbdd8e7dbf1",
+  "digest": "d0ea4ccc62459be0",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-11T00:03:33Z"
+  "updated_at": "2026-12-11T00:23:33Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
