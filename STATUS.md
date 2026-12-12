@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 12 Dec 2026 06:20 IST (2026-12-12T00:50:31Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 12 Dec 2026 06:32 IST (2026-12-12T01:02:36Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -21,19 +21,15 @@
 |---|---|---|---|---|---|
 | `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | चल सकता है | 5 / 300 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 4 / 40 |
-| `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | रुका: gone → 12 Dec 06:24 IST | 0 / 40 |
+| `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | चल सकता है | 0 / 40 |
 | `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 60 / 800 |
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 0 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 0 / 2000 |
-| `gpt-oss-120b` | ovh | openai | जज | रुका: rate_limited → 12 Dec 06:30 IST | 6 / 400 |
-| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | रुका: rate_limited → 12 Dec 06:30 IST | 6 / 400 |
-| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | रुका: rate_limited → 12 Dec 06:30 IST | 6 / 400 |
+| `gpt-oss-120b` | ovh | openai | जज | चल सकता है | 6 / 400 |
+| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | चल सकता है | 6 / 400 |
+| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | चल सकता है | 6 / 400 |
 | `Qwen3.8-27B` | ovh | alibaba-qwen | कोई नहीं | चल सकता है | 0 / 400 |
 | `DeepSeek-V3.1` | sambanova | deepseek | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
 | `Meta-Llama-3.3-70B-Instruct` | sambanova | meta | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
 
 OpenRouter ने बताया: खाते के आज के मुफ़्त अनुरोध 4 (मालिक की दूसरी keys समेत)।
-
-## ध्यान चाहिए
-
-- मॉडल `openrouter:baidu/ernie-5.5-flash-preview:free` पर `gone`: key या मॉडल की उपलब्धता देखनी होगी
