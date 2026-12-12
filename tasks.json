@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "2290974a4a49a9ec",
+  "digest": "1a11c5dec4fa607e",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-12T00:42:40Z"
+  "updated_at": "2026-12-12T00:50:31Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
@@ -181,21 +181,21 @@
   "fails": 0,
   "job_key": "d9e29f3381c0de72e54e63ba731f3b044adf86f1cff980e3a1fd531361ab69bb",
   "last": {
-   "at": "2026-12-11T00:54:27Z",
-   "batch_id": "isha-e2e.20261211.27",
+   "at": "2026-12-12T00:50:15Z",
+   "batch_id": "isha-e2e.20261212.28",
    "rc": 0,
    "reason": null,
-   "ref": "pr:105",
-   "run": "48678119211",
+   "ref": "pr:106",
+   "run": "48902728838",
    "status": "done",
    "summary": {
-    "agreement_rate": 0.611,
-    "api_calls": 68,
+    "agreement_rate": 0.722,
+    "api_calls": 71,
     "badges": {
-     "C": 16,
-     "D": 2
+     "C": 15,
+     "D": 3
     },
-    "first_pass": 11,
+    "first_pass": 13,
     "models": {
      "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
      "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
@@ -204,15 +204,15 @@
     },
     "pipeline_version": "pilot-e2e-0.8",
     "resumed": [],
-    "seconds": 3035.0,
+    "seconds": 2847.6,
     "segments": 18
    }
   },
-  "last_done": "2026-12-11T00:54:27Z",
+  "last_done": "2026-12-12T00:50:15Z",
   "queued_at": "2026-12-12T00:02:30Z",
   "replans": 0,
   "seq": 28,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
