@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-17T00:48:07Z",
+ "batch_id": "isha-e2e.20261217.34",
+ "rc": 0,
+ "ref": "pr:112",
+ "run": "49938919213",
+ "status": "done",
+ "step": "pilot_e2e",
+ "summary": {
+  "agreement_rate": 0.611,
+  "api_calls": 59,
+  "badges": {
+   "C": 13,
+   "D": 5
+  },
+  "first_pass": 11,
+  "models": {
+   "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+   "draft_b": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "draft_c": "groq:openai/gpt-oss-120b",
+   "judge1": "groq:openai/gpt-oss-120b"
+  },
+  "pipeline_version": "pilot-e2e-0.8",
+  "resumed": [
+   "draft_a"
+  ],
+  "seconds": 2180.9,
+  "segments": 18
+ },
+ "task": "isha-e2e",
+ "text_id": "isha"
+}
