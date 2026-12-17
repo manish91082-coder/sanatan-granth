@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "7b4a3ca3696e8f32",
+  "digest": "8c2ab6e811856261",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-17T00:02:23Z"
+  "updated_at": "2026-12-17T00:11:28Z"
  },
  "gita-1-2-e2e": {
   "enabled": false,
@@ -176,42 +176,24 @@
   "step": "pilot_e2e"
  },
  "isha-e2e": {
-  "batch_id": "isha-e2e.20261217.33",
+  "batch_id": "isha-e2e.20261217.34",
   "enabled": true,
   "fails": 0,
-  "job_key": "b0f2ee39b36d116af60a92d0cb711766f1ad48d23e22ca3a89ad4f014b2f9fb3",
+  "job_key": "61309c7b9212ef16574bdc10ac4f963994b7dca6afd45538c598e07befb9cee7",
   "last": {
-   "at": "2026-12-16T00:56:00Z",
-   "batch_id": "isha-e2e.20261216.32",
-   "rc": 0,
-   "reason": null,
-   "ref": "pr:110",
-   "run": "49679689737",
-   "status": "done",
-   "summary": {
-    "agreement_rate": 0.778,
-    "api_calls": 60,
-    "badges": {
-     "C": 16,
-     "D": 2
-    },
-    "first_pass": 14,
-    "models": {
-     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
-     "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
-     "draft_c": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-     "judge1": "groq:openai/gpt-oss-120b"
-    },
-    "pipeline_version": "pilot-e2e-0.8",
-    "resumed": [],
-    "seconds": 3157.8,
-    "segments": 18
-   }
+   "at": "2026-12-17T00:11:13Z",
+   "batch_id": "isha-e2e.20261217.33",
+   "rc": 75,
+   "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
+   "ref": "blocked:run49937415135",
+   "run": "49937415135",
+   "status": "blocked",
+   "summary": null
   },
   "last_done": "2026-12-16T00:56:00Z",
-  "queued_at": "2026-12-17T00:02:23Z",
-  "replans": 0,
-  "seq": 33,
+  "queued_at": "2026-12-17T00:11:28Z",
+  "replans": 1,
+  "seq": 34,
   "status": "queued",
   "step": "pilot_e2e"
  },
