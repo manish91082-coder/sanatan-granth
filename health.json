@@ -55,25 +55,25 @@
    "window": "2026-12-18"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "cooldown_until": "2026-12-18T21:09:44Z",
-   "fails": 3,
+   "cooldown_until": "2026-12-18T22:58:51Z",
+   "fails": 4,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-18T20:59:44Z",
+   "last_error_at": "2026-12-18T22:48:51Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 13970,
+   "output_tokens": 15557,
    "reason": "rate_limited",
-   "requests": 11,
+   "requests": 22,
    "window": "2026-12-18"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-12-18T21:09:44Z",
-   "fails": 3,
+   "cooldown_until": "2026-12-18T22:58:51Z",
+   "fails": 4,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-18T20:59:44Z",
+   "last_error_at": "2026-12-18T22:48:51Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 5909,
+   "output_tokens": 11524,
    "reason": "rate_limited",
-   "requests": 11,
+   "requests": 22,
    "window": "2026-12-18"
   },
   "ovh:Qwen3.8-27B": {
@@ -84,14 +84,14 @@
    "window": "2026-11-17"
   },
   "ovh:gpt-oss-120b": {
-   "cooldown_until": "2026-12-18T21:09:44Z",
-   "fails": 3,
+   "cooldown_until": "2026-12-18T22:58:51Z",
+   "fails": 4,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-18T20:59:44Z",
+   "last_error_at": "2026-12-18T22:48:51Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 1948,
+   "output_tokens": 4602,
    "reason": "rate_limited",
-   "requests": 11,
+   "requests": 22,
    "window": "2026-12-18"
   }
  },
@@ -109,18 +109,18 @@
   "openrouter": {
    "exhausted_until": "2026-11-18T00:05:00Z",
    "output_tokens": 207082,
-   "reported_at": "2026-12-18T21:00:10Z",
-   "reported_used": 9,
+   "reported_at": "2026-12-18T22:01:36Z",
+   "reported_used": 26,
    "reported_window": "2026-12-18",
    "requests": 27,
    "window": "2026-12-18"
   },
   "ovh": {
-   "output_tokens": 21827,
-   "requests": 33,
+   "output_tokens": 31683,
+   "requests": 66,
    "window": "2026-12-18"
   }
  },
- "updated_at": "2026-12-18T22:01:12Z",
+ "updated_at": "2026-12-18T22:48:51Z",
  "version": 1
 }
