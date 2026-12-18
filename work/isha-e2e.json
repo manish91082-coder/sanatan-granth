@@ -1,0 +1,91 @@
+{
+  "key": {
+    "text": "isha",
+    "chapters": [
+      "1"
+    ],
+    "pipeline_version": "pilot-e2e-0.8",
+    "source_sha256": "564acd3037f6585bfa98acb31fdd4e9e5234fc791e5009f75fea3bc0591e1a68",
+    "mock": false
+  },
+  "stages": {
+    "draft_a": {
+      "model": "google_ai_studio:gemini-3.5-flash-lite",
+      "items": {
+        "isha:1": {
+          "en": "All this, whatever moves in this moving world, is enveloped by the Lord. By that renounced, enjoy. Do not covet the wealth of anyone.",
+          "hi": "इस जगत में जो कुछ भी गतिमान है, वह सब ईश्वर द्वारा आच्छादित है। उस त्यागे हुए द्वारा उपभोग करो। किसी के भी धन की लालसा मत करो।"
+        },
+        "isha:2": {
+          "en": "Doing works indeed here, one should wish to live a hundred years. Thus in you, not otherwise than this is there, work does not cling to man.",
+          "hi": "यहाँ कर्म करते हुए ही सौ वर्ष जीने की इच्छा करनी चाहिए। इस प्रकार तुममें (कर्म न लिपटने का) यही मार्ग है, इसके अलावा दूसरा नहीं है, जिससे कर्म मनुष्य में नहीं लिप्त होता।"
+        },
+        "isha:3": {
+          "en": "Sunless are those worlds, covered by blind darkness. To them go after death those people who are slayers of the self.",
+          "hi": "वे लोक असुरक्षित (सूर्यहीन) हैं और अन्धे अंधकार से आवृत हैं। जो लोग आत्मघाती हैं, वे मरने के पश्चात् उन्हीं को प्राप्त होते हैं।"
+        },
+        "isha:4": {
+          "en": "Unmoving, one, swifter than the mind. The gods did not reach it, as it ran before. Standing, it outstrips others running. In it, Matarisvan deposits the waters.",
+          "hi": "वह एक है, अचल है, मन से भी अधिक वेगवान है। देवगण इसे आगे चलते हुए नहीं पा सके। यह स्थिर रहता हुआ भी दौड़ने वाले अन्य सभी को पार कर जाता है। इसमें मातरिश्वा जल (जीवन-गति) स्थापित करता है।"
+        },
+        "isha:5": {
+          "en": "That moves, that does not move. That is far, that is near. That is inside of all this, and that is outside of all this.",
+          "hi": "वह चलता है, वह नहीं चलता है। वह दूर है, वह समीप है। वह इस सबके भीतर है, और वह इस सबके बाहर है।"
+        },
+        "isha:6": {
+          "en": "And he who sees all beings in the self itself, and the self in all beings, does not shrink away from it thereafter.",
+          "hi": "जो मनुष्य सभी भूतों को अपनी आत्मा में ही देखता है और सभी भूतों में अपनी आत्मा को देखता है, वह इसके कारण (किसी से भी) घृणा नहीं करता।"
+        },
+        "isha:7": {
+          "en": "In whom all beings have become the self for the knower, what delusion is there, what sorrow, for one who sees oneness?",
+          "hi": "जिस अवस्था में जानने वाले के लिए सभी भूत आत्मा ही बन जाते हैं, उस एकरूपता को देखने वाले के लिए वहाँ कौन सा मोह और कौन सा शोक है?"
+        },
+        "isha:8": {
+          "en": "He has permeated all: bright, bodiless, scarless, without sinews, pure, untouched by evil. The seer, the thinker, the all-pervading, the self-existent has duly allotted objects for eternal years.",
+          "hi": "वह सर्वव्यापक है: जो प्रकाशमय, शरीरहीन, क्षतरहित, स्नायुओं से रहित, शुद्ध और पाप से अप्रभावित है। कवि, मनीषी, सर्वोपरि और स्वयंभू ने शाश्वत वर्षों के लिए यथार्थ रूप से अर्थों (पदार्थों/कार्यों) का विधान किया है।"
+        },
+        "isha:9": {
+          "en": "Into blind darkness enter those who worship unknowledge. Into greater darkness than that, as it were, go those who are devoted to knowledge.",
+          "hi": "वे अंधे अंधकार में प्रवेश करते हैं जो अविद्या (कर्म/अज्ञान) की उपासना करते हैं। जो लोग विद्या (ज्ञान) में रत हैं, वे मानो उससे भी अधिक अंधकार में प्रवेश करते हैं।"
+        },
+        "isha:10": {
+          "en": "Different, they say, is obtained by knowledge; different, they say, is obtained by unknowledge. Thus we have heard from the wise who have explained that to us.",
+          "hi": "विद्या से कुछ और ही फल प्राप्त होता है—ऐसा कहते हैं, और अविद्या से कुछ और ही प्राप्त होता है—ऐसा कहते हैं। ऐसा हमने उन धीर पुरुषों से सुना है जिन्होंने हमारे लिए इसकी व्याख्या की थी।"
+        },
+        "isha:11": {
+          "en": "Knowledge and unknowledge—he who knows both these together, by unknowledge crossing over death, by knowledge attains the immortal.",
+          "hi": "विद्या और अविद्या—जो इन दोनों को एकसाथ जानता है, वह अविद्या से मृत्यु को पार करके विद्या से अमृतत्व को प्राप्त करता है।"
+        },
+        "isha:12": {
+          "en": "Into blind darkness enter those who worship non-becoming. Into greater darkness than that, as it were, go those who are devoted to becoming.",
+          "hi": "वे अंधे अंधकार में प्रवेश करते हैं जो असम्भूति (प्रकृति/विनाश) की उपासना करते हैं। जो लोग सम्भूति (उत्पत्ति) में रत हैं, वे मानो उससे भी अधिक अंधकार में प्रवेश करते हैं।"
+        },
+        "isha:13": {
+          "en": "Different, they say, is obtained from becoming; different, they say, is obtained from non-becoming. Thus we have heard from the wise who have explained that to us.",
+          "hi": "सम्भूति (उत्पत्ति) से कुछ और ही फल प्राप्त होता है—ऐसा कहते हैं, और असम्भूति से कुछ और ही प्राप्त होता है—ऐसा कहते हैं। ऐसा हमने उन धीर पुरुषों से सुना है जिन्होंने हमारे लिए इसकी व्याख्या की थी।"
+        },
+        "isha:14": {
+          "en": "Becoming and destruction—he who knows both these together, by destruction crossing over death, by becoming attains the immortal.",
+          "hi": "सम्भूति और विनाश (असंभूति)—जो इन दोनों को एकसाथ जानता है, वह विनाश से मृत्यु को पार करके सम्भूति से अमृतत्व को प्राप्त करता है।"
+        },
+        "isha:15": {
+          "en": "By a golden vessel, the face of truth is covered. That, do you, O Pusan, uncover, for the sight of the truth-Dharma.",
+          "hi": "सुवर्णमयी पात्र से सत्य का मुख ढँका हुआ है। हे पूषन् (पोषण करने वाले सूर्य)! सत्यधर्म को देखने के लिए तू उस आवरण को हटा दे।"
+        },
+        "isha:16": {
+          "en": "O Pusan, sole seer, Yama, Surya, son of Prajapati, scatter your rays, gather your light. That form of yours which is most auspicious, that I see. He who is that person, he am I.",
+          "hi": "हे पूषन्, एकमात्र ऋषि, यम, सूर्य, प्रजापति के पुत्र! अपनी किरणों को बिखेर, अपने तेज को समेट ले। तेरा जो सबसे कल्याणकारी रूप है, मैं उसे देखता हूँ। जो वह पुरुष है, वही मैं हूँ।"
+        },
+        "isha:17": {
+          "en": "Wind, breath, immortal, and now this body ends in ashes. Om. O mind, remember! Remember the deed! O mind, remember! Remember the deed!",
+          "hi": "वायु (प्राण) अमर है और अब यह शरीर अंत में भस्म है। ॐ। हे क्रतु (संकल्पवान मन)! स्मरण कर, किए गए कर्म को स्मरण कर। हे क्रतु! स्मरण कर, किए गए कर्म को स्मरण कर।"
+        },
+        "isha:18": {
+          "en": "O Agni, lead us by the good path to wealth, O god, knowing all the paths. Ward off from us the crooked sin. We offer to you the highest word of salutation.",
+          "hi": "हे अग्ने! सभी मार्गों को जानने वाले देव, हमें धन के लिए अच्छे मार्ग से ले चल। हमसे कुटिल पाप को दूर कर। हम तेरे लिए अनेक नमस्कारोक्तियों को अर्पित करते हैं।"
+        }
+      },
+      "saved_at": "2026-12-18T00:02:51Z"
+    }
+  }
+}
