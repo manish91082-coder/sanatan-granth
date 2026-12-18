@@ -1,0 +1,595 @@
+{
+  "key": {
+    "text": "gita",
+    "chapters": [
+      "1"
+    ],
+    "pipeline_version": "pilot-e2e-0.8",
+    "source_sha256": "ca0ace947df3f2e8d8d2a51a0cc95fcd4b32e9272759e41d6f736f435ef11669",
+    "mock": false
+  },
+  "stages": {
+    "draft_a": {
+      "model": "google_ai_studio:gemini-3.5-flash-lite",
+      "items": {
+        "gita:1.19": {
+          "en": "That sound, making the sky and the earth also resound tumultuously, tore the hearts of the sons of Dhritarashtra.",
+          "hi": "वह शब्द, आकाश और पृथ्वी को भी तुमुल रूप से प्रतिध्वनिित करता हुआ, धृतराष्ट्र के पुत्रों के हृदयों को विदीर्ण करने लगा।"
+        },
+        "gita:1.20": {
+          "en": "Then, seeing the sons of Dhritarashtra stationed, when the discharge of weapons was about to begin, the monkey-standard Pandava, having raised his bow...",
+          "hi": "तत्पश्चात्, धृतराष्ट्र के पुत्रों को व्यवस्थित देखकर, जब शस्त्रों का प्रहार प्रारम्भ होने वाला था, कपीध्वज पाण्डव ने धनुष उठाकर..."
+        },
+        "gita:1.21": {
+          "en": "Arjuna said to Hrishikesha then, O king, speaking this word: O Achyuta, place my chariot in the middle of both armies.",
+          "hi": "अर्जुन ने तब हृषीकेश से, हे महीपते, यह वचन कहा: हे अच्युत, दोनों सेनाओं के मध्य में मेरे रथ को स्थापित कीजिए।"
+        },
+        "gita:1.22": {
+          "en": "As long as I look at these standing desirous to fight, with whom must I fight in this enterprise of battle.",
+          "hi": "जब तक कि मैं युद्ध की इच्छा से खड़े हुए इन सबको देखता हूँ, कि इस रण-उद्यम में मुझे किसके साथ युद्ध करना चाहिए।"
+        },
+        "gita:1.23": {
+          "en": "I will observe those who are about to fight, who these have come together here, wishing to please the evil-minded son of Dhritarashtra in battle.",
+          "hi": "युद्ध करने के लिए जो ये यहाँ एकत्र हुए हैं, और जो धृतराष्ट्र के दुबुद्धि पुत्र की युद्ध में प्रिय करना चाहते हैं, उन लड़ने वालों को मैं देखता हूँ।"
+        },
+        "gita:1.24": {
+          "en": "Sanjaya said: Thus addressed, O Hrishikesha, by Gudakesha, O Bharata, having placed the best of chariots in the middle of both armies...",
+          "hi": "संजय बोले: हे भारत, गुडाकेश द्वारा इस प्रकार कहे जाने पर, हृषीकेश ने दोनों सेनाओं के मध्य में उत्तम रथ को स्थापित करके..."
+        },
+        "gita:1.25": {
+          "en": "In front of Bhishma and Drona and of all the rulers of the earth, he said: O Partha, behold these Kurus assembled.",
+          "hi": "भीष्म और द्रोण के तथा सब राजाओं के सामने, उन्होंने कहा: हे पार्थ, इन समवेत कुरुओं को देखो।"
+        },
+        "gita:1.26": {
+          "en": "There Partha saw standing fathers, even grandfathers, preceptors, maternal uncles, brothers, sons, grandsons, and friends as well.",
+          "hi": "वहाँ पार्थ ने खड़े हुए पितरों को, वैसे ही पिताओं को, आचार्यों को, मामाओं को, भाइयों को, पुत्रों को, पौत्रों को तथा मित्रों को देखा।"
+        },
+        "gita:1.27": {
+          "en": "Fathers-in-law and well-wishers also in both armies. Having beheld all those relatives stationed, that son of Kunti...",
+          "hi": "दोनों ही सेनाओं में ससुरों को और सुहृदों को भी। उन सभी खड़े हुए बन्धुओं को अच्छी तरह देखकर, उस कौन्तेय ने..."
+        },
+        "gita:1.28": {
+          "en": "Arjuna said: Overwhelmed by utmost pity, sorrowing, he spoke this word, having seen this kindred, O Krishna, standing eager to fight.",
+          "hi": "अर्जुन बोले: परम करुणा से आविष्ट होकर, शोक करते हुए उसने यह वचन कहा, हे कृष्ण, युद्ध की इच्छा से उपस्थित इस स्वजन को देखकर।"
+        },
+        "gita:1.29": {
+          "en": "My limbs fail and my mouth is parched up, and trembling is in my body and hair-standing on end is produced.",
+          "hi": "मेरे अंग शिथिल हो रहे हैं और मुख परिसूख रहा है, और मेरे शरीर में कंपकंपी तथा रोमांच उत्पन्न हो रहा है।"
+        },
+        "gita:1.30": {
+          "en": "Gandiva slips from my hand and my skin too is burning all over, and I am not able to stand, and my mind seems to whirl.",
+          "hi": "गाण्डीव हाथ से सरक रहा है और त्वचा भी जल रही है, और मैं खड़ा रहने में समर्थ नहीं हूँ, और मेरा मन भ्रमित-सा हो रहा है।"
+        },
+        "gita:1.31": {
+          "en": "And I see adverse omens, O Keshava. Nor do I see any good in killing kindred in battle.",
+          "hi": "और हे केशव, मैं विपरीत निमित्तों को देखता हूँ। और युद्ध में स्वजन को मारकर कल्याण नहीं देखता हूँ।"
+        },
+        "gita:1.32": {
+          "en": "I do not desire victory, O Krishna, nor kingdom, nor pleasures. What is kingdom to us, O Govinda, what is enjoyments or even life?",
+          "hi": "हे कृष्ण, मैं विजय की आकांक्षा नहीं करता हूँ, न राज्य की और न सुखों की ही। हे गोविन्द, हमारे लिए राज्य से क्या प्रयोजन, भोगों से क्या और जीवन से भी क्या?"
+        },
+        "gita:1.33": {
+          "en": "For whose sake kingdom, enjoyments and pleasures are desired by us, those very ones stand in battle, having abandoned lives and wealth.",
+          "hi": "जिनके लिए हमारे द्वारा राज्य, भोग और सुख वांछित हैं, वे ही ये प्राणों और धन को त्यागकर युद्ध में उपस्थित हैं।"
+        },
+        "gita:1.34": {
+          "en": "Preceptors, fathers, sons, and likewise grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law, and relatives as well.",
+          "hi": "आचार्य, पिता, पुत्र और वैसे ही पितामह, मामा, ससुर, पौत्र, साले और सम्बन्धियों वैसे ही।"
+        },
+        "gita:1.35": {
+          "en": "These I do not wish to kill, even though killing me, O Madhusudana, not even for the sake of the sovereignty of the three worlds, how much less for the sake of the earth?",
+          "hi": "इनको मैं मारना नहीं चाहता हूँ, यद्यपि ये मुझे मार रहे हैं, हे मधुसूदन, त्रैलोक्य के राज्य के हेतु के लिए भी नहीं, पृथ्वी के लिए तो फिर क्या ही कहना?"
+        },
+        "gita:1.36": {
+          "en": "Having killed the sons of Dhritarashtra, what pleasure would be ours, O Janardana? Sin alone would seize us by killing these felons.",
+          "hi": "धृतराष्ट्र के पुत्रों को मारकर हमारे लिए क्या प्रसन्नता होगी, हे जनार्दन? इन आतातायियों को मारकर पाप ही हमें आश्रय देगा।"
+        },
+        "gita:1.37": {
+          "en": "Therefore, we are not fit to kill the sons of Dhritarashtra, our own kinsmen. For how, having killed our own people, can we be happy, O Madhava?",
+          "hi": "अतः धृतराष्ट्र के पुत्रों को, जो हमारे अपने बान्धु हैं, मारने के लिए हम योग्य नहीं हैं। हे माधव, अपने स्वजनों को मारकर हम कैसे सुखी हो सकते हैं? हूँ?"
+        },
+        "gita:1.38": {
+          "en": "Even if they, with minds consumed by greed, do not see the evil caused by the destruction of a family and the sin in hostility towards friends,",
+          "hi": "यद्यपि लोभ से आहत चित्त वाले ये लोग कुल के नाश से उत्पन्न दोष को और मित्रों के साथद्रोह में पाप को नहीं देखते हैं,"
+        },
+        "gita:1.39": {
+          "en": "Why should not we, who clearly see the evil caused by the destruction of a family, know to turn away from this sin, O Janardana?",
+          "hi": "हे जनार्दन, कुल के नाश से उत्पन्न दोष को भली-भाँति देखने वाले हम लोगों को इस पाप से हटने के लिए क्यों नहीं जानना चाहिए?"
+        },
+        "gita:1.40": {
+          "en": "Upon the destruction of a family, the eternal family duties perish; when duty is destroyed, adharma overwhelms the entire family as well.",
+          "hi": "कुल के नाश होने पर सनातन कुल-धर्म नष्ट हो जाते हैं। धर्म के नष्ट हो जाने पर सम्पूर्ण कुल को अधर्म भी दबा लेता है।"
+        },
+        "gita:1.41": {
+          "en": "From the predominance of adharma, O Krishna, the women of the family become corrupted. When women are corrupted, O Vrishni scion, unwanted progeny (varna-sankara) is produced.",
+          "hi": "हे कृष्ण, अधर्म के अधिक होने से कुल की स्त्रियाँ दूषित हो जाती हैं। हे वार्ष्णेय, स्त्रियों के दूषित हो जाने पर वर्णसंकर उत्पन्न होता है।"
+        },
+        "gita:1.42": {
+          "en": "The unwanted progeny leads the destroyers of the family and the family itself straight to hell. For the ancestors of these fall, deprived of their offerings of rice-balls and water.",
+          "hi": "वर्णसंकर कुल केघातकों को और कुल को नरक में ही ले जाता है। पिण्ड और जल की क्रियाओं से रहित इनके पितर भी गिर जाते हैं।"
+        },
+        "gita:1.43": {
+          "en": "By these faults of the family-destroyers, which cause unwanted progeny, the eternal caste-duties and family-duties are shattered.",
+          "hi": "कुल के घातकों के इन वर्णसंकर-कारक दोषों से जाति-धर्म और सनातन कुल-धर्म नष्ट कर दिए जाते हैं।"
+        },
+        "gita:1.44": {
+          "en": "O Janardana, we have heard that for those men whose family-duties have been destroyed, residence in hell is assured for a long time.",
+          "hi": "हे जनार्दन, हमने ऐसा सुना है कि जिनका कुल-धर्म नष्ट हो गया है, ऐसे मनुष्यों का नरक में अनिश्चित काल तक निवास होता है।"
+        },
+        "gita:1.45": {
+          "en": "Alas, we have resolved to commit a great sin, being prepared to kill our own people out of greed for the pleasures of a kingdom.",
+          "hi": "अहो, हम लोग महापाप करने को तैयार हो गए हैं, जो राज्य और सुख के लोभ से अपने स्वजनों को मारने के लिए उद्यत हुए हैं।"
+        },
+        "gita:1.46": {
+          "en": "If the sons of Dhritarashtra, weapons in hand, were to kill me in battle, unresisting and unarmed, that would be much more beneficial for me.",
+          "hi": "यदि शस्त्र हाथ में लिए हुए धृतराष्ट्र के पुत्र रण में मुझे बिना विरोध किए और बिना शस्त्र के मार डालें, तो वह मेरे लिए बहुत कल्याणकारी होगा।"
+        },
+        "gita:1.47": {
+          "en": "Sanjaya spoke: Having thus spoken, Arjuna, with his mind distressed by grief, cast aside his bow along with his arrows and sat down on the chariot seat in the midst of the battle.",
+          "hi": "संजय बोले—युद्ध-क्षेत्र में ऐसा कहकर, शोक से संतप्त मन वाले अर्जुन ने बाण सहित धनुष को त्यागकर रथ के पिछले भाग में बैठ गए।"
+        },
+        "gita:1.1": {
+          "en": "Dhritarashtra spoke: In the field of dharma, in Kurukshetra, gathered together, desiring to fight, my people and also the sons of Pandu, what did they do, O Sanjaya?",
+          "hi": "धृतराष्ट्र ने कहा: धर्मक्षेत्र कुरुक्षेत्र में एकत्रित, युद्ध की इच्छा वाले, मेरे और पांडو के पुत्रों ने क्या किया, हे संजय?"
+        },
+        "gita:1.2": {
+          "en": "Sanjaya spoke: Then, having seen the Pandava army arrayed, King Duryodhana, having approached the teacher, spoke these words.",
+          "hi": "संजय ने कहा: तब, पांडवों की सेना को व्यूहबद्ध देखकर, राजा दुर्योधन ने आचार्य के पास जाकर यह वचन कहा।"
+        },
+        "gita:1.3": {
+          "en": "Behold this mighty army of the sons of Pandu, O teacher, arrayed by the son of Drupada, your wise disciple.",
+          "hi": "हे आचार्य, पांडु के पुत्रों की इस महान सेना को देखिए, जो आपके बुद्धिमान शिष्य द्रुपदपुत्र द्वारा व्यूहबद्ध की गई है।"
+        },
+        "gita:1.4": {
+          "en": "Here are heroes, mighty archers, equal in battle to Bhima and Arjuna: Yuyudhana, Virata and Drupada, the great chariot-warrior.",
+          "hi": "यहाँ शूरवीर, बड़े धनुर्धर हैं, जो युद्ध में भीम और अर्जुन के समान हैं: युयुधान, विराट और महारथी द्रुपद।"
+        },
+        "gita:1.5": {
+          "en": "Drishtaketu, Chekitana, the valiant king of Kashi, Purujit, Kuntibhoja and Shaibya, the best of men.",
+          "hi": "धृष्टकेतु, चेकितान, शूरवीर काशिराज, पुरुजित, कुन्तिभोज और पुरुषों में श्रेष्ठ शैब्य।"
+        },
+        "gita:1.6": {
+          "en": "Yudhamanyu the valiant, Uttamaujas the valiant, the son of Subhadra and the sons of Draupadi, all indeed great chariot-warriors.",
+          "hi": "पराक्रमी युधामन्यु, पराक्रमी उत्तमौजा, सुभद्रा का पुत्र और द्रौपदी के पुत्र, ये सभी महारथी हैं।"
+        },
+        "gita:1.7": {
+          "en": "Now those who are distinguished among us, understand them, O best of the twice-born; I speak of them to you for information concerning my army.",
+          "hi": "अब जो हम में विशिष्ट हैं, उनको जानो, हे द्विजोत्तम; अपनी सेना की जानकारी के लिए मैं उनके नाम आपसे कहता हूँ।"
+        },
+        "gita:1.8": {
+          "en": "Yourself, Bhishma, and Karna, and Kripa, victorious in battle; Ashvatthama, Vikarna, and also the son of Somadatta.",
+          "hi": "आप, भीष्म, और कर्ण, और युद्ध में विजयी कृपाचार्य; अश्वत्थामा, विकर्ण और वैसे ही सोमदत्त का पुत्र।"
+        },
+        "gita:1.9": {
+          "en": "And many other heroes, for my sake having abandoned their lives, possessing various weapons, all skilled in war.",
+          "hi": "और अन्य बहुत से शूरवीर, जो मेरे लिए जीवन त्याग चुके हैं, अनेक प्रकार के शस्त्रों को धारण करने वाले और सभी युद्ध में चतुर हैं।"
+        },
+        "gita:1.10": {
+          "en": "This our strength, protected by Bhishma, is unlimited; whereas this strength of these, protected by Bhima, is limited.",
+          "hi": "भीष्म द्वारा रक्षित हमारा यह बल अपर्याप्त (असीम) है; और भीम द्वारा रक्षित इन लोगों का यह बल पर्याप्त (सीमियित) है।"
+        },
+        "gita:1.11": {
+          "en": "Therefore, all of you, stationed in your respective positions at all the strategic points, do protect Bhishma alone.",
+          "hi": "इसलिए आप सभी लोग सब मोर्चों पर अपनी-अपनी जगह पर स्थित होकर केवल भीष्म की ही सब प्रकार से रक्षा करें।"
+        },
+        "gita:1.12": {
+          "en": "Causing joy to him, the venerable grandsire of the Kurus, roaring like a lion, blew a conch loudly, he of great might.",
+          "hi": "कुरुवंश के वृद्ध पितामह ने उनके हर्ष को बढ़ाते हुए, सिंहनाद करके उच्च स्वर से प्रतापी ने शंख बजाया।"
+        },
+        "gita:1.13": {
+          "en": "Then conches and kettledrums, percussion instruments, drums and horns suddenly blared forth, and that sound became tumultuous.",
+          "hi": "तत्पश्चात शंख, भेरियां, पणव, आनक और गोमुख बाजे अचानक बज उठे और वह शब्द तुमुल (कोलाहलपूर्ण) हो गया।"
+        },
+        "gita:1.14": {
+          "en": "Then, stationed in a great chariot yoked with white horses, Madhava and the son of Pandya blew their divine conches.",
+          "hi": "तदनंतर सफेद घोड़ों से युक्त महान रथ पर स्थित माधव और पाण्डव (अर्जुन) दोनों ने दिव्य शंख बजाए।"
+        },
+        "gita:1.15": {
+          "en": "Hrishikesha blew Panchajanya, Dhananjaya blew Devadatta, and Vrikodara of terrible deeds blew the great conch Paundra.",
+          "hi": "हृषीकेश ने पाञ्चजन्य, धनंजय ने देवदत्त और भयानक कर्म वाले वृकोदर (भीम) ने पौण्ड्र महाशंख बजाया।"
+        },
+        "gita:1.16": {
+          "en": "King Yudhishthira, the son of Kunti, blew Anantavijaya; Nakula and Sahadeva blew Sughosha and Manipushpaka.",
+          "hi": "कुंतीपुत्र राजा युधिष्ठिर ने अनन्तविजय, और नकुल तथा सहदेव ने सुघोष और मणिपुष्पक शंख बजाए।"
+        },
+        "gita:1.17": {
+          "en": "And the ruler of Kashi, the supreme archer, and Shikhandi, the great warrior, Dhrishtadyumna and Virata and Satyaki, the unconquered,",
+          "hi": "और श्रेष्ठ धनुर्धर काशीराज, महारथी शिखण्डी, धृष्टद्युम्न, विराट और अपराजित सात्यकि,"
+        },
+        "gita:1.18": {
+          "en": "Drupada and the sons of Draupadi, on all sides, O lord of the earth, and the son of Subhadra, the mighty-armed, blew their respective conches.",
+          "hi": "द्रुपद और द्रौपदी के पुत्रों ने सब तरफ से, हे पृथिवीपति! और सुभद्रा के पुत्र महाबाहू (अभिमन्यु) ने अलग-अलग शंख बजाए।"
+        }
+      },
+      "saved_at": "2026-12-18T21:02:37Z"
+    },
+    "draft_b": {
+      "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "items": {
+        "gita:1.9": {
+          "en": "Others also, many heroes, having given up their lives for my sake. Armed with various weapons, all are skilled in war.",
+          "hi": "अन्य भी बहुतेरे शूर, मेरे लिए प्राण त्यागने वाले। विविध शस्त्रप्रहरण से युक्त, सभी युद्धविशारद।"
+        },
+        "gita:1.10": {
+          "en": "That our army protected by Bhishma is insufficient; but this army of these protected by Bhima is sufficient.",
+          "hi": "वह हमारा बल भीष्म द्वारा रक्षित अपर्याप्त है; किन्तु यह इनका बल भीम द्वारा रक्षित पर्याप्त है।"
+        },
+        "gita:1.11": {
+          "en": "And in all divisions, stationed according to their shares, you all protect Bhishma alone, for all indeed.",
+          "hi": "और सभी अयनों में, अपने-अपने भाग के अनुसार स्थित होकर, आप सब भीष्म की ही रक्षा करें, क्योंकि सभी ही हैं।"
+        },
+        "gita:1.12": {
+          "en": "Generating his joy, the Kuru elder, the grandsire, loudly sounding a lion's roar, blew the conch, the mighty.",
+          "hi": "उसके हर्ष को उत्पन्न करते हुए, कुरु वृद्ध, पितामह, सिंहनाद को ऊँचे स्वर में बजाते हुए, शंख फूँका, प्रतापी।"
+        },
+        "gita:1.13": {
+          "en": "Then conches and kettledrums and panava, anaka, gomukha sounded suddenly; that sound became tumultuous.",
+          "hi": "तब शंख और भेरी और पणव, अनक, गोमुख एकाएक बज उठे; वह शब्द तुमुल हो गया।"
+        },
+        "gita:1.14": {
+          "en": "Then, yoked with white horses, standing in the great chariot, Madhava and the Pandava indeed blew the two divine conches.",
+          "hi": "फिर श्वेत घोड़ों से युक्त, महान रथ में स्थित, माधव और पाण्डव ने दोनों दिव्य शंख फूँके।"
+        },
+        "gita:1.15": {
+          "en": "Hrishikesha blew Panchajanya; Dhananjaya blew Devadatta; Vrikodara, the doer of mighty deeds, blew the great conch Paundra.",
+          "hi": "हृषीकेश ने पाञ्चजन्य फूँका; धनञ्जय ने देवदत्त फूँका; भीमकर्मा वृकोदर ने महाशंख पौण्ड्र फूँका।"
+        },
+        "gita:1.16": {
+          "en": "King Yudhishthira, son of Kunti, blew Anantavijaya; Nakula and Sahadeva blew Sughosha and Manipushpaka.",
+          "hi": "राजा कुन्तीपुत्र युधिष्ठिर ने अनन्तविजय फूँका; नकुल और सहदेव ने सुघोष और मणिपुष्पक फूँके।"
+        },
+        "gita:1.17": {
+          "en": "Kashya and Parameshvasa, Shikhandi the great chariot warrior, Dhrishtadyumna, Virata, and Satyaki the unconquered.",
+          "hi": "काश्य और परमेष्वास, शिखण्डी महारथी, धृष्टद्युम्न, विराट और सात्यकि अपराजित।"
+        },
+        "gita:1.18": {
+          "en": "Drupada and the sons of Draupadi, all, O king of the earth, and Saubhadra the mighty-armed, blew conches separately.",
+          "hi": "द्रुपद और द्रौपदेय सब, हे पृथ्वीपते, और सौभद्र महाबाहु ने शंख अलग-अलग फूँके।"
+        },
+        "gita:1.19": {
+          "en": "That sound of the Dhārtarāṣṭras pierced the hearts. And the sky and the earth also resounded tumultuously.",
+          "hi": "वह घोष धार्तराष्ट्रों के हृदयों को विदीर्ण कर दिया। तथा नभ और पृथ्वी भी तुमुलतापूर्वक गूंज उठे।"
+        },
+        "gita:1.20": {
+          "en": "Then, seeing the Dhārtarāṣṭras arrayed, Kapidhvaja, as the clash of weapons began, raised his bow.",
+          "hi": "फिर, धार्तराष्ट्रों को व्यवस्थित देखकर, कपिध्वज ने, जब शस्त्रों का संघर्ष प्रारम्भ हुआ, धनुष उठाया।"
+        },
+        "gita:1.21": {
+          "en": "Arjuna said to Hṛṣīkeśa then this word, O king: 'Place my chariot between the two armies, O Acyuta.'",
+          "hi": "अर्जुन ने हृषीकेश से तब यह वचन कहा, हे राजन्: 'मेरे रथ को दोनों सेनाओं के बीच स्थापित करो, हे अच्युत।'"
+        },
+        "gita:1.22": {
+          "en": "Until I observe these, who are eager to fight, standing arrayed. With whom shall I fight in this battle undertaking?",
+          "hi": "जब तक मैं इनको देखूं, जो युद्ध की इच्छा रखते हुए खड़े हैं। इस रणसमुद्यमे मेरे साथ कौन युद्ध करेगा?"
+        },
+        "gita:1.23": {
+          "en": "I shall observe those who are fighting, who have assembled here. Those of Dhārtarāṣṭra's evil intellect, who desire to please in battle.",
+          "hi": "मैं उनको देखूंगा जो युद्धरत हैं, जो यहाँ एकत्र हुए हैं। धार्तराष्ट्र की दुर्बुद्धि के, जो युद्ध में प्रसन्न करना चाहते हैं।"
+        },
+        "gita:1.24": {
+          "en": "Sañjaya said: Thus addressed, Hṛṣīkeśa by Guḍākeśa, O Bhārata. Having placed the finest chariot between the two armies.",
+          "hi": "संजय ने कहा: इस प्रकार सम्बोधित होने पर, हृषीकेश को गुडाकेश ने, हे भारत। दोनों सेनाओं के बीच श्रेष्ठ रथ को स्थापित करके।"
+        },
+        "gita:1.25": {
+          "en": "Bhīṣma, Droṇa, and the foremost of all the kings. He said: O Pārtha, behold these assembled Kurus.",
+          "hi": "भीष्म, द्रोण, और सभी महीक्षिताओं के प्रमुख। उन्होंने कहा: हे पार्थ, इन एकत्रित कुरुओं को देखो।"
+        },
+        "gita:1.26": {
+          "en": "There Pārtha saw standing: fathers, then grandfathers; teachers, maternal uncles, brothers, sons, grandsons, friends, and so forth.",
+          "hi": "वहाँ पार्थ ने खड़े हुए देखे: पिता, फिर पितामह; आचार्य, मामा, भाई, पुत्र, पौत्र, सखा, तथा।"
+        },
+        "gita:1.27": {
+          "en": "Fathers-in-law and friends also, in both armies. Having observed them, that Kaunteya saw all his kinsmen arrayed.",
+          "hi": "श्वशुर और सुहृद भी, दोनों सेनाओं में। उन्हें देखकर उस कौन्तेय ने सभी बन्धुओं को अवस्थित देखा।"
+        },
+        "gita:1.29": {
+          "en": "My limbs are sinking, and my face dries up. Trembling arises in my body, and horripilation arises.",
+          "hi": "मेरे अंग ढीले हो रहे हैं, और मुख सूख रहा है। शरीर में कँपकँपी उत्पन्न होती है, और रोमांच उत्पन्न होता है।"
+        },
+        "gita:1.33": {
+          "en": "For whose sake we desired kingdom, enjoyments, and pleasures. They are situated in battle, having abandoned lives and wealth.",
+          "hi": "जिनके लिए हमने राज्य, भोग, सुख चाहे। वे युद्ध में स्थित हैं, प्राण और धन त्यागकर।"
+        },
+        "gita:1.34": {
+          "en": "Teachers, fathers, sons, and even grandfathers. Maternal uncles, fathers-in-law, grandsons, brothers-in-law, relatives likewise.",
+          "hi": "आचार्य, पिता, पुत्र, तथा पितामह। मामा, श्वसुर, पौत्र, श्याला, सम्बन्धी भी।"
+        },
+        "gita:1.37": {
+          "en": "Therefore we are not fit to kill the Dhritarashtras, our own kinsmen. For how, after killing our own people, would we become happy, O Madhava?",
+          "hi": "इसलिए हम धार्तराष्ट्रों अपने बान्धवों को मारने के योग्य नहीं हैं। क्योंकि अपने जनों को मारकर हम सुखी कैसे होंगे, हे माधव?"
+        },
+        "gita:1.38": {
+          "en": "Although these do not see, their minds overcome by greed, the fault born of family destruction, and the sin of betrayal of friends.",
+          "hi": "यद्यपि ये नहीं देखते, लोभ से आहत चेतस् वाले, कुलक्षय से उत्पन्न दोष और मित्रद्रोह का पातक।"
+        },
+        "gita:1.39": {
+          "en": "How is it not to be known by us to turn away from sin? The fault born of family destruction, seen by those who see, O Janardana.",
+          "hi": "हमारे द्वारा पाप से निवृत्त होना कैसे नहीं ज्ञेय है? कुलक्षय से उत्पन्न दोष, जिसे देखनेवाले देखते हैं, हे जनार्दन।"
+        },
+        "gita:1.40": {
+          "en": "In the destruction of the family, the eternal family duties perish. When dharma is destroyed, the whole family is overcome by adharma.",
+          "hi": "कुलक्षय में कुलधर्म सनातन नष्ट होते हैं। धर्म नष्ट होने पर सम्पूर्ण कुल अधर्म से अभिभूत हो जाता है।"
+        },
+        "gita:1.41": {
+          "en": "From the predominance of adharma, O Krishna, the family women become corrupted. When women are corrupted, O Varshneya, varna-sankara arises.",
+          "hi": "अधर्म के अभिभव से, हे कृष्ण, कुलस्त्रियाँ दूषित होती हैं। स्त्रियों के दूषित होने पर, हे वार्ष्णेय, वर्णसंकर उत्पन्न होता है।"
+        },
+        "gita:1.42": {
+          "en": "The mixture leads to hell alone for the family-destroyers and the family. The ancestors of these fall, deprived of pinda and water rites.",
+          "hi": "संकर नरक के लिए ही कुलघ्नों और कुल के लिए होता है। इनके पितर पिण्डोदक क्रिया से वंचित होकर पतित होते हैं।"
+        },
+        "gita:1.43": {
+          "en": "By these faults of the family-destroyers causing varna-sankara, the caste duties and the eternal family duties are destroyed.",
+          "hi": "इन दोषों से, जो कुलघ्नों द्वारा वर्णसंकर के कारण हैं, जातिधर्म और कुलधर्म शाश्वत नष्ट होते हैं।"
+        },
+        "gita:1.44": {
+          "en": "Of men whose family duties are destroyed, O Janardana, residence in hell is certain, thus we have heard.",
+          "hi": "उत्सन्नकुलधर्म वाले मनुष्यों के लिए, हे जनार्दन, नरक में निवास निश्चित है, ऐसा हमने सुना है।"
+        },
+        "gita:1.45": {
+          "en": "Alas, indeed we are resolved to commit a great sin. Driven by greed for royal pleasure, ready to kill our own people.",
+          "hi": "अहो बत, महान पाप करने को हम दृढ़ हैं। राजसुख के लोभ से प्रेरित होकर अपने जनों को मारने को उद्यत हैं।"
+        },
+        "gita:1.46": {
+          "en": "If the sons of Dhritarashtra, armed with weapons, would kill me in battle, unopposed and weaponless, that would be better for me.",
+          "hi": "यदि धृतराष्ट्र के पुत्र, हथियारधारी, युद्ध में मुझे बिना प्रतिकार और निहत्थे मार डालें, तो वह मेरे लिए अधिक कल्याणकारी होगा।"
+        },
+        "gita:1.47": {
+          "en": "Sanjaya said: Having spoken thus, Arjuna sat down on the chariot seat in the battle, having cast aside the bow with arrows, his mind agitated by grief.",
+          "hi": "संजय ने कहा: इस प्रकार कहकर अर्जुन युद्ध में रथ के आसन पर बैठ गया, धनुष-बाण त्यागकर, शोक से व्याकुल मन के साथ।"
+        },
+        "gita:1.1": {
+          "en": "Dhritarashtra said: In the dharma-field, in Kurukshetra, gathered those desiring battle. My sons and the Pandavas, what did they do, Sanjaya?",
+          "hi": "धृतराष्ट्र ने कहा: धर्मक्षेत्र में, कुरुक्षेत्र में, युद्ध की इच्छा रखने वाले एकत्र हुए। मेरे पुत्र और पाण्डव, उन्होंने क्या किया, संजय?"
+        },
+        "gita:1.2": {
+          "en": "Sanjaya said: Seeing the Pandava army arrayed, Duryodhana then approached the teacher and the king spoke.",
+          "hi": "संजय ने कहा: पाण्डव सेना को व्यूह में देखकर, दुर्योधन ने तब आचार्य के पास जाकर राजा ने वचन कहे।"
+        },
+        "gita:1.3": {
+          "en": "Behold this great army of the sons of Pandu, O teacher. Arrayed by the son of Drupada, your disciple, the wise.",
+          "hi": "देखो इस पाण्डुपुत्रों की महान सेना को, आचार्य। द्रुपदपुत्र द्वारा, तुम्हारे शिष्य द्वारा, बुद्धिमान द्वारा व्यूह में सजाई गई।"
+        },
+        "gita:1.4": {
+          "en": "Here are heroes, great archers, equal to Bhima and Arjuna in battle. Yuyudhana, Virata, and Drupada, the great charioteers.",
+          "hi": "यहाँ शूर, महान धनुर्धर, भीम और अर्जुन के समान युद्ध में हैं। युयुधान, विराट और द्रुपद, महारथी।"
+        },
+        "gita:1.5": {
+          "en": "Dhrishtaketu and Chekitana, Kashiraja, mighty; Purujit, Kuntibhoja, Shaibya, best of men.",
+          "hi": "धृष्टकेतु और चेकितान, काशिराज, वीर्यवान्; पुरुजित्, कुन्तिभोज, शैब्य, नरपुङ्गव।"
+        },
+        "gita:1.6": {
+          "en": "Yudhamanyu and Vikranta, Uttamauja and mighty; Saubhadra and Draupadeya, all indeed are Maharathas.",
+          "hi": "युधामन्यु और विक्रान्त, उत्तमौजा और वीर्यवान्; सौभद्र और द्रौपदेय, सभी वास्तव में महारथी हैं।"
+        },
+        "gita:1.7": {
+          "en": "But those distinguished ones of ours, know them, O dvijottama. The leaders of my army, for the purpose of identification, I speak them to you.",
+          "hi": "हमारे वे विशिष्ट जन, उन्हें जानो, द्विजोत्तम। मेरी सेना के नायक, पहचान के लिए, मैं उन्हें तुमसे कहता हूँ।"
+        },
+        "gita:1.8": {
+          "en": "You, Bhishma, Karna, Kripa, Samitijaya; Ashvatthama, Vikarna, Saumadatti, and likewise.",
+          "hi": "आप, भीष्म, कर्ण, कृप, समितिंजय; अश्वत्थामा, विकर्ण, सौमदत्त, तथा एव च।"
+        },
+        "gita:1.28": {
+          "en": "Arjuna spoke, overwhelmed with compassion, despondent, said this: Seeing these kinsmen, Krishna, desirous of fighting, assembled.",
+          "hi": "अर्जुन ने कहा, करुणा से अभिभूत, विषादग्रस्त, यह कहा: इन स्वजनों को, कृष्ण, युद्ध के लिए तत्पर देखकर।"
+        },
+        "gita:1.30": {
+          "en": "The Gandiva slips from the hand, and the skin also burns. Not I am able to stand, and my mind whirls.",
+          "hi": "गाण्डीव हाथ से फिसलता है, और त्वचा भी जलती है। मैं खड़ा नहीं हो सकता, और मेरा मन भ्रमित हो रहा है।"
+        },
+        "gita:1.31": {
+          "en": "I see also omens, contrary, Kesava. Not I see good, having killed kinsmen in battle.",
+          "hi": "मैं विपरीत निमित्त भी देखता हूँ, केशव। स्वजनों को युद्ध में मारकर मैं श्रेय नहीं देखता।"
+        },
+        "gita:1.32": {
+          "en": "I do not desire victory, Krishna, nor kingdom, nor pleasures. What for us with kingdom, Govinda, what with enjoyments or life?",
+          "hi": "मैं विजय की कामना नहीं करता, कृष्ण, न राज्य की, न सुखों की। हमारे लिए राज्य क्या, गोविन्द, भोग या जीवन क्या?"
+        },
+        "gita:1.35": {
+          "en": "These I do not desire to kill, even if they kill, O Madhusudana. Even for the sake of the kingdom of the three worlds, what indeed of the earth-maker?",
+          "hi": "ये मैं मारना नहीं चाहता, चाहे वे मारें, हे मधुसूदन। तीनों लोकों के राज्य के लिए भी, पृथ्वी के कर्ता का क्या वास्तव में?"
+        },
+        "gita:1.36": {
+          "en": "Having killed the sons of Dhritarashtra, what pleasure would be ours, O Janardana? Only sin would take refuge in us, having killed these aggressors.",
+          "hi": "धृतराष्ट्र के पुत्रों को मारकर हमारी क्या प्रसन्नता होगी, हे जनार्दन? केवल पाप ही हममें आश्रय लेगा, इन आततायियों को मारकर।"
+        }
+      },
+      "saved_at": "2026-12-18T21:21:11Z"
+    },
+    "draft_c": {
+      "model": "groq:qwen/qwen3.8-27b",
+      "items": {
+        "gita:1.7": {
+          "en": "But those who are special among us, O best of the twice-born, tell me who they are. I am telling you their names for the purpose of identification; they are the leaders of my army.",
+          "hi": "परंतु हमारे बीच वे विशेष कौन हैं, हे द्विजों में उत्तम, उन्हें बताइए। मैं उन्हें पहचानने के लिए उनके नाम बता रहा हूँ; वे मेरी सेना के नेता हैं।"
+        },
+        "gita:1.8": {
+          "en": "You, Bhishma, and Karna, and Kripa, and Shakuni, and Ashvatthama, and Vikarna, and also the son of Dattaka.",
+          "hi": "आप, भीष्म, और कर्ण, और कृप, और समितिंजय, और अश्वत्थामा, और विकर्ण, और सौमदत्ति भी।"
+        },
+        "gita:1.9": {
+          "en": "And many other heroes, for my sake, have given up their lives, armed with various weapons, all skilled in battle.",
+          "hi": "और अन्य बहुत से वीर, मेरे लिए, ने अपनी जानें त्याग दी हैं, विविध अस्त्र-शस्त्रों से सज्जित, सभी युद्ध में निपुण।"
+        },
+        "gita:1.10": {
+          "en": "That force of ours, protected by Bhishma, is insufficient; this force of theirs, protected by Bhima, is sufficient.",
+          "hi": "भीष्म द्वारा रक्षित हमारी वह सेना अपर्याप्त है; भीम द्वारा रक्षित इनकी यह सेना पर्याप्त है।"
+        },
+        "gita:1.11": {
+          "en": "In all the formations, stationed according to their share, let you all protect Bhishma alone.",
+          "hi": "सभी अयनों में, अपने-अपने भाग के अनुसार स्थापित, आप सभी केवल भीष्म की रक्षा करें।"
+        },
+        "gita:1.12": {
+          "en": "Thereupon, the Kuru elder, the grandfather, having aroused joy in him, roared like a lion and sounded his conch loudly, the glorious one.",
+          "hi": "तत्पश्चात, कुरु वृद्ध, पितामह, ने उसमें हर्ष उत्पन्न किया, सिंह की तरह गर्जना की और प्रतापवान ने ऊँचे स्वर में शंख बजाया।"
+        },
+        "gita:1.13": {
+          "en": "Then conches, kettle-drums, and kettle-drums with cow-mouths were sounded all at once, and that sound was very loud.",
+          "hi": "तत्पश्चात् शंख, भेरियाँ और गौमुखी भेरियाँ एक साथ बजाई गईं, और वह ध्वनि अत्यंत गंभीर थी।"
+        },
+        "gita:1.14": {
+          "en": "Then, standing in a great chariot yoked with white horses, Madhava and Pandava sounded two divine conches.",
+          "hi": "तत्पश्चात्, सफेद घोड़ों से युक्त एक महान रथ में स्थित होकर, माधव और पांडव ने दो दिव्य शंख बजाए।"
+        },
+        "gita:1.15": {
+          "en": "Hrishikesha sounded the Panchajanya, and Dhananjaya the Devadatta; Bhimakarma, the Vrikodara, sounded the Paundra, the great conch.",
+          "hi": "हृषीकेश ने पांचजन्य शंख बजाया, और धनंजय ने देवदत्त; भीमकर्मा, वृकोदर ने पौंड्र, वह महाशंख, बजाया।"
+        },
+        "gita:1.16": {
+          "en": "The king, Kunti's son Yudhishthira, sounded the Anantavijaya; Nakula and Sahadeva sounded the Sughoṣa and the Mani-pushpaka.",
+          "hi": "राजा, कुंती के पुत्र युधिष्ठिर ने अनंतविजय शंख बजाया; नकुल और सहदेव ने सुघोष और मणिपुष्पक शंख बजाए।"
+        },
+        "gita:1.17": {
+          "en": "Kashya, the Parameswara, and Shikhandi, the great charioteer; Dhrishtadyumna, Virata, and Satyaki, the unconquered, [sounded their conches].",
+          "hi": "काश्य, परमेश्वर, और शिखंडी, महारथी; धृष्टद्युम्न, विराट, और सात्यकी, अपराजित, [ने अपने शंख बजाए]।"
+        },
+        "gita:1.18": {
+          "en": "Dhropada and the sons of Draupadi, all of them, O Lord of the Earth; and the great-armed Son of Kunti, sounded conches separately.",
+          "hi": "द्रुपद और द्रौपदी के पुत्र, सभी, हे पृथ्वीपति; और महाबाहु कुंतीपुत्र, ने अलग-अलग शंख बजाए।"
+        },
+        "gita:1.19": {
+          "en": "That loud noise of the sons of Dhritarashtra shattered the hearts of all, and it resounded greatly in the sky and on the earth.",
+          "hi": "धृतराष्ट्र के पुत्रों का वह भयंकर शोर सबके हृदयों को चीर डाला, और वह आकाश तथा पृथ्वी में भी जोर से गूँज उठा।"
+        },
+        "gita:1.20": {
+          "en": "Then, seeing the sons of Dhritarashtra arrayed, Kapidhwaja, the Pandava, raised his bow, ready for the clash of weapons.",
+          "hi": "तब धृतराष्ट्र के पुत्रों को युद्ध के लिए तैयार देखकर, कपिध्वज पांडव ने शस्त्रों के टकराव के लिए तैयार होकर धनुष उठाया।"
+        },
+        "gita:1.21": {
+          "en": "Arjuna said to Hrishikesha: O Akshaya, place my chariot between the two armies.",
+          "hi": "अर्जुन ने हृषीकेश से कहा: हे अक्षय, मेरा रथ दोनों सेनाओं के बीच में रख दो।"
+        },
+        "gita:1.22": {
+          "en": "So that I may see those who, standing here desiring to fight, are present in this battle, with whom I must fight.",
+          "hi": "ताकि मैं उन लोगों को देख सकूँ जो यहाँ युद्ध की इच्छा से खड़े हैं, जिनसे मुझे इस युद्ध में लड़ना है।"
+        },
+        "gita:1.23": {
+          "en": "I shall observe those who have gathered here for the sake of the ill-minded Dhritarashtra, desiring to fight in this battle.",
+          "hi": "मैं उन लोगों का अवलोकन करूँगा जो यहाँ दुर्बुद्धि वाले धृतराष्ट्र के लिए, इस युद्ध में लड़ने की इच्छा से एकत्रित हुए हैं।"
+        },
+        "gita:1.24": {
+          "en": "Sanjaya said: Thus addressed by Gudakesha, Bhartari, Hrishikesha placed the best chariot between the two armies.",
+          "hi": "संजय ने कहा: इस प्रकार गुदाकेश भारत द्वारा कहे जाने पर, हृषीकेश ने सर्वोत्तम रथ को दोनों सेनाओं के बीच में स्थापित किया।"
+        },
+        "gita:1.25": {
+          "en": "He said to Partha: Behold these assembled Kurus, gathered for battle, standing in the ranks, with Bhishma and Drona at their heads.",
+          "hi": "उन्होंने पार्थ से कहा: इन युद्ध के लिए एकत्रित हुए कुरुओं को देखो, जो पंक्तियों में खड़े हैं, जिनके अग्रणी भीष्म और द्रोण हैं।"
+        },
+        "gita:1.26": {
+          "en": "There Partha saw his ancestors, great-grandfathers, teachers, maternal uncles, brothers, sons, grandsons, and friends also.",
+          "hi": "वहाँ पार्थ ने अपने पितरों, पितामहों, आचार्यों, मातुलों, भाइयों, पुत्रों, पौत्रों और मित्रों को भी देखा।"
+        },
+        "gita:1.27": {
+          "en": "Fathers-in-law and well-wishers of both armies. Having seen all these kinsmen standing there, the son of Kunti...",
+          "hi": "श्वशुरों और दोनों सेनाओं के सुहृदों को। इन सभी बंधुओं को वहाँ खड़े देखकर कौन्तेय ने..."
+        },
+        "gita:1.28": {
+          "en": "Arjuna said: Overcome by excessive compassion, I am despondent and speak this. Seeing my own people, O Krishna, assembled for battle, desiring to fight...",
+          "hi": "अर्जुन ने कहा: अत्यधिक करुणा से व्याकुल होकर, मैं विषादग्रस्त होकर यह कहता हूँ। अपने ही जन को, हे कृष्ण, युद्ध के लिए एकत्रित और लड़ने की इच्छा रखते हुए देखकर..."
+        },
+        "gita:1.29": {
+          "en": "My limbs are trembling, my mouth is parched. A shiver runs through my body, and my hair stands on end.",
+          "hi": "मेरे अंग काँप रहे हैं, मेरा मुख सूख रहा है। मेरे शरीर में काँप उठता है, और मेरे रोम काँप उठते हैं।"
+        },
+        "gita:1.30": {
+          "en": "Gandiva slips from my hand, and my skin is burning. I am unable to stand, and my mind is extremely bewildered.",
+          "hi": "गण्डीव मेरे हाथ से गिर रहा है, और मेरी त्वचा जल रही है। मैं खड़े रहने में समर्थ नहीं हूँ, और मेरा मन अत्यधिक भ्रमित हो रहा है।"
+        },
+        "gita:1.31": {
+          "en": "I see inauspicious causes, O Keshava. I do not see any good in killing my own people in battle.",
+          "hi": "हे केशव, मैं अशुभ कारण देख रहा हूँ। युद्ध में अपने ही लोगों को मारने में मैं कोई कल्याण नहीं देखता।"
+        },
+        "gita:1.32": {
+          "en": "I do not desire victory, O Krishna, nor kingdom, nor pleasures. What is the use of kingdom to me, O Govinda, or pleasures, or even life?",
+          "hi": "हे कृष्ण, मैं विजय की कामना नहीं करता, न राज्य की, न सुखों की। हे गोविन्द, मुझे राज्य से क्या, भोगों से क्या, या जीवन से क्या?"
+        },
+        "gita:1.33": {
+          "en": "For whose sake we desire kingdom, pleasures, and happiness, they are all standing in the battle, having abandoned their lives and wealth.",
+          "hi": "जिनके लिए हम राज्य, भोग और सुखों की कामना करते हैं, वे सभी युद्ध में खड़े हैं, अपने प्राण और धन त्यागकर।"
+        },
+        "gita:1.34": {
+          "en": "Teachers, fathers, sons, and likewise grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law, and relatives.",
+          "hi": "गुरु, पिता, पुत्र, और इसी प्रकार पितामह, मातुल, श्वशुर, पौत्र, श्याल और सम्बन्धी।"
+        },
+        "gita:1.35": {
+          "en": "I do not wish to kill these, O Madhusudana, even if they kill me. What is the use of the kingdom of the three worlds, or even the whole earth?",
+          "hi": "हे मधुसूदन, मैं इन्हें मारना नहीं चाहता, भले ही वे मुझे मार दें। त्रैलोक्य के राज्य से क्या, या समस्त पृथ्वी से क्या?"
+        },
+        "gita:1.36": {
+          "en": "What pleasure would there be for us, O Janardana, in killing the Dhartarashtra clan? We would surely take refuge in sin by killing these non-aggressive people.",
+          "hi": "हे जनार्दन, धार्तराष्ट्र वंश को मारने में हमें क्या प्रीति होगी? इन अहिंसाशील लोगों को मारकर हम निश्चय ही पाप में शरण लेंगे।"
+        },
+        "gita:1.37": {
+          "en": "Therefore, we are not fit to kill the sons of Dhrtarastra, our own kinsmen. How could we be happy, O Madhava, after killing our own people?",
+          "hi": "तस्मात् हम धृतराष्ट्रों को, अपने स्वजन और बान्धवों को मारने के योग्य नहीं हैं। हे माधव, अपने ही लोगों को मारकर हम कैसे सुखी होंगे?"
+        },
+        "gita:1.38": {
+          "en": "Even if these people do not see, their minds being destroyed by greed, the fault caused by the destruction of the family and the sin in the betrayal of friends,",
+          "hi": "यद्यपि ये लोग लोभ से चित्त हराए हुए हैं और कुलक्षय से उत्पन्न दोष तथा मित्रों के धोखे में पाप को नहीं देखते हैं,"
+        },
+        "gita:1.39": {
+          "en": "how should we not know that we should turn away from the sin caused by the destruction of the family, O Janardana, seeing it?",
+          "hi": "हे जनार्दन, कुलक्षय से उत्पन्न दोष को देखकर हमें कैसे नहीं जानना चाहिए कि हमें उस पाप से परहेज करना चाहिए?"
+        },
+        "gita:1.40": {
+          "en": "With the destruction of the family, the eternal family dharma is destroyed. With the destruction of dharma, the entire family is overcome by adharma.",
+          "hi": "कुलक्षय होने पर सनातन कुलधर्म नष्ट हो जाते हैं। धर्म नष्ट होने पर सम्पूर्ण कुल अधर्म से ग्रस्त हो जाता है।"
+        },
+        "gita:1.41": {
+          "en": "O Krishna, with the prevalence of adharma, the women of the family become impure. With the corruption of women, O Varshneya, the mixing of castes arises.",
+          "hi": "हे कृष्ण, अधर्म के प्रबल होने से कुल की स्त्रियाँ दुष्ट हो जाती हैं। स्त्रियों के दुष्ट होने से, हे वार्ष्णेय, वर्णसंकर उत्पन्न होता है।"
+        },
+        "gita:1.42": {
+          "en": "The mixing of castes leads to hell for the family-destroyers and for the family. The ancestors of these people fall, their offerings of food and water being interrupted.",
+          "hi": "वर्णसंकर कुलघातकों और कुल के लिए नरक की ओर ही ले जाता है। इनके पितर पतन पाते हैं, क्योंकि इनकी पिण्ड और जल की क्रियाएँ रुक जाती हैं।"
+        },
+        "gita:1.43": {
+          "en": "By these faults, which are destructive to the family and cause the mixing of castes, the eternal family duties and the duties of the castes are destroyed.",
+          "hi": "इन दोषों से, जो कुलघातक हैं और वर्णसंकर का कारण बनते हैं, शाश्वत कुलधर्म और जातिधर्म उत्सन्न हो जाते हैं।"
+        },
+        "gita:1.44": {
+          "en": "O Janardana, I have heard that for those men whose family duties are destroyed, the residence in hell is eternal.",
+          "hi": "हे जनार्दन, मैंने सुना है कि जिन मनुष्यों के कुलधर्म उत्सन्न हो जाते हैं, उनके लिए नरक में अनियत वास होता है।"
+        },
+        "gita:1.45": {
+          "en": "Alas, what a great sin we are resolved to commit, for we are eager to kill our own people out of greed for royal pleasure.",
+          "hi": "अहो, बत, कितना महापाप करने के लिए हम व्यवसित हो गए हैं, क्योंकि राज्यसुख के लोभ से हम अपने ही जन को मारने के लिए उद्यत हैं।"
+        },
+        "gita:1.46": {
+          "en": "If the Dhrtarashtra sons, armed with weapons, should kill me in battle, who am unarmed and offering no resistance, that would be better for me.",
+          "hi": "यदि धार्तराष्ट्र पुत्र, शस्त्रपाणय, रण में मुझे, जो अशस्त्र और अप्रतीकार हूँ, मार डालें, तो मेरे लिए वह क्षेमतर होगा।"
+        },
+        "gita:1.47": {
+          "en": "Sanjaya said: Having said this, Arjuna sat down on the seat of the chariot in the battle array, having cast aside his bow with the arrow, his mind distressed by grief.",
+          "hi": "सञ्जय ने कहा: ऐसा कहकर अर्जुन ने संख्य में रथ के ऊपर बैठकर शर सहित धनुष छोड़ दिया, शोक से विग्न मन के साथ।"
+        },
+        "gita:1.1": {
+          "en": "Dhritarashtra said: O Sanjaya, assembled in the field of dharma, the field of Kuru, desiring to fight, what did my sons and the sons of Pandu do?",
+          "hi": "धृतराष्ट्र ने कहा: हे संजय, धर्म के क्षेत्र, कुरु के क्षेत्र में एकत्र हुए और युद्ध की इच्छा रखते हुए, मेरे पुत्र और पांडवों के पुत्रों ने क्या किया?"
+        },
+        "gita:1.2": {
+          "en": "Sanjaya said: Seeing the army of the Pandavas arrayed, Duryodhana then approached the teacher and the king spoke this word.",
+          "hi": "संजय ने कहा: पांडवों की सेना को व्यूह में खड़ी देखकर, दुर्योधन ने तब गुरु के पास प्रार्थना की और राजा ने यह वचन कहा।"
+        },
+        "gita:1.3": {
+          "en": "Look at this great army of the sons of Pandu, O teacher, arrayed by your wise disciple, the son of Drupada.",
+          "hi": "हे गुरु, पांडु के पुत्रों की यह महान सेना देखिए, जो आपके विवेकी शिष्य, द्रुपद के पुत्र द्वारा व्यूह में खड़ी की गई है।"
+        },
+        "gita:1.4": {
+          "en": "Here are the brave and mighty archers, equal to Bhima and Arjuna in battle: Yuyudhana, Virata, and Dhrupada, the great charioteer.",
+          "hi": "यहाँ शूरवीर और महान धनुर्धर हैं, जो युद्ध में भीम और अर्जुन के समान हैं: युयुधान, विराट और महारथी ध्रुपद।"
+        },
+        "gita:1.5": {
+          "en": "Dhrishtaketu, Chekitana, and the valiant king of Kashi; Purojita, Kuntibhoja, and Shaibya, the foremost of men.",
+          "hi": "धृष्टकेतु, चेकितान और वीर्यवान काशीराज; पुरुजित, कुन्तिभोज और नरपुंगव शैब्य।"
+        },
+        "gita:1.6": {
+          "en": "The valiant Yudhamanyu, the valiant Uttamaujas, the sons of Draupadi, all of whom are great charioteers.",
+          "hi": "विक्रान्त युधामन्यु, वीर्यवान उत्तमौजस, द्रौपदी के पुत्र, जो सभी महारथी हैं।"
+        }
+      },
+      "saved_at": "2026-12-18T21:40:09Z"
+    }
+  }
+}

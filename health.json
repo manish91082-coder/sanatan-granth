@@ -4,9 +4,9 @@
    "fails": 0,
    "last_error": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
    "last_error_at": "2026-12-04T00:03:59Z",
-   "last_ok": "2026-12-18T20:59:44Z",
-   "output_tokens": 2530,
-   "requests": 5,
+   "last_ok": "2026-12-18T22:01:12Z",
+   "output_tokens": 7996,
+   "requests": 16,
    "window": "2026-12-18"
   },
   "google_ai_studio:gemma-4-31b-it": {
@@ -17,20 +17,22 @@
    "window": "2026-11-17"
   },
   "groq:openai/gpt-oss-120b": {
-   "fails": 0,
-   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4035, Requested 4534. Please try again in 4.2",
-   "last_error_at": "2026-11-24T00:50:34Z",
+   "cooldown_until": "2026-12-18T22:36:13Z",
+   "fails": 1,
+   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199964, Requested 4762. Please try again in 34",
+   "last_error_at": "2026-12-18T22:01:12Z",
    "last_ok": "2026-12-18T20:59:44Z",
-   "output_tokens": 82526,
-   "requests": 98,
+   "output_tokens": 108716,
+   "reason": "daily_quota",
+   "requests": 144,
    "window": "2026-12-18"
   },
   "groq:qwen/qwen3.8-27b": {
    "fails": 0,
-   "last_ok": "2026-11-18T20:03:55Z",
-   "output_tokens": 2463,
-   "requests": 6,
-   "window": "2026-11-18"
+   "last_ok": "2026-12-18T22:01:12Z",
+   "output_tokens": 5418,
+   "requests": 10,
+   "window": "2026-12-18"
   },
   "openrouter:baidu/ernie-5.5-flash-preview:free": {
    "cooldown_until": "2026-12-19T00:48:34Z",
@@ -47,9 +49,9 @@
    "fails": 0,
    "last_error": "दिन का हमारा हिस्सा पूरा",
    "last_error_at": "2026-11-18T09:40:37Z",
-   "last_ok": "2026-12-18T20:59:44Z",
-   "output_tokens": 72326,
-   "requests": 9,
+   "last_ok": "2026-12-18T22:01:12Z",
+   "output_tokens": 207082,
+   "requests": 26,
    "window": "2026-12-18"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
@@ -95,22 +97,22 @@
  },
  "providers": {
   "google_ai_studio": {
-   "output_tokens": 2530,
-   "requests": 5,
+   "output_tokens": 7996,
+   "requests": 16,
    "window": "2026-12-18"
   },
   "groq": {
-   "output_tokens": 82526,
-   "requests": 98,
+   "output_tokens": 114134,
+   "requests": 154,
    "window": "2026-12-18"
   },
   "openrouter": {
    "exhausted_until": "2026-11-18T00:05:00Z",
-   "output_tokens": 72326,
-   "reported_at": "2026-12-18T20:00:55Z",
-   "reported_used": 4,
+   "output_tokens": 207082,
+   "reported_at": "2026-12-18T21:00:10Z",
+   "reported_used": 9,
    "reported_window": "2026-12-18",
-   "requests": 10,
+   "requests": 27,
    "window": "2026-12-18"
   },
   "ovh": {
@@ -119,6 +121,6 @@
    "window": "2026-12-18"
   }
  },
- "updated_at": "2026-12-18T20:59:44Z",
+ "updated_at": "2026-12-18T22:01:12Z",
  "version": 1
 }
