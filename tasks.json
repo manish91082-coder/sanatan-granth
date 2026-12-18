@@ -1,27 +1,28 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "7ba91e69c1ad7969",
+  "digest": "bc623c296319e766",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-18T23:21:25Z"
+  "updated_at": "2026-12-18T23:48:56Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261218.4",
+  "blocked_until": "2026-12-19T00:18:56Z",
   "enabled": true,
-  "fails": 0,
+  "fails": 1,
   "job_key": "722493ed84ba93c25ac05f9e6ee98b6f6ed7b421200d9f12e3b9dd09ab813a35",
   "last": {
-   "at": "2026-12-18T22:50:25Z",
-   "batch_id": "gita-1-e2e.20261218.3",
+   "at": "2026-12-18T23:48:36Z",
+   "batch_id": "gita-1-e2e.20261218.4",
    "rc": 75,
-   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50404901313",
-   "run": "50404901313",
-   "status": "blocked",
+   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
+   "ref": "blocked:run50406665986",
+   "run": "50406665986",
+   "status": "failed",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 4,
+    "api_calls": 33,
     "badges": {
      "C": 0,
      "D": 47
@@ -39,14 +40,15 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 54.9,
+    "seconds": 2816.7,
     "segments": 47
    }
   },
   "queued_at": "2026-12-18T23:01:22Z",
-  "replans": 3,
+  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "replans": 0,
   "seq": 4,
-  "status": "queued",
+  "status": "failed",
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
@@ -59,12 +61,13 @@
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
-  "blocked_until": "2026-12-18T22:58:51Z",
+  "batch_id": "gita-2-e2e.20261218.1",
   "enabled": true,
   "fails": 0,
-  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
-  "seq": 0,
-  "status": "blocked",
+  "job_key": "2365e64f60cf9bb697558cb354e2e985da58136c119b9423cfd8a9c851cf76a7",
+  "queued_at": "2026-12-18T23:48:56Z",
+  "seq": 1,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
