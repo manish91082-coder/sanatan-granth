@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 19 Dec 2026 03:51 IST (2026-12-18T22:21:20Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 19 Dec 2026 04:11 IST (2026-12-18T22:41:31Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -22,7 +22,7 @@
 | `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | चल सकता है | 16 / 300 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 26 / 40 |
 | `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | रुका: gone → 19 Dec 06:18 IST | 1 / 40 |
-| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | रुका: daily_quota → 19 Dec 04:06 IST | 144 / 800 |
+| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 144 / 800 |
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 10 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 0 / 2000 |
 | `gpt-oss-120b` | ovh | openai | जज | चल सकता है | 11 / 400 |
