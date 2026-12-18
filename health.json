@@ -55,25 +55,25 @@
    "window": "2026-12-18"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "cooldown_until": "2026-12-18T22:58:51Z",
-   "fails": 4,
+   "cooldown_until": "2026-12-18T23:58:36Z",
+   "fails": 5,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-18T22:48:51Z",
+   "last_error_at": "2026-12-18T23:48:36Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 15557,
+   "output_tokens": 17404,
    "reason": "rate_limited",
-   "requests": 22,
+   "requests": 33,
    "window": "2026-12-18"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-12-18T22:58:51Z",
-   "fails": 4,
+   "cooldown_until": "2026-12-18T23:58:36Z",
+   "fails": 5,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-18T22:48:51Z",
+   "last_error_at": "2026-12-18T23:48:36Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 11524,
+   "output_tokens": 15686,
    "reason": "rate_limited",
-   "requests": 22,
+   "requests": 33,
    "window": "2026-12-18"
   },
   "ovh:Qwen3.8-27B": {
@@ -84,14 +84,14 @@
    "window": "2026-11-17"
   },
   "ovh:gpt-oss-120b": {
-   "cooldown_until": "2026-12-18T22:58:51Z",
-   "fails": 4,
+   "cooldown_until": "2026-12-18T23:58:36Z",
+   "fails": 5,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-18T22:48:51Z",
+   "last_error_at": "2026-12-18T23:48:36Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 4602,
+   "output_tokens": 6994,
    "reason": "rate_limited",
-   "requests": 22,
+   "requests": 33,
    "window": "2026-12-18"
   }
  },
@@ -116,11 +116,11 @@
    "window": "2026-12-18"
   },
   "ovh": {
-   "output_tokens": 31683,
-   "requests": 66,
+   "output_tokens": 40084,
+   "requests": 99,
    "window": "2026-12-18"
   }
  },
- "updated_at": "2026-12-18T22:50:25Z",
+ "updated_at": "2026-12-18T23:48:36Z",
  "version": 1
 }
