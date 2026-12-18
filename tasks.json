@@ -1,27 +1,28 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "f898754ebe13336a",
+  "digest": "7066b1cd077b17a1",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-18T22:49:12Z"
+  "updated_at": "2026-12-18T22:50:43Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261218.3",
+  "blocked_until": "2026-12-18T22:58:51Z",
   "enabled": true,
   "fails": 0,
   "job_key": "df11e1132122e836fe8925aa6e57724c20ea3b4d497f5f28b3e645ed9e9ee087",
   "last": {
-   "at": "2026-12-18T22:48:51Z",
-   "batch_id": "gita-1-e2e.20261218.2",
+   "at": "2026-12-18T22:50:25Z",
+   "batch_id": "gita-1-e2e.20261218.3",
    "rc": 75,
    "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50397492835",
-   "run": "50397492835",
+   "ref": "blocked:run50404901313",
+   "run": "50404901313",
    "status": "blocked",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 33,
+    "api_calls": 4,
     "badges": {
      "C": 0,
      "D": 47
@@ -39,35 +40,42 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 2817.2,
+    "seconds": 54.9,
     "segments": 47
    }
   },
   "queued_at": "2026-12-18T22:49:12Z",
-  "replans": 2,
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
+  "replans": 3,
   "seq": 3,
-  "status": "queued",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
+  "blocked_until": "2026-12-18T22:58:51Z",
   "enabled": true,
   "fails": 0,
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
   "seq": 0,
-  "status": "pending",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
+  "blocked_until": "2026-12-18T22:58:51Z",
   "enabled": true,
   "fails": 0,
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
   "seq": 0,
-  "status": "pending",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
+  "blocked_until": "2026-12-18T22:58:51Z",
   "enabled": true,
   "fails": 0,
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
   "seq": 0,
-  "status": "pending",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "isha-e2e": {
