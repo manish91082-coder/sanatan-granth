@@ -1,287 +1,53 @@
 {
  "_meta": {
-  "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "feaf76aabca8c311",
+  "digest": "cf26f82d7eac27e9",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-18T14:04:19Z"
+  "updated_at": "2026-12-18T20:00:55Z"
  },
- "gita-1-2-e2e": {
-  "enabled": false,
+ "gita-1-e2e": {
+  "enabled": true,
   "fails": 0,
   "seq": 0,
   "status": "pending",
   "step": "pilot_e2e"
  },
- "gita-1-e2e": {
-  "batch_id": "gita-1-e2e.20261118.1",
-  "enabled": true,
-  "fails": 0,
-  "job_key": "fe2ac21105a634a7c598f3d9d1087255febe6017f1681b1b4c16669bc33abb3f",
-  "last": {
-   "at": "2026-11-18T09:12:00Z",
-   "batch_id": "gita-1-e2e.20261118.1",
-   "rc": 0,
-   "reason": null,
-   "ref": "pr:70",
-   "run": "44269317426",
-   "status": "done",
-   "summary": {
-    "agreement_rate": 0.851,
-    "api_calls": 40,
-    "badges": {
-     "C": 41,
-     "D": 6
-    },
-    "first_pass": 40,
-    "models": {
-     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
-     "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
-     "draft_c": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-     "judge1": "openrouter:baidu/ernie-5.5-flash-preview:free"
-    },
-    "pipeline_version": "pilot-e2e-0.7",
-    "resumed": [],
-    "seconds": 1748.2,
-    "segments": 47
-   }
-  },
-  "last_done": "2026-11-18T09:12:00Z",
-  "queued_at": "2026-11-18T08:42:25Z",
-  "replans": 0,
-  "seq": 1,
-  "status": "done",
-  "step": "pilot_e2e"
- },
  "gita-1-e2e-v08": {
-  "batch_id": "gita-1-e2e-v08.20261118.5",
   "enabled": true,
   "fails": 0,
-  "job_key": "7593465f71501743234085c9ea3b4b2045219bf22f9b945b567db113160fdabd",
-  "last": {
-   "at": "2026-11-18T19:06:45Z",
-   "batch_id": "gita-1-e2e-v08.20261118.5",
-   "rc": 0,
-   "reason": null,
-   "ref": "pr:74",
-   "run": "44371088141",
-   "status": "done",
-   "summary": {
-    "agreement_rate": 0.936,
-    "api_calls": 21,
-    "badges": {
-     "C": 45,
-     "D": 2
-    },
-    "first_pass": 44,
-    "models": {
-     "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
-     "draft_b": "google_ai_studio:gemini-3.5-flash-lite",
-     "draft_c": "groq:openai/gpt-oss-120b",
-     "judge1": "ovh:gpt-oss-120b"
-    },
-    "pipeline_version": "pilot-e2e-0.8",
-    "resumed": [
-     "draft_a"
-    ],
-    "seconds": 1937.8,
-    "segments": 47
-   }
-  },
-  "last_done": "2026-11-18T19:06:45Z",
-  "queued_at": "2026-11-18T18:01:01Z",
-  "replans": 0,
-  "seq": 5,
-  "status": "done",
+  "seq": 0,
+  "status": "pending",
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
-  "batch_id": "gita-2-e2e.20261118.1",
   "enabled": true,
   "fails": 0,
-  "job_key": "7358bcc700a0adab21fe30b298d3fe98b763c2758a44e3f0415039388bf9b567",
-  "last": {
-   "at": "2026-11-18T09:40:42Z",
-   "batch_id": "gita-2-e2e.20261118.1",
-   "rc": 0,
-   "reason": null,
-   "ref": "pr:71",
-   "run": "44273746222",
-   "status": "done",
-   "summary": {
-    "agreement_rate": 0.903,
-    "api_calls": 46,
-    "badges": {
-     "C": 70,
-     "D": 2
-    },
-    "first_pass": 65,
-    "models": {
-     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
-     "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
-     "draft_c": "groq:openai/gpt-oss-120b",
-     "judge1": "openrouter:baidu/ernie-5.5-flash-preview:free"
-    },
-    "pipeline_version": "pilot-e2e-0.7",
-    "resumed": [],
-    "seconds": 1684.0,
-    "segments": 72
-   }
-  },
-  "last_done": "2026-11-18T09:40:42Z",
-  "queued_at": "2026-11-18T09:12:20Z",
-  "replans": 0,
-  "seq": 1,
-  "status": "done",
+  "seq": 0,
+  "status": "pending",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
-  "batch_id": "gita-2-e2e-v08.20261118.3",
   "enabled": true,
   "fails": 0,
-  "job_key": "571001971763eb9dc4f4d935acf6c70f0f05ec8941cb27b89a110cef3978ea0b",
-  "last": {
-   "at": "2026-11-18T20:04:01Z",
-   "batch_id": "gita-2-e2e-v08.20261118.3",
-   "rc": 0,
-   "reason": null,
-   "ref": "pr:76",
-   "run": "44382876963",
-   "status": "done",
-   "summary": {
-    "agreement_rate": 0.889,
-    "api_calls": 47,
-    "badges": {
-     "C": 67,
-     "D": 5
-    },
-    "first_pass": 64,
-    "models": {
-     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
-     "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
-     "draft_c": "groq:qwen/qwen3.8-27b",
-     "judge1": "ovh:gpt-oss-120b"
-    },
-    "pipeline_version": "pilot-e2e-0.8",
-    "resumed": [],
-    "seconds": 1344.1,
-    "segments": 72
-   }
-  },
-  "last_done": "2026-11-18T20:04:01Z",
-  "queued_at": "2026-11-18T19:41:18Z",
-  "replans": 0,
-  "seq": 3,
-  "status": "done",
+  "seq": 0,
+  "status": "pending",
   "step": "pilot_e2e"
  },
  "isha-e2e": {
-  "batch_id": "isha-e2e.20261218.36",
+  "batch_id": "isha-e2e.20261218.1",
   "enabled": true,
   "fails": 0,
-  "job_key": "db2222b63f735d8a3b40d2fc549311f2ee1bed5cfc20c370d255c2b90bd05f74",
-  "last": {
-   "at": "2026-12-18T00:48:41Z",
-   "batch_id": "isha-e2e.20261218.36",
-   "rc": 0,
-   "reason": null,
-   "ref": "pr:113",
-   "run": "50189904040",
-   "status": "done",
-   "summary": {
-    "agreement_rate": 0.611,
-    "api_calls": 51,
-    "badges": {
-     "C": 13,
-     "D": 5
-    },
-    "first_pass": 11,
-    "models": {
-     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
-     "draft_b": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-     "draft_c": "groq:openai/gpt-oss-120b",
-     "judge1": "groq:openai/gpt-oss-120b"
-    },
-    "pipeline_version": "pilot-e2e-0.8",
-    "resumed": [
-     "draft_a"
-    ],
-    "seconds": 2234.4,
-    "segments": 18
-   }
-  },
-  "last_done": "2026-12-18T00:48:41Z",
-  "queued_at": "2026-12-18T00:10:38Z",
-  "replans": 0,
-  "seq": 36,
-  "status": "done",
+  "job_key": "8df215ef0fc5ee1e2621a1d06a4074488d3f197c061dcc7252cc4b10e3918862",
+  "queued_at": "2026-12-18T20:00:55Z",
+  "seq": 1,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "judge-requal": {
-  "batch_id": "judge-requal.20261216.5",
   "enabled": true,
   "fails": 0,
-  "job_key": "d27cd6818dcbb7dd08c9f5e46963cf5b718ff6e71410e8e5c6862d5a4642a430",
-  "last": {
-   "at": "2026-12-16T02:11:25Z",
-   "batch_id": "judge-requal.20261216.5",
-   "rc": 0,
-   "reason": null,
-   "ref": "run:49698110273",
-   "run": "49698110273",
-   "status": "done",
-   "summary": {
-    "items": 17,
-    "judges": [
-     {
-      "catch_rate": 1.0,
-      "judge": "ovh:Qwen3.5-397B-A17B",
-      "judged": 17,
-      "verdict": "सीमा के ऊपर"
-     },
-     {
-      "catch_rate": 1.0,
-      "judge": "ovh:DeepSeek-V4.1-Flash-1017",
-      "judged": 17,
-      "verdict": "सीमा के ऊपर"
-     },
-     {
-      "catch_rate": 1.0,
-      "judge": "ovh:gpt-oss-120b",
-      "judged": 17,
-      "verdict": "सीमा के ऊपर"
-     },
-     {
-      "catch_rate": 1.0,
-      "judge": "groq:openai/gpt-oss-120b",
-      "judged": 17,
-      "verdict": "सीमा के ऊपर"
-     },
-     {
-      "catch_rate": 1.0,
-      "judge": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "judged": 17,
-      "verdict": "सीमा के ऊपर"
-     },
-     {
-      "catch_rate": 0.941,
-      "judge": "google_ai_studio:gemini-3.5-flash-lite",
-      "judged": 17,
-      "verdict": "सीमा के ऊपर"
-     },
-     {
-      "judge": "openrouter:baidu/ernie-5.5-flash-preview:free",
-      "judged": 0,
-      "verdict": "फ़ैसला नहीं (कम उत्तर)"
-     }
-    ]
-   }
-  },
-  "last_done": "2026-12-16T02:11:25Z",
-  "queued_at": "2026-12-16T02:03:24Z",
-  "replans": 0,
-  "seq": 5,
-  "status": "done",
+  "seq": 0,
+  "status": "pending",
   "step": "judge_test"
  }
 }
