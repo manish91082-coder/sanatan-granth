@@ -1,0 +1,895 @@
+{
+  "key": {
+    "text": "gita",
+    "chapters": [
+      "2"
+    ],
+    "pipeline_version": "pilot-e2e-0.8",
+    "source_sha256": "3c9497d741d16b5cbdda456018b16aa9b9dc3e7d62c7bab7ac57c3070f8477be",
+    "mock": false
+  },
+  "stages": {
+    "draft_a": {
+      "model": "google_ai_studio:gemini-3.5-flash-lite",
+      "items": {
+        "gita:2.1": {
+          "en": "Sanjaya said: To him who was thus overcome by pity, with eyes full of tears and distressed, Madhusudana spoke these words.",
+          "hi": "संजय बोले: उस प्रकार कृपा से व्याप्त, आँसुओं से परिपूर्ण और व्याकुल नेत्रों वाले, शोक करते हुए उस अर्जुन से मधुसूदन ने यह वचन कहा।"
+        },
+        "gita:2.2": {
+          "en": "The blessed Lord said: Whence has this delusion come upon you, O Arjuna, in this crisis, which is un-Aryan, heavenly-barring, and disgraceful?",
+          "hi": "श्री भगवान बोले: हे अर्जुन! इस विषम अवसर पर तुम्हें यह मलिनता कहाँ से प्राप्त हुई, जो अनार्यों द्वारा सेवित, स्वर्ग को न देने वाली और कीर्ति को नाश करने वाली है?"
+        },
+        "gita:2.4": {
+          "en": "Arjuna said: How shall I fight Bhishma and Drona in battle with arrows, O Madhusudana, when they are worthy of worship, O destroyer of foes?",
+          "hi": "अर्जुन बोले: हे मधुसूदन! मैं युद्ध में बाणों से भीष्म और द्रोण के विरुद्ध कैसे लड़ूँगा? हे अरुसूदन! वे दोनों ही पूजा के योग्य हैं।"
+        },
+        "gita:2.5": {
+          "en": "Indeed, without killing these great-souled gurus, it is better to eat even the food of begging in this world. But having killed these gurus, who desire wealth and desires, I would enjoy here pleasures stained with blood.",
+          "hi": "इन महानुभाव गुरुओं को न मारकर इस लोक में भिक्षा का अन्न खाना भी कल्याणकारी है। परंतु अर्थ और काम की इच्छा वाले इन गुरुओं को मारकर यहीं पर रुधिर से सने हुए भोगों को भोगूँगा।"
+        },
+        "gita:2.6": {
+          "en": "Nor do we know which is better for us—whether we should conquer them or they should conquer us. Standing before us are those sons of Dhritarashtra, by killing whom we do not even desire to live.",
+          "hi": "हम यह भी नहीं जानते कि हमारे लिए कौन सा श्रेष्ठ है—हम उन्हें जीतें या वे हमें जीतें। जिन्हें मारकर हम जीना भी नहीं चाहते, वे ही धृतराष्ट्र के पुत्र हमारे मुकाबले में सामने खड़े हैं।"
+        },
+        "gita:2.7": {
+          "en": "My nature is stricken by the flaw of pity, my mind is bewildered about duty. I ask you: tell me for sure what is better. I am your disciple, instruct me; I have surrendered to you.",
+          "hi": "कृपणादोष से उपहत स्वभाव वाला और धर्म के विषय में मोहित चित्त हुआ मैं आपसे पूछता हूँ। जो कल्याणकारी हो, उसे निश्चित रूप से मेरे लिए कहिए। मैं आपका शिष्य हूँ, मुझे उपदेश दीजिए, जो आपकी शरण में आया है।"
+        },
+        "gita:2.8": {
+          "en": "For I do not see what would remove this grief which dries up my senses, even if I were to obtain an unrivalled and prosperous kingdom on earth and lordship over the gods.",
+          "hi": "क्योंकि मैं ऐसा उपाय नहीं देखता जो मेरी इंद्रियों को सुखाने वाले इस शोक को दूर कर सके, भले ही मुझे पृथ्वी पर निष्कंटक और समृद्ध राज्य तथा देवताओं का आधिपत्य भी प्राप्त हो जाए।"
+        },
+        "gita:2.9": {
+          "en": "Sanjaya said: Having thus spoken to Hrishikesha, Gudakesha, the scorcher of foes, said to Govinda, 'I will not fight,' and fell silent.",
+          "hi": "संजय बोले: परन्तप गुडाकेश (अर्जुन) हृषीकेश से ऐसा कहकर और गोविन्द से 'युद्ध नहीं करूँगा' ऐसा बोलकर चुप हो गए।"
+        },
+        "gita:2.10": {
+          "en": "To him, who was grieving in the midst of both armies, Hrishikesha, as if smiling, spoke these words, O Bharata.",
+          "hi": "हे भारत! दोनों सेनाओं के बीच में शोक करते हुए उस अर्जुन से हृषीकेश ने मानो हँसते हुए यह वचन कहा।"
+        },
+        "gita:2.11": {
+          "en": "The blessed Lord said: You grieve for those who should not be grieved for, and you speak words of wisdom. The wise do not grieve for the dead or for the living.",
+          "hi": "श्री भगवान बोले: तुम शोक न करने योग्य लोगों के लिए शोक करते हो और पण्डितों जैसी बातें करते हो। जीवित और मृत लोगों के लिए पण्डितजन शोक नहीं करते।"
+        },
+        "gita:2.12": {
+          "en": "Never at any time was I not, nor were you, nor these rulers of men, nor shall all of us cease to be hereafter.",
+          "hi": "न तो ऐसा ही है कि मैं किसी काल में नहीं था, और न तुम या ये राजा लोग ही नहीं थे। और न ऐसा ही है कि हम सब इसके आगे नहीं रहेंगे।"
+        },
+        "gita:2.13": {
+          "en": "Just as in this body the embodied soul passes into childhood, youth, and old age, so also it obtains another body. The wise person is not deluded about this.",
+          "hi": "जैसे इस शरीर में देही (आत्मा) की कुमार, युवा और वृद्धावस्था होती है, वैसे ही अन्य शरीर की प्राप्ति होती है। धीर पुरुष इसमें मोहित नहीं होता।"
+        },
+        "gita:2.14": {
+          "en": "Contacts of matter, O son of Kunti, give rise to cold and heat, pleasure and pain. They come and go, they are impermanent; endure them, O Bharata.",
+          "hi": "हे कौन्तेय! इन्द्रियों और विषयों के संयोग सर्दी-गर्मी और सुख-दुःख को देने वाले हैं। वे आने-जाने वाले और अनित्य हैं, इसलिए हे भारत! उन्हें सहन करो।"
+        },
+        "gita:2.15": {
+          "en": "For the man whom these do not afflict, O best of men, who is balanced in pleasure and pain, and is wise, he is fit for immortality.",
+          "hi": "हे पुरुषर्षभ! जिस पुरुष को ये व्याकुल नहीं करते, जो सुख-दुःख में समान और धीर है, वह अमरत्व के योग्य बनता है।"
+        },
+        "gita:2.16": {
+          "en": "There is no coming to be of the non-existent, there is no ceasing to be of the existent. The final truth of both these has been seen by the seers of truth.",
+          "hi": "असत् का कोई अस्तित्व नहीं है और सत् का कभी अभाव नहीं होता। इन दोनों का ही अंत तत्त्वदर्शियों द्वारा देखा गया है।"
+        },
+        "gita:2.17": {
+          "en": "Know that to be indestructible by which all this is pervaded. No one is able to bring about the destruction of this imperishable one.",
+          "hi": "उसी को अविनाश जान जिससे यह सब व्याप्त है। इस अव्यय का विनाश करने में कोई भी समर्थ नहीं है।"
+        },
+        "gita:2.18": {
+          "en": "These bodies of the eternal, indestructible, immeasurable embodied soul are said to have an end. Therefore fight, O Bharata.",
+          "hi": "नित्य, अविनाशी और अप्रमेय शरीरधारी (आत्मा) के ये शरीर अंत वाले कहे गए हैं। इसलिए हे भारत! युद्ध करो।"
+        },
+        "gita:2.19": {
+          "en": "He who knows him as the slayer and he who thinks of him as the slain, both of them know not. He slays not, nor is he slain.",
+          "hi": "जो इस (आत्मा) को मारनेवाला समझता है और जो इसको मरा हुआ मानता है, वे दोनों ही नहीं जानते। यह न मारता है और न मारा जाता है।"
+        },
+        "gita:2.20": {
+          "en": "He is not born, nor does he ever die; having been, he does not ever cease to be again. Unborn, eternal, permanent, primeval, he is not slain when the body is slain.",
+          "hi": "यह न कभी जन्मता है और न मरता है, न ही यह कभी होकर फिर होनेवाला है। यह अजन्मा, नित्य, शाश्वत और पुराण (सनातन) है; शरीर के मारे जाने पर भी यह नहीं मारा जाता है।"
+        },
+        "gita:2.21": {
+          "en": "He who knows this indestructible, eternal, unborn, inexhaustible, O Partha, how and whom does that man cause to be slain, whom does he slay?",
+          "hi": "हे पार्थ! जो पुरुष इस (आत्मा) को अविनाशी, नित्य, अजन्मा और अव्ययी जानता है, वह पुरुष किसको मरवाता है और किसको मारता है?"
+        },
+        "gita:2.22": {
+          "en": "As a man, casting off worn-out garments, takes other new ones, so the embodied entity, casting off worn-out bodies, enters into other new ones.",
+          "hi": "जैसे मनुष्य पुराने वस्त्रों को त्यागकर दूसरे नए वस्त्रों को ग्रहण करता है, वैसे ही देही (आत्मा) पुराने शरीरों को त्यागकर दूसरे नए (शरीरों) को प्राप्त होता है।"
+        },
+        "gita:2.23": {
+          "en": "Weapons do not cut him, fire does not burn him, water does not wet him, and wind does not dry him.",
+          "hi": "इसे शस्त्र नहीं काटते, इसे अग्नि नहीं जलाती, इसे जल नहीं गीला करता और वायु इसे नहीं सुखाता।"
+        },
+        "gita:2.24": {
+          "en": "He is uncleavable, he is unburnable, he is unwettable and also unturchable (un-dryable); eternal, all-pervading, stable, immovable, he is ancient.",
+          "hi": "यह (आत्मा) अच्छेद्य है, यह अदाह्य है, यह अक्लेद्य और अशोष्य ही है। यह नित्य, सर्वगत, स्थाणु (स्थिर), अचल और सनातन है।"
+        },
+        "gita:2.25": {
+          "en": "He is called unmanifest, he is unthinkable, he is unchangeable. Therefore, knowing him thus, you should not grieve.",
+          "hi": "यह अव्यक्त कहा जाता है, यह अचिंत्य कहा जाता है, यह विकारों से रहित कहा जाता है। अतः ऐसा जानकर इसके लिए तुम शोक करने के योग्य नहीं हो।"
+        },
+        "gita:2.26": {
+          "en": "And if you think of him as constantly born and constantly dead, even then, O mighty-armed, you should not thus grieve.",
+          "hi": "किंतु यदि तुम इस (आत्मा) को सदा जन्मनेवाला और सदा मरनेवाला मानते हो, तो भी हे महाबाहो! तुम इस प्रकार शोक करने के योग्य नहीं हो।"
+        },
+        "gita:2.27": {
+          "en": "For death is certain for one who is born, and birth is certain for one who is dead. Therefore, over the unavoidable, you should not grieve.",
+          "hi": "क्योंकि जन्मे हुए की मृत्यु निश्चित है और मरे हुए का जन्म निश्चित है। इसलिए जो अपरिहार्य (अनिवार्य) अर्थ है, उसके विषय में तुम शोक करने के योग्य नहीं हो।"
+        },
+        "gita:2.28": {
+          "en": "Beings are unmanifest in the beginning, manifest in the middle, O Bharata, and unmanifest in their destruction indeed. What is there to lament over?",
+          "hi": "हे भारत! प्राणी आरंभ में अव्यक्त हैं, मध्य में व्यक्त हैं और अंत में अव्यक्त ही हैं। फिर वहाँ क्या विलाप करना है?"
+        },
+        "gita:2.29": {
+          "en": "One looks upon him as a marvel, another speaks of him likewise as a marvel, and another hears of him as a marvel; and even after hearing, no one whatsoever knows him.",
+          "hi": "कोई इसे आश्चर्य की तरह देखता है, वैसे ही दूसरा इसके बारे में आश्चर्य की तरह बोलता है, और दूसरा इसके बारे में आश्चर्य की तरह सुनता है, तथा सुनकर भी कोई भी इसे नहीं जानता है।"
+        },
+        "gita:2.30": {
+          "en": "This embodied one in the body of everyone is ever unslayable, O Bharata. Therefore, you should not grieve for all beings.",
+          "hi": "हे भारत! यह देही सबके शरीर में सदा ही वध के अयोग्य है। इसलिए तुम संपूर्ण प्राणियों के लिए शोक करने के योग्य नहीं हो।"
+        },
+        "gita:2.31": {
+          "en": "And looking even at your own duty, you should not tremble. For there is nothing better for a kshatriya than a righteous battle.",
+          "hi": "अपने स्वधर्म को देखकर भी तुम काँपने के योग्य नहीं हो। क्योंकि क्षत्रिय के लिए धर्मयुक्त युद्ध से बढ़कर अन्य कोई कल्याणकारी कर्तव्य नहीं है।"
+        },
+        "gita:2.32": {
+          "en": "And when obtained by chance, an open door to heaven, happy are the kshatriyas, O Partha, who obtain such a battle.",
+          "hi": "हे पार्थ! अपने-आप प्राप्त हुए और खुले हुए स्वर्ग के द्वाररूप ऐसे युद्ध को भाग्यशाली क्षत्रिय ही पाते हैं।"
+        },
+        "gita:2.33": {
+          "en": "Now if you will not perform this righteous warfare, then, abandoning your own duty and fame, you will incur sin.",
+          "hi": "किंतु यदि तुम इस धर्मयुक्त संग्राम को नहीं करोगे, तब अपने स्वधर्म और कीर्ति को त्यागकर पाप को प्राप्त होगे।"
+        },
+        "gita:2.34": {
+          "en": "And beings will recount your unending infamy. And to the honored, infamy is worse than death.",
+          "hi": "और प्राणी तुम्हारी बहुत समय तक रहनेवाली अपकीर्ति को कहेंगे। सम्मानित व्यक्ति के लिए अपकीर्ति मरण से भी अधिक होती है।"
+        },
+        "gita:2.35": {
+          "en": "The mighty warriors will think you have withdrawn from battle out of fear; and you, to whom they held you in high esteem, will attain lowliness.",
+          "hi": "महान योद्धा तुम्हें भय के कारण युद्ध से हटा हुआ मानेंगे। और जिनके लिए तुम बहुत आदरणीय रहे हो, उनके बीच तुम लघुता को प्राप्त होगे।"
+        },
+        "gita:2.36": {
+          "en": "Your enemies will speak many unspeakable words, disparaging your power; what could be more painful than that?",
+          "hi": "आपके शत्रु आपकी सामर्थ्य की निंदा करते हुए बहुत से न कहने योग्य वचन कहेंगे। उससे अधिक दुःखदायक क्या होगा?"
+        },
+        "gita:2.37": {
+          "en": "Either killed you will obtain heaven, or having conquered you will enjoy the earth; therefore stand up, O son of Kunti, determined for battle.",
+          "hi": "मारकर अथवा मारे जाकर तुम स्वर्ग प्राप्त करोगे, या जीतकर पृथ्वी का उपभोग करोगे; इसलिए हे कौन्तेय, युद्ध के लिए निश्चय करके खड़े हो जाओ।"
+        },
+        "gita:2.38": {
+          "en": "Making pleasure and pain, gain and loss, victory and defeat the same, then engage in battle; thus you will not incur sin.",
+          "hi": "सुख और दुःख को, लाभ और हानि को, जय और पराजय को समान करके, तब युद्ध के लिए जुटो; इस प्रकार तुम पाप को प्राप्त नहीं होगे।"
+        },
+        "gita:2.49": {
+          "en": "Far inferior indeed is action to the Yoga of intellect, O Dhananjaya; seek refuge in the intellect; wretched are the motive-seekers of fruit.",
+          "hi": "बुद्धि योग की अपेक्षा कर्म अत्यंत ही हीन है, हे धनंजय; बुद्धि में शरण खोजो; फल के हेतु बनने वाले कृपण (दीन) हैं।"
+        },
+        "gita:2.44": {
+          "en": "Of those attached to enjoyment and lordship, whose minds are stolen away by that, the resolute intellect is not produced in Samadhi.",
+          "hi": "भोग और ऐश्वर्य में आसक्त हुए, जिनके चित्त उससे अपहृत हो गए हैं, उनकी समाधि में निश्चयात्मिका बुद्धि नहीं विहित होती है।"
+        },
+        "gita:2.41": {
+          "en": "The resolute intellect is single here, O descendant of Kuru; many-branched indeed and endless are the intellects of the irresolute.",
+          "hi": "हे कुरुनंदन, यहाँ निश्चयात्मिका बुद्धि एक ही होती है; किंतु अनिर्णयी लोगों की बुद्धियाँ अनन्त और बहुत शाखाओं वाली होती हैं।"
+        },
+        "gita:2.42": {
+          "en": "This flowery speech which the unwise utter, devoted to Vedic statements, O Partha, saying 'there is nothing else',",
+          "hi": "इस पुष्पित वाणी को जो अज्ञानी लोग कहते हैं, जो वेदवाद में रत हैं, हे पार्थ, 'अन्य कुछ नहीं है' ऐसा कहने वाले,न"
+        },
+        "gita:2.45": {
+          "en": "The Vedas deal with the three attributes; become free from the three attributes, O Arjuna, free from dualities, ever established in pure sattva, free from acquisition and preservation, self-possessed.",
+          "hi": "वेद तीनों गुणों के विषय वाले हैं; हे अर्जुन, तीनों गुणों से रहित हो जाओ। द्वंद्वों से रहित, नित्य सत्त्व में स्थित, योग-क्षेम से रहित और स्वाधीन बनो।"
+        },
+        "gita:2.50": {
+          "en": "He who is endowed with intellect casts off here both good and evil deeds; therefore apply yourself to Yoga; Yoga is skill in actions.",
+          "hi": "बुद्धि से युक्त पुरुष यहाँ शुभ और अशुभ दोनों कर्मों को त्याग देता है; इसलिए योग के लिए जुट जाओ, योग कर्मों में कौशल है।"
+        },
+        "gita:2.43": {
+          "en": "Full of desires, having heaven as their supreme goal, producing birth as the fruit of action, abounding in specific rites for the attainment of enjoyment and lordship.",
+          "hi": "कामनाओं वाले, स्वर्ग को परम मानने वाले, जन्म रूप कर्मफल को देने वाले, भोग और ऐश्वर्य की गति के प्रति विशेष क्रियाओं से बहुल।"
+        },
+        "gita:2.48": {
+          "en": "Established in Yoga, perform actions, having abandoned attachment, O Dhananjaya, being indifferent to success and failure; equanimity is called Yoga.",
+          "hi": "योग में स्थित होकर कर्म करो, आसक्ति को त्यागकर, हे धनंजय, सिद्धि और असिद्धि में समान होकर; समता योग कहलाता है।"
+        },
+        "gita:2.40": {
+          "en": "In this there is no destruction of the initiated effort, nor is any adverse result found; even a little of this righteous practice delivers one from great fear.",
+          "hi": "इसमें आरंभ किए गए कर्म का नाश नहीं होता है और कोई विपरीत फल नहीं पाया जाता है; इस धर्म का थोड़ा सा भी अभ्यास बड़े भय से बचाता है।"
+        },
+        "gita:2.51": {
+          "en": "Indeed, the wise, endowed with intellect, having abandoned the fruit born of action, freed from the bondage of birth, go to the abode free from ailments.",
+          "hi": "बुद्धि से युक्त ज्ञानी जन कर्म से उत्पन्न फल को त्यागकर, जन्म के बंधन से पूरी तरह मुक्त होकर, अनामय (निरोग/विकाररहित) पद को प्राप्त होते हैं।"
+        },
+        "gita:2.46": {
+          "en": "As much use as there is in a well filled with water from all sides, so much is that in all the Vedas for a knower of Brahman.",
+          "hi": "कुएँ का उस समय उतना ही उपयोग होता है जब सब ओर से जल से परिपूर्ण हो; ऐसा ही सब वेदों में उस ब्राह्मण के लिए है जो जानता है।"
+        },
+        "gita:2.47": {
+          "en": "Your right is to action alone, never to its fruits at any time; do not be motivated by the fruit of action, nor let your attachment be to inaction.",
+          "hi": "तुम्हारा अधिकार केवल कर्म करने में ही है, उसके फलों में कभी नहीं; तुम कर्मफल के हेतु मत बनो, और तुम्हारी अकर्मणिता में भी आसक्ति न हो।"
+        },
+        "gita:2.39": {
+          "en": "This intellect has been declared to you in Sankhya, now hear this in Yoga; endowed with this intellect, O Partha, you will cast off the bondage of action.",
+          "hi": "यह बुद्धि सांख्य में तुम्हारे लिए कही गई, अब इसे योग में सुनो; हे पार्थ, ऐसी बुद्धि से युक्त होकर तुम कर्म के बंधन को त्याग दोगे।"
+        },
+        "gita:2.53": {
+          "en": "When your intellect, bewildered by what is heard, shall stand firm and immovable in Samadhi, then you will attain Yoga.",
+          "hi": "श्रुति से विचलित तुम्हारी बुद्धि जब समाधि में अचल और स्थिर रहेगी, तब तुम योग को प्राप्त होगे।"
+        },
+        "gita:2.52": {
+          "en": "When your intellect shall cross beyond the mire of delusion, then you will attain indifference to what is to be heard and what has been heard.",
+          "hi": "जब तेरी बुद्धि मोह रूपी दलदल को पार कर जाएगी, तब तू सुने जाने वाले और सुने जा चुके (समस्त विषयों) के प्रति निर्वेद (वैराग्य) को प्राप्त हो जाएगा।"
+        },
+        "gita:2.55": {
+          "en": "The Blessed Lord said: When a man abandons, O Partha, all desires of the mind, satisfied in the self alone by the self, then he is called of steady wisdom.",
+          "hi": "श्रीभगवान् बोले: हे पार्थ, जब मनुष्य मन में स्थित सम्पूर्ण कामनाओं को भली-भाँति त्याग देता है और आत्मा से आत्मा में ही संतुष्ट रहता है, तब वह स्थितप्रज्ञ कहा जाता है।"
+        },
+        "gita:2.56": {
+          "en": "He whose mind is unperturbed in sorrows, who is free from longing in pleasures, and from whom attachment, fear, and anger have departed, is called a sage of steady intellect.",
+          "hi": "दुःखों की प्राप्ति में जिसके मन में उद्वेग नहीं होता, सुखों की प्राप्ति में जो सर्वथा स्पृहारहित है तथा जिसके राग, भय और क्रोध नष्ट हो गए हैं, वह मुनि स्थिरबुद्धि कहलाता है।"
+        },
+        "gita:2.57": {
+          "en": "He who is without affection anywhere, who, upon obtaining various good or evil things, neither rejoices nor hates, his wisdom is firmly established.",
+          "hi": "जो पुरुष सर्वत्र स्नेहहीन है और उस-उस शुभ या अशुभ वस्तु को प्राप्त करके न प्रसन्न होता है और न द्वेष करता है, उसकी बुद्धि स्थिर है।"
+        },
+        "gita:2.58": {
+          "en": "And when he draws in completely the senses from the objects of the senses, as a tortoise draws in its limbs from all sides, his wisdom is firmly established.",
+          "hi": "और कछुआ जैसे अपने अंगों को सब ओर से समेट लेता है, वैसे ही जब यह पुरुष इंद्रियों کے विषयों से इंद्रियों को सब प्रकार से हटा लेता है, तब उसकी बुद्धि स्थिर होती है।"
+        },
+        "gita:2.59": {
+          "en": "Objects of sense turn away from the abstinent man, leaving the relish. Even the relish turns away from him after the Supreme is seen.",
+          "hi": "विषय-भोग से रहित मनुष्य के केवल विषय तो निवृत्त हो जाते हैं, किंतु रस (आसक्ति) निवृत्त नहीं होता। इस पर को देखने वाले का तो रस भी निवृत्त हो जाता है।"
+        },
+        "gita:2.60": {
+          "en": "The turbulent senses, O son of Kunti, do violently carry away the mind of even a wise man who is striving.",
+          "hi": "हे कौन्तेय, प्रयत्नशील बुद्धिमान् मनुष्य के भी प्रमथी (मथ डालने वाले) इंद्रियाँ मन को बलपूर्वक हर लेती हैं।"
+        },
+        "gita:2.61": {
+          "en": "Having restrained all these, he should sit, yoked, intent on Me. He whose senses are under control, his wisdom is firmly established.",
+          "hi": "उन संपूर्ण इंद्रियों को संयम में करके, योगी (युक्त) मत्पर (मेरे परायण) होकर बैठे। जिसकी इंद्रियाँ वश में हैं, उसकी बुद्धि स्थिर है।"
+        },
+        "gita:2.62": {
+          "en": "While dwelling on the objects of sense, attachment arises in a man to them; from attachment arises desire; from desire anger arises.",
+          "hi": "विषयों का चिंतन करने वाले पुरुष की उन विषयों में आसक्ति उत्पन्न हो जाती है, आसक्ति से कामना उत्पन्न होती है और कामना से क्रोध उत्पन्न होता है।"
+        },
+        "gita:2.63": {
+          "en": "From anger arises delusion; from delusion confusion of memory; from confusion of memory loss of intellect; from loss of intellect he perishes.",
+          "hi": "क्रोध से मोह उत्पन्न होता है, मोह से स्मृति का भ्रम होता है, स्मृति के भ्रम से बुद्धि का नाश होता है और बुद्धि के नाश से वह पुरुष नष्ट हो जाता है।"
+        },
+        "gita:2.64": {
+          "en": "But he who moves among the objects with the senses freed from attraction and repulsion, under the control of the self, the self-governed attains clarity.",
+          "hi": "किन्तु अपने अधीन की हुई इंद्रियों द्वारा राग-द्वेष से रहित होकर विषयों में विचरता हुआ स्वाधीन अंतःकरण वाला पुरुष प्रसाद (शांति) को प्राप्त होता है।"
+        },
+        "gita:2.65": {
+          "en": "In clarity, there is the cessation of all sorrows for him. For the intellect of the tranquil-minded soon becomes firmly established.",
+          "hi": "प्रसाद (शांति) के प्राप्त होने पर उसके संपूर्ण दुःखों का अभाव हो जाता है और उस प्रसन्न चित्त वाले की बुद्धि शीघ्र ही सब ओर से स्थिर हो जाती है।"
+        },
+        "gita:2.66": {
+          "en": "There is no intellect for the unintegrated, and no concentration for the unintegrated. For the unconciliated, there is no peace, and for the peaceless, whence is happiness?",
+          "hi": "अयुक्त (असंयमी) मनुष्य की बुद्धि नहीं होती और अयुक्त मनुष्य के अंतःकरण में भावना (शांति) नहीं होती तथा भावनाहीन मनुष्य को शांति नहीं मिलती और अशांत मनुष्य को सुख कहाँ से मिलेगा?"
+        },
+        "gita:2.67": {
+          "en": "For the mind which follows in the wake of the roaming senses, that carries away his wisdom, as the wind a boat upon the waters.",
+          "hi": "क्योंकि जैसे जल में नाव को वायु हर लेती है (मार्ग से भटका देती है), वैसे ही विचरण करने वाली इंद्रियों में से जिसके साथ मन रहता है, वह इसके मन को हर लेता है।"
+        },
+        "gita:2.68": {
+          "en": "Therefore, O mighty-armed, whose senses are completely restrained from the objects of the senses, his wisdom is firmly established.",
+          "hi": "इसलिए, हे महाबाहु, जिस पुरुष की इंद्रियाँ इंद्रियों के विषयों से सब प्रकार से निगृहीत (वश में की हुई) हैं, उसकी बुद्धि स्थिर है।"
+        },
+        "gita:2.69": {
+          "en": "What is night for all beings, in that the self-controlled man wakes. That in which beings are awake is night for the sage who sees.",
+          "hi": "जो सब भूतों के लिए रात्रि (अज्ञान) है, उसमें संयमी पुरुष जागता है और जिसमें सब भूत जागते हैं, वह देखने वाले मुनि के लिए रात्रि है।"
+        },
+        "gita:2.70": {
+          "en": "He obtains peace into whom all desires enter as waters enter the ocean, which is filled from all sides and remains unmoved—not the desirer of desires.",
+          "hi": "जैसे सब ओर से परिपूर्ण, अचल प्रतिष्ठा वाले समुद्र में जल प्रवेश करता है, वैसे ही सब कामनाएं जिस पुरुष में प्रवेश करती हैं, वह शांति को प्राप्त होता है, कामनाओं को चाहने वाला नहीं।"
+        },
+        "gita:2.71": {
+          "en": "The man who abandons all desires, and moves about without longing, free from the sense of 'I' and 'mine', he attains peace.",
+          "hi": "जो पुरुष संपूर्ण कामनाओं को त्यागकर निःस्पृह, ममताहीन और अहंकाररहित होकर विचरता है, वह शांति को प्राप्त होता है।"
+        },
+        "gita:2.72": {
+          "en": "This is the divine state, O Partha. Reaching this, one is not deluded. Staying in this even at the end of life, one attains the state of ultimate liberation in Brahman.",
+          "hi": "हे पार्थ, यह ब्राह्मी स्थिति (ब्रह्म को प्राप्त कराने वाली स्थिति) है। इसे पाकर कोई मोहित नहीं होता। अंतकाल में भी इसमें स्थित होकर ब्रह्म-निर्वाण को प्राप्त होता है।"
+        },
+        "gita:2.3": {
+          "en": "Do not yield to cowardice, O son of Pritha, it does not befit you. Abandoning this petty weakness of heart, arise, O scorcher of foes!",
+          "hi": "हे पार्थ, नपुंसकता को मत प्राप्त हो, यह तुझमें उचित नहीं जान पड़ती। हृदय की इस तुच्छ दुर्बलता को त्यागकर उठ, हे परंतप!"
+        },
+        "gita:2.54": {
+          "en": "Arjuna said: O Keshava, what is the description of the man of steady wisdom, who is merged in the superconscious state? How does the man of steady wisdom speak? How does he sit? How does he walk?",
+          "hi": "अर्जुन बोले: हे केशव! समाधि में स्थित स्थिरप्रज्ञ (स्थिर बुद्धि वाले) का क्या लक्षण है? स्थिरबुद्धि पुरुष कैसे बोलता है? कैसे बैठता है? और कैसे चलता है?"
+        }
+      },
+      "saved_at": "2026-12-18T23:49:42Z"
+    },
+    "draft_b": {
+      "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "items": {
+        "gita:2.1": {
+          "en": "Sanjaya said: To him, thus filled with compassion, with eyes full of tears and agitated, Madhusudana spoke this sentence.",
+          "hi": "संजय ने कहा: उसको इस प्रकार करुणा से भरा हुआ, आँसू भरी आँखों वाला, व्याकुल देखकर, मधुसूदन ने यह वाक्य कहा।"
+        },
+        "gita:2.2": {
+          "en": "The Blessed Lord said: From where has this impurity come to you in this difficult situation? It is unworthy of the noble, leading to hell, causing infamy, O Arjuna.",
+          "hi": "श्रीभगवान ने कहा: हे अर्जुन, यह मलिनता तुममें कहाँ से आई इस कठिन परिस्थिति में? यह आर्येतर है, नरक को ले जाने वाली, कीर्ति को नष्ट करने वाली।"
+        },
+        "gita:2.3": {
+          "en": "Do not yield to impotence, O Partha; it does not befit you. Abandoning this petty heart-weakness, arise, O scorcher of foes.",
+          "hi": "हे पार्थ, क्लैब्य को मत प्राप्त करो; यह तुम्हारे योग्य नहीं। क्षुद्र हृदय की दुर्बलता को त्यागकर उठो, हे परन्तप।"
+        },
+        "gita:2.4": {
+          "en": "Arjuna said: How shall I, O Madhusudana, fight with arrows against Bhishma and Drona, who are worthy of worship, O Arisudana?",
+          "hi": "अर्जुन ने कहा: हे मधुसूदन, मैं भीष्म और द्रोण के साथ बाणों से कैसे युद्ध करूँ, जो पूजनीय हैं, हे अरिसूदन।"
+        },
+        "gita:2.5": {
+          "en": "For, having slain the great-souled teachers, it is better to eat alms in this world. But having killed the teachers who desire wealth, one would enjoy pleasures stained with blood.",
+          "hi": "गुरुओं को मारकर महानुभावों को मारना, इस लोक में भिक्षा भोगना श्रेयस्कर है। किंतु धनकामना वाले गुरुओं को मारकर उन्हीं के रक्त से सने भोगों को भोगना होगा।"
+        },
+        "gita:2.6": {
+          "en": "Nor do we know which is better for us, whether we shall conquer or they shall conquer us. Even after slaying them, we would not wish to live; they stand in front, the Dhritarashtra's sons.",
+          "hi": "न तो हम जानते हैं कि हमारे लिए कौन श्रेयस्कर है, चाहे हम जीतें या वे हमें जीतें। उन्हें मारकर भी हम जीना नहीं चाहेंगे; वे धृतराष्ट्र के पुत्र प्रमुख रूप से सामने खड़े हैं।"
+        },
+        "gita:2.7": {
+          "en": "Overcome by the fault of miserliness, with mind deluded about duty, I ask you: what is certainly the better? Tell me that. I am your disciple; instruct me who have surrendered to you.",
+          "hi": "कृपण्य दोष से अभिभूत स्वभाव वाला, धर्म में मोहित चित्त वाला, मैं तुमसे पूछता हूँ: जो निश्चित रूप से श्रेयस्कर हो, उसे बताओ। मैं तुम्हारा शिष्य हूँ, मुझे शरणागत जानकर शिक्षा दो।"
+        },
+        "gita:2.8": {
+          "en": "For I do not see what would remove my sorrow that dries up the senses, even if I obtain the earth, a kingdom without rivals, and even lordship over the gods.",
+          "hi": "क्योंकि मैं नहीं देखता कि मेरे शोक को जो इन्द्रियों को सुखा देता है, वह क्या दूर कर सकेगा, भले ही मैं पृथ्वी, निर्विवाद राज्य और देवताओं का अधिपत्य प्राप्त कर लूँ।"
+        },
+        "gita:2.9": {
+          "en": "Sanjaya said: Having spoken thus to Hrishikesha, Gudakesha, the scorcher of foes, said 'I will not fight,' and having said to Govinda, he became silent.",
+          "hi": "संजय ने कहा: इस प्रकार हृषीकेश से कहकर, गुडाकेश परन्तप ने 'मैं युद्ध नहीं करूँगा' कहकर गोविन्द से कहा और मौन हो गया।"
+        },
+        "gita:2.10": {
+          "en": "Hṛṣīkeśa spoke to him, smiling, O Bhārata. In the midst of the two armies, this speech to the despondent.",
+          "hi": "हृषीकेश ने उनसे कहा, मुस्कुराते हुए, हे भारत। दोनों सेनाओं के बीच, यह वचन विषीदन्त को।"
+        },
+        "gita:2.11": {
+          "en": "Śrī Bhagavān said: You grieve for the ungrievable, and speak words of wisdom. The wise na grieve for the dead nor the living.",
+          "hi": "श्रीभगवान ने कहा: तुम अनशोच्य के लिए शोक करते हो, और प्रज्ञावाद बोलते हो। पण्डित न मृत के लिए शोक करते हैं न जीवित के लिए।"
+        },
+        "gita:2.12": {
+          "en": "na I was never non-existent, na you, na these janādhipāḥ. na caiva na we shall ever be, all of us beyond this.",
+          "hi": "न मैं कभी ना था, न तुम, न ये जनाधिपाः। न चैव न हम कभी होंगे, हम सब इससे परे।"
+        },
+        "gita:2.13": {
+          "en": "Just as in this body the embodied experiences childhood, youth, old age; so the attainment of another body, the wise na gets deluded there.",
+          "hi": "जैसे इस देह में देही कौमार, यौवन, जरा को अनुभव करता है; वैसे ही देहान्तरप्राप्ति में धीर न मुह्यति।"
+        },
+        "gita:2.14": {
+          "en": "The sense contacts, O Kaunteya, give cold, heat, pleasure, pain. They are transient, coming and going; endure them, O Bhārata.",
+          "hi": "इन्द्रिय स्पर्श, हे कौन्तेय, शीत, उष्ण, सुख, दुःख देते हैं। वे अनित्य हैं, आते-जाते हैं; उन्हें सहन करो, हे भारत।"
+        },
+        "gita:2.15": {
+          "en": "He whom these na afflict, O puruṣarṣabha, equal in pain and pleasure, the wise, he is fit for immortality.",
+          "hi": "जिसे ये न व्यथयन्ति, हे पुरुषर्षभ, समदुःखसुख धीर, वह अमृतत्व के योग्य होता है।"
+        },
+        "gita:2.16": {
+          "en": "na of the non-existent there is existence, na of the existent there is non-existence. The conclusion of both is seen by the knowers of truth.",
+          "hi": "न असत् का भाव विद्यमान नहीं, न सत् का अभाव विद्यमान नहीं। दोनों का अन्त तत्त्वदर्शियों द्वारा देखा जाता है।"
+        },
+        "gita:2.17": {
+          "en": "Know that indestructible by which all this is pervaded. na anyone can cause the destruction of the imperishable.",
+          "hi": "जानो कि वह अविनाशी है जिससे सब व्याप्त है। उसका विनाश कोई न कर सकता।"
+        },
+        "gita:2.18": {
+          "en": "These bodies have an end; the embodied are said to be eternal. The imperishable, immeasurable; therefore fight, O Bhārata.",
+          "hi": "ये देह अन्तवन्त हैं; शरीरी नित्य कहे जाते हैं। अनाशी अप्रमेय है; इसलिए युद्ध करो, हे भारत।"
+        },
+        "gita:2.19": {
+          "en": "He who knows this as the slayer, and he who thinks this to be slain, both of them do not know; this does not slay, nor is it slain.",
+          "hi": "जो इसे हन्ता जानता है, और जो इसे मरा हुआ मानता है, वे दोनों नहीं जानते; यह नहीं मारता, न मारा जाता।"
+        },
+        "gita:2.20": {
+          "en": "It is not born, nor does it die at any time; this, having been, will not be again. Unborn, eternal, everlasting, this ancient one is not slain when the body is slain.",
+          "hi": "यह न जन्मता है, न मरता है कभी; यह होकर फिर नहीं होगा। अज, नित्य, शाश्वत, यह पुरातन शरीर के मारे जाने पर नहीं मारा जाता।"
+        },
+        "gita:2.21": {
+          "en": "The indestructible, eternal, this unborn, imperishable one — how does that person, O Partha, cause to be killed? Whom does he slay?",
+          "hi": "वेदाविनाशी, नित्य, यह अज, अव्यय — वह पुरुष, हे पार्थ, किसे घातयाता है? किसे मारता है?"
+        },
+        "gita:2.22": {
+          "en": "As a person, casting off worn-out garments, takes up other new ones; so the embodied one, casting off worn-out bodies, enters into other new ones.",
+          "hi": "जैसे मनुष्य जीर्ण वस्त्रों को त्यागकर नए अन्य वस्त्र ग्रहण करता है; वैसे ही देही जीर्ण शरीरों को त्यागकर अन्य नए शरीरों में प्रवेश करता है।"
+        },
+        "gita:2.23": {
+          "en": "Weapons do not cut this; fire does not burn this; water does not wet this; wind does not dry this.",
+          "hi": "शस्त्र इसे नहीं काटते; अग्नि इसे नहीं जलाती; जल इसे नहीं भिगोता; वायु इसे नहीं सुखाता।"
+        },
+        "gita:2.24": {
+          "en": "This is uncuttable, unburnable, unwettable, and undryable. Eternal, all-pervading, stable, immovable, this is ancient.",
+          "hi": "यह अछेद्य है, अदाह्य है, अक्लेद्य है, और अशोष्य भी। नित्य, सर्वगत, स्थाणु, अचल, यह सनातन है।"
+        },
+        "gita:2.25": {
+          "en": "This is said to be unmanifest, unthinkable, unchanging. Therefore, knowing this thus, you ought not to grieve.",
+          "hi": "यह अव्यक्त, अचिन्त्य, अविकारी कहा जाता है। अतः इसे इस प्रकार जानकर तुम्हें शोक नहीं करना चाहिए।"
+        },
+        "gita:2.26": {
+          "en": "But if you think this is eternally born, or eternally dead, even then, O mighty-armed, you ought not to grieve thus.",
+          "hi": "किन्तु यदि तुम इसे नित्यजात मानते हो, या नित्य मृत, तब भी हे महाबाहो, तुम्हें इस प्रकार शोक नहीं करना चाहिए।"
+        },
+        "gita:2.27": {
+          "en": "For the born, death is certain; for the dead, birth is certain. Therefore, in the unavoidable matter, you ought not to grieve.",
+          "hi": "जन्मे हुए की मृत्यु निश्चित है; मरे हुए का जन्म निश्चित है। अतः अनिवार्य विषय में तुम्हें शोक नहीं करना चाहिए।"
+        },
+        "gita:2.28": {
+          "en": "The beings are unmanifested at the beginning, manifested in the middle, O Bharata. They become unmanifested again at the end; what lamentation is there?",
+          "hi": "प्रारंभ में भूत अव्यक्त हैं, मध्य में व्यक्त हैं, हे भरत। अंत में वे फिर अव्यक्त हो जाते हैं; वहाँ क्या परिदेवना है?"
+        },
+        "gita:2.29": {
+          "en": "Someone sees this wonderfully; another speaks of it wonderfully; likewise another hears it wonderfully; even after hearing, no one knows it.",
+          "hi": "कोई इसे आश्चर्य से देखता है; कोई दूसरा इसे आश्चर्य से कहता है; वैसे ही कोई दूसरा इसे आश्चर्य से सुनता है; सुनकर भी कोई इसे नहीं जानता।"
+        },
+        "gita:2.30": {
+          "en": "The embodied one is eternal, inviolable, this in the body of all, O Bharata. Therefore you should not grieve for all beings.",
+          "hi": "देही नित्य और अवध्य है, यह सबके शरीर में है, हे भरत। इसलिए तुम सभी भूतों के लिए शोक करने के योग्य नहीं हो।"
+        },
+        "gita:2.31": {
+          "en": "Having considered your own duty also, you ought not to waver. For from a righteous war, there is no other better for a Kshatriya.",
+          "hi": "अपने स्वधर्म को भी देखकर तुम विचलित होने के योग्य नहीं हो। क्योंकि धर्ममय युद्ध से क्षत्रिय के लिए अन्य कोई श्रेय नहीं है।"
+        },
+        "gita:2.32": {
+          "en": "By chance, the gate of heaven is opened. Happy Kshatriyas, O Partha, obtain such a war.",
+          "hi": "संयोग से स्वर्ग का द्वार खुल जाता है। हे पार्थ, सुखी क्षत्रिय ऐसा युद्ध प्राप्त करते हैं।"
+        },
+        "gita:2.33": {
+          "en": "But if you do not perform this righteous battle, then having abandoned your own duty and fame, you will incur sin.",
+          "hi": "किन्तु यदि तुम इस धर्ममय संग्राम को नहीं करोगे, तो फिर अपने स्वधर्म और कीर्ति को छोड़कर पाप को प्राप्त करोगे।"
+        },
+        "gita:2.34": {
+          "en": "Also, beings will speak of your infamy, which is imperishable. For the honored one, infamy is considered worse than death.",
+          "hi": "साथ ही, भूत तुम्हारी अकीर्ति को अव्यय रूप में कहेंगे। सम्मानित व्यक्ति के लिए अकीर्ति मृत्यु से अधिक बुरी मानी जाती है।"
+        },
+        "gita:2.35": {
+          "en": "The great charioteers will consider you to have withdrawn from battle out of fear. And having become highly esteemed by them, you will attain insignificance.",
+          "hi": "महारथी तुम्हें भय से युद्ध से उपरत मानेंगे। और जिनके द्वारा तुम बहुमान्य हुए हो, उनके द्वारा तुम लाघव को प्राप्त करोगे।"
+        },
+        "gita:2.36": {
+          "en": "Your well-wishers will speak many unspeakable words. Blaming your ability, what then is more painful?",
+          "hi": "तुम्हारे हितैषी अनेक अवाच्य वचन कहेंगे। तुम्हारी सामर्थ्य की निंदा करते हुए, फिर उससे अधिक दुःखद क्या है?"
+        },
+        "gita:2.37": {
+          "en": "If you are killed, you will attain heaven; or if you conquer, you will enjoy the earth. Therefore rise, O Kaunteya, determined for battle.",
+          "hi": "यदि तुम मारे जाओगे तो स्वर्ग प्राप्त करोगे; या यदि जीतोगे तो पृथ्वी का भोग करोगे। इसलिए उठो, हे कौन्तेय, युद्ध के लिए दृढ़निश्चयी होकर।"
+        },
+        "gita:2.38": {
+          "en": "Having made pleasure and pain alike, gain and loss, victory and defeat alike; then engage in battle; thus you will not incur sin.",
+          "hi": "सुख-दुःख को समान करके, लाभ-हानि, जय-पराजय को समान करके; फिर युद्ध में लग जाओ; इस प्रकार तुम पाप नहीं पाओगे।"
+        },
+        "gita:2.39": {
+          "en": "This has been declared to you in Sankhya, the intellect; in yoga, hear this. Endowed with intellect, by which, O Partha, you will cast off the bondage of action.",
+          "hi": "यह तुम्हें सांख्य में कही गई बुद्धि है; योग में इसे सुनो। बुद्धि से युक्त होकर, जिससे हे पार्थ, तुम कर्मबन्धन को त्याग दोगे।"
+        },
+        "gita:2.40": {
+          "en": "Here there is no destruction of the undertaking; no adverse result exists. Even a little of this dharma protects from great fear.",
+          "hi": "यहाँ आरम्भ का नाश नहीं है; प्रतिकूल परिणाम नहीं होता। इस धर्म का थोड़ा सा भी महान भय से रक्षा करता है।"
+        },
+        "gita:2.41": {
+          "en": "The resolute intellect is one here, O Kurunandana. The intellects of the irresolute are many-branched and endless.",
+          "hi": "दृढ़निश्चयी बुद्धि यहाँ एक ही है, हे कुरुनन्दन। अव्यवसायी लोगों की बुद्धियाँ बहुशाखा और अनन्त हैं।"
+        },
+        "gita:2.42": {
+          "en": "The undiscerning speak this flowery speech, delighting in Vedic words, O Partha, saying there is nothing else.",
+          "hi": "अविवेकी इस पुष्पित वाणी को बोलते हैं, वेदवाद में रत होकर, हे पार्थ, यह कहते हुए कि इसके अलावा कुछ नहीं है।"
+        },
+        "gita:2.43": {
+          "en": "Those whose self is desire, intent on heaven, giving fruit of birth and action, full of special rites, for the path of enjoyment and lordship.",
+          "hi": "जिनकी आत्मा कामना है, जो स्वर्गपरायण हैं, जन्म-कर्मफल देने वाली, विशेष क्रियाओं से युक्त, भोग और ऐश्वर्य की गति के प्रति।"
+        },
+        "gita:2.44": {
+          "en": "Of those attached to enjoyment and lordship, whose minds are carried away by that, the resolute intellect is not established in samadhi.",
+          "hi": "भोग और ऐश्वर्य में आसक्त लोगों के, जिनके चित्त उससे अपहृत हैं, दृढ़निश्चयी बुद्धि समाधि में नहीं होती।"
+        },
+        "gita:2.45": {
+          "en": "The Vedas are concerned with the three gunas; be free from the three gunas, O Arjuna. Free from dualities, ever established in sattva, free from yoga and kshema, self-possessed.",
+          "hi": "वेद त्रिगुणात्मक विषयों के हैं; हे अर्जुन, तुम त्रिगुणातीत होओ। द्वन्द्वों से रहित, नित्य सत्त्व में स्थित, योग-क्षेम से मुक्त, आत्मवान्।"
+        },
+        "gita:2.46": {
+          "en": "As much meaning as there is in a well when water is flooded on all sides, so much is there in all the Vedas for a Brahmana who knows.",
+          "hi": "जितना अर्थ एक कूप में होता है जब जल सब ओर से भरा होता है, उतना ही सब वेदों में ब्राह्मण के लिए होता है जो जानता है।"
+        },
+        "gita:2.47": {
+          "en": "Your right is only in action, never in the fruits. Do not become the cause of the fruit of action; let not your attachment be to inaction.",
+          "hi": "तुम्हारा अधिकार केवल कर्म में है, फल में कभी नहीं। कर्मफल का कारण मत बनो; तुम्हारी आसक्ति अकर्म में न हो।"
+        },
+        "gita:2.48": {
+          "en": "Established in yoga, perform actions, abandoning attachment, O Dhananjaya. Becoming equal in success and failure, equanimity is called yoga.",
+          "hi": "योग में स्थित होकर कर्म करो, आसक्ति त्यागकर, हे धनंजय। सिद्धि और असिद्धि में सम होकर समत्व ही योग कहलाता है।"
+        },
+        "gita:2.49": {
+          "en": "Action is far inferior to buddhi-yoga, O Dhananjaya. Seek refuge in buddhi; the miserly are those who are motivated by fruit.",
+          "hi": "कर्म बुद्धियोग से बहुत हीन है, हे धनंजय। बुद्धि में शरण लो; कृपण वे हैं जो फल के हेतु हैं।"
+        },
+        "gita:2.50": {
+          "en": "Endowed with buddhi, one abandons here both good and bad deeds. Therefore, engage in yoga; yoga is skill in actions.",
+          "hi": "बुद्धियुक्त यहाँ शुभ और अशुभ दोनों को त्याग देता है। इसलिए योग में लगो; योग कर्मों में कौशल है।"
+        },
+        "gita:2.51": {
+          "en": "The wise, endowed with buddhi, having abandoned the fruit born of action, freed from the bondage of birth, go to the state free from disease.",
+          "hi": "बुद्धियुक्त मनीषी कर्मज फल को त्यागकर, जन्मबन्ध से मुक्त होकर, अमय पद को प्राप्त होते हैं।"
+        },
+        "gita:2.52": {
+          "en": "When your buddhi crosses the mire of delusion, then you will attain indifference to what is to be heard and what has been heard.",
+          "hi": "जब तुम्हारी बुद्धि मोह के कीचड़ को पार कर जाएगी, तब तुम श्रोतव्य और श्रुत दोनों के प्रति निर्वेद को प्राप्त करोगे।"
+        },
+        "gita:2.53": {
+          "en": "When your buddhi, bewildered by the Vedas, becomes steady and immovable in samadhi, then you will attain yoga.",
+          "hi": "जब तुम्हारी बुद्धि वेदों से विप्रतिपन्न होकर समाधि में निश्चल और अचल हो जाएगी, तब तुम योग को प्राप्त करोगे।"
+        },
+        "gita:2.54": {
+          "en": "Arjuna said: What is the description of the steady-wise, situated in samadhi, O Keshava? What does the steady-minded speak? What does he sit? Where does he go?",
+          "hi": "अर्जुन ने कहा: स्थितप्रज्ञ की क्या भाषा है, समाधिस्थ केशव? स्थितधी क्या प्रभाषित करता है? क्या आसन करता है? कहाँ जाता है?"
+        },
+        "gita:2.55": {
+          "en": "When he abandons all desires, O Partha, which are mind-born, being satisfied in the self by the self, he is called a person of steady wisdom.",
+          "hi": "जब वह समस्त कामनाओं को, हे पार्थ, जो मनोगत हैं, त्याग देता है, आत्मा में ही आत्मा से संतुष्ट होकर, तब उसे स्थितप्रज्ञ कहा जाता है।"
+        },
+        "gita:2.56": {
+          "en": "In sorrows, not agitated in mind; in pleasures, devoid of longing; free from attachment, fear, and anger; steady-minded, he is called a sage.",
+          "hi": "दुःखों में अनुद्विग्न मन वाला, सुखों में स्पृहा रहित, राग, भय, क्रोध से मुक्त, स्थितधीर मुनि कहलाता है।"
+        },
+        "gita:2.57": {
+          "en": "He who, everywhere without affection, obtaining both good and bad, neither rejoices nor hates, his wisdom is established.",
+          "hi": "जो सर्वत्र अनभिस्नेही होकर शुभ और अशुभ को प्राप्त करके न अभिनन्दन करता है न द्वेष करता है, उसकी प्रज्ञा प्रतिष्ठित है।"
+        },
+        "gita:2.58": {
+          "en": "When he withdraws like a turtle its limbs in all directions, the senses from sense-objects, his wisdom is established.",
+          "hi": "जब यह कछुए की भाँति अपने अंगों को सर्वत्र संहर लेता है, इन्द्रियों को इन्द्रियार्थों से, तब उसकी प्रज्ञा प्रतिष्ठित होती है।"
+        },
+        "gita:2.59": {
+          "en": "Objects of sense turn away from the embodied one who is without food; even taste, except taste, turns away from him, having seen the higher.",
+          "hi": "विषय निराहारी देही से निवृत्त हो जाते हैं; रस को छोड़कर उसका रस भी परं देखकर निवृत्त हो जाता है।"
+        },
+        "gita:2.60": {
+          "en": "Even while striving, O Kaunteya, the senses, turbulent, forcibly carry away the mind of a wise man.",
+          "hi": "यत्न करते हुए भी, हे कौन्तेय, विपश्चित पुरुष की इन्द्रियाँ प्रमथिनी होकर मन को बलपूर्वक हर लेती हैं।"
+        },
+        "gita:2.61": {
+          "en": "Restraining all those, he should be united, devoted to Me. For whose senses are under control, his wisdom is established.",
+          "hi": "उन सबको संयम करके युक्त होकर मत्पर होना चाहिए; जिसकी इन्द्रियाँ वश में हैं, उसकी प्रज्ञा प्रतिष्ठित है।"
+        },
+        "gita:2.62": {
+          "en": "Meditating on sense-objects, for a person, attachment arises from them; from attachment arises desire; from desire anger is born.",
+          "hi": "विषयों का ध्यान करने वाले पुरुष को उनसे सङ्ग उत्पन्न होता है; सङ्ग से काम उत्पन्न होता है; काम से क्रोध उत्पन्न होता है।"
+        },
+        "gita:2.63": {
+          "en": "From anger arises delusion; from delusion, confusion of memory; from loss of memory, destruction of intellect; from destruction of intellect, he perishes.",
+          "hi": "क्रोध से संमोह उत्पन्न होता है; संमोह से स्मृति का विभ्रम होता है; स्मृति भ्रंश से बुद्धि का नाश होता है; बुद्धि नाश से वह नष्ट हो जाता है।"
+        },
+        "gita:2.64": {
+          "en": "But moving among sense objects with senses free from attachment and aversion, self-controlled, with the mind under control, he attains serenity.",
+          "hi": "किन्तु राग-द्वेष से रहित इन्द्रियों द्वारा विषयों में विचरते हुए, आत्मवश, विधेयात्मा, प्रसाद को प्राप्त करता है।"
+        },
+        "gita:2.65": {
+          "en": "In serenity, the destruction of all sorrows arises for him; indeed, the intellect of the cheerful-minded quickly becomes steady.",
+          "hi": "प्रसाद में सर्वदुःखों की हानि उसकी उत्पन्न होती है; निश्चय ही प्रसन्नचेतस् की बुद्धि शीघ्र स्थिर होती है।"
+        },
+        "gita:2.66": {
+          "en": "There is no intellect of the undisciplined, nor contemplation of the undisciplined; nor peace of one who does not contemplate; for the unpeaceful, whence happiness?",
+          "hi": "अयुक्त की बुद्धि नहीं है, न अयुक्त की भावना; न चिन्तन न करने वाले की शान्ति; अशान्त को सुख कहाँ से मिलेगा?"
+        },
+        "gita:2.67": {
+          "en": "Indeed, of the moving senses, whatever the mind follows, that carries away his wisdom, like the wind carries away a boat on water.",
+          "hi": "निश्चय ही, गतिशील इन्द्रियों का जो मन अनुगमन करता है, वह उसकी प्रज्ञा को हर लेता है, जैसे वायु जल में नाव को हर लेती है।"
+        },
+        "gita:2.68": {
+          "en": "Therefore, O mighty-armed, whose senses are completely restrained from sense objects, his wisdom is established.",
+          "hi": "इसलिए, हे महाबाहो, जिसकी इन्द्रियाँ सर्वथा इन्द्रियार्थों से निगृहीत हैं, उसकी प्रज्ञा प्रतिष्ठित है।"
+        },
+        "gita:2.69": {
+          "en": "The night of all beings, in that the self-controlled is awake; in which beings are awake, that night belongs to the seeing sage.",
+          "hi": "सभी प्राणियों की जो रात्रि है, उसमें संयमी जागता है; जिसमें प्राणी जागते हैं, वह रात्रि द्रष्टा मुनि की है।"
+        },
+        "gita:2.70": {
+          "en": "Just as waters enter the ocean, which is being filled and immovably established, so all desires enter him; he attains peace, not the desirer of desires.",
+          "hi": "जैसे जल समुद्र में प्रवेश करते हैं, जो भरा हुआ और अचलप्रतिष्ठ है, वैसे ही सभी कामनाएँ उसमें प्रवेश करती हैं; वह शान्ति प्राप्त करता है, न कि कामकामी।"
+        },
+        "gita:2.71": {
+          "en": "Abandoning all desires, a person moves without longing, without possessiveness, without ego; he attains peace.",
+          "hi": "सभी कामनाओं को त्यागकर, पुरुष निःस्पृह, निर्मम, निरहंकार होकर विचरता है; वह शान्ति प्राप्त करता है।"
+        },
+        "gita:2.72": {
+          "en": "This is the Brahman state, O Partha; having attained it, one is not deluded; established in this even at the time of death, one attains Brahman-nirvana.",
+          "hi": "यह ब्राह्मी स्थिति है, हे पार्थ; इसे प्राप्त कर कोई विमूढ नहीं होता; इसमें अन्तकाल में भी स्थित होकर ब्रह्मनिर्वाण को प्राप्त करता है।"
+        }
+      },
+      "saved_at": "2026-12-18T23:58:14Z"
+    },
+    "draft_c": {
+      "model": "groq:qwen/qwen3.8-27b",
+      "items": {
+        "gita:2.1": {
+          "en": "Sanjaya said: Seeing him, Madhusudana, overcome with compassion, with eyes full of tears and a trembling body, speaking this sorrowful speech.",
+          "hi": "सञ्जय ने कहा: उसे, मधुसूदन को, करुणा से व्याकुल, आँखों में आँसू भरे और काँपते हुए शरीर के साथ, यह शोकपूर्ण वचन बोलते हुए देखकर।"
+        },
+        "gita:2.2": {
+          "en": "The Blessed Lord said: From where has this impurity come upon you, O Arjuna, in this difficult situation? It is not fitting for the noble, not heavenly, and brings disgrace.",
+          "hi": "श्रीभगवान ने कहा: हे अर्जुन, इस कठिन स्थिति में तुम्हें यह कशमल कहाँ से आ गया? यह नरियों के योग्य नहीं, स्वर्ग का नहीं, और अपकीर्ति देने वाला है।"
+        },
+        "gita:2.3": {
+          "en": "Do not go into weakness, O Partha, for it does not befit you. Abandon this petty weakness of the heart and arise, O scorcher of enemies.",
+          "hi": "हे पार्थ, क्लैब्य में मत जाओ, यह तुम्हारे लिए उपयुक्त नहीं है। हृदय के इस क्षुद्र दुर्बलता को त्यागकर उठो, हे परन्तप।"
+        },
+        "gita:2.4": {
+          "en": "Arjuna said: How shall I fight with arrows against Bhishma and Drona, O Madhusudana, who are worthy of worship, O destroyer of enemies?",
+          "hi": "अर्जुन ने कहा: हे मधुसूदन, मैं भीष्म और द्रोण के साथ तीरों से कैसे युद्ध करूँगा, जो पूजनीय हैं, हे शत्रुनाशक?"
+        },
+        "gita:2.5": {
+          "en": "For by killing great-souled teachers, we would only eat food stained with blood. It is better to live in this world by begging than to kill those desiring wealth and enjoy their blood-stained pleasures.",
+          "hi": "क्योंकि महानुभाव गुरुओं को मारकर हम रक्त से सना भोजन ही खाएँगे। इस लोक में भिक्षा लेकर जीना बेहतर है, чем धन-कामुक गुरुओं को मारकर उनके रक्त-प्रदिग्ध भोगों का आनंद लेना।"
+        },
+        "gita:2.6": {
+          "en": "And we do not know which is better for us, whether we defeat them or they defeat us. Those very Dhartarashtra leaders, having killed whom we would not wish to live, are standing at the forefront.",
+          "hi": "और हमें यह नहीं पता कि हमारे लिए कौन सा बेहतर है, कि क्या हम उन्हें जीतें या वे हमें जीतें। वे वही धार्तराष्ट्र प्रमुख, जिनको मारकर हम जीना नहीं चाहेंगे, अग्रिम में खड़े हैं।"
+        },
+        "gita:2.7": {
+          "en": "My nature is afflicted by the defect of cowardice; my mind is bewildered regarding dharma. Tell me definitely what is best. I am your disciple; instruct me, for I have taken refuge in you.",
+          "hi": "मे स्वभाव कर्पण्य दोष से हरा हुआ है; मेरा मन धर्म के विषय में मूढ़ है। मुझे निश्चित रूप से बताओ कि क्या श्रेष्ठ है। मैं तुम्हारा शिष्य हूँ; मुझे शिक्षा दो, क्योंकि मैं तुम्हारे शरण में आया हूँ।"
+        },
+        "gita:2.8": {
+          "en": "For I do not see what would dispel this sorrow, which is the withering of the senses, even if I were to obtain the earth with its kingdoms, or even the sovereignty over the gods.",
+          "hi": "क्योंकि मैं यह नहीं देखता कि यह शोक, जो इंद्रियों का उच्छोषण है, किससे दूर होगा, भले ही मैं पृथ्वी पर समृद्ध राज्य प्राप्त कर लूँ, या देवताओं के अधिपत्य को भी प्राप्त कर लूँ।"
+        },
+        "gita:2.9": {
+          "en": "Sanjaya said: Having said this to Hrishikesha, Gudakesha, O Parantapa, said to Govinda, 'I will not fight,' and then became silent.",
+          "hi": "सञ्जय ने कहा: हृषीकेश को यह कहकर, गुडाकेश ने, हे परन्तप, गोविन्द से कहा, 'मैं युद्ध नहीं करूँगा,' और फिर मौन हो गया।"
+        },
+        "gita:2.10": {
+          "en": "Hrishikesha spoke to him, smiling, O Bharata: 'This speech of grief arises in you between the two armies.'",
+          "hi": "हृषीकेश ने, हँसते हुए, उसे कहा, हे भारत: 'दोनों सेनाओं के बीच तुम्हारे भीतर यह शोक का वचन उत्पन्न हो रहा है।'"
+        },
+        "gita:2.11": {
+          "en": "The Blessed Lord said: You grieve for those who are not to be grieved for, and you speak words of wisdom. The wise do not grieve for the living or the dead.",
+          "hi": "श्रीभगवान ने कहा: तुम उन पर शोक करते हो जिन पर शोक करना नहीं चाहिए, और तुम प्रज्ञावादी वचन बोलते हो। पण्डित जीवितों और मृतकों पर शोक नहीं करते।"
+        },
+        "gita:2.12": {
+          "en": "Never was I non-existent, nor you, nor these rulers of people. Nor shall we ever be non-existent from now on.",
+          "hi": "मैं कभी अस्तित्वहीन नहीं था, न तुम, न ये जननाथ। और अब से हम कभी अस्तित्वहीन नहीं होंगे।"
+        },
+        "gita:2.13": {
+          "en": "As the embodied soul continues to remain in this body, it passes through childhood, youth, and old age; likewise, at the time of death, it passes into another body. The wise person is not deluded by this.",
+          "hi": "जैसे देहधारी इस देह में बाल्य, यौवन और जरा के अवस्थाओं से गुजरता है, वैसे ही मृत्यु के समय वह दूसरी देह को प्राप्त करता है। विवेकी व्यक्ति इसमें मोहित नहीं होता।"
+        },
+        "gita:2.14": {
+          "en": "O son of Kunti, the contacts of the senses with their objects give rise to cold and heat, pleasure and pain. They are coming and going and impermanent. Endure them bravely, O Bharata.",
+          "hi": "हे कौन्तेय, इन्द्रियों के स्पर्श से शीत, उष्ण, सुख और दुःख उत्पन्न होते हैं। ये आगमन-जायमान और अनित्य हैं। हे भारत, इन्हें सहन करो।"
+        },
+        "gita:2.15": {
+          "en": "For that person, O best among men, whom these do not disturb, who is equal in pain and pleasure, and who is steady in mind, he is fit for immortality.",
+          "hi": "हे पुरुषार्षभ, जिस पुरुष को ये (सुख-दुःख) व्यथित नहीं करते, जो सुख-दुःख में समान है और जिसका मन स्थिर है, वह अमृतत्व के योग्य है।"
+        },
+        "gita:2.16": {
+          "en": "There is no being for the non-existent, and there is no non-being for the existent. This has been seen by the knowers of the truth regarding both.",
+          "hi": "असत् के लिए भाव नहीं होता और सत् के लिए अभाव नहीं होता। दोनों के अंतों को तत्त्वदर्शियों ने देखा है।"
+        },
+        "gita:2.17": {
+          "en": "Know that to be indestructible by which all this is pervaded. The destruction of the indestructible is not to be done by anyone.",
+          "hi": "जिससे यह सब व्याप्त है, उसे अविनाशी जानो। अविनाशी का विनाश करने का कोई अधिकार नहीं है।"
+        },
+        "gita:2.18": {
+          "en": "These bodies are finite, but the embodied self is declared to be eternal, immeasurable, and indestructible. Therefore, fight, O Bharata.",
+          "hi": "ये देह अंतवंत हैं, परंतु शरीरि को नित्य, अप्रमेय और अनाशिन कहा गया है। इसलिए युद्ध करो, हे भारत।"
+        },
+        "gita:2.19": {
+          "en": "He who knows this as the slayer and he who thinks this as the slain, neither of them knows. This does not slay, nor is this slain.",
+          "hi": "जो इसे हत्यारा जानता है और जो इसे मारा हुआ समझता है, उन दोनों में से कोई भी नहीं जानता। यह नहीं मारता और यह मारा नहीं जाता।"
+        },
+        "gita:2.20": {
+          "en": "It is never born, nor does it ever die; having become, it does not become non-existent. Unborn, eternal, everlasting, and ancient, it is not slain when the body is slain.",
+          "hi": "यह कभी नहीं जन्मता और कभी नहीं मरता; होकर यह अहो नहीं होता। अज, नित्य, शाश्वत और पुराण, यह शरीर के मारे जाने पर नहीं मारा जाता।"
+        },
+        "gita:2.21": {
+          "en": "Knowing this as indestructible, eternal, unborn, and imperishable, how does a person, O Partha, slay or kill whom?",
+          "hi": "इसे अविनाशी, नित्य, अज और अव्यय जानकर, हे पार्थ, पुरुष किसको मारता है या किसको हत्या करता है?"
+        },
+        "gita:2.22": {
+          "en": "As a person puts on new garments, giving up old ones, the soul similarly accepts new material bodies, giving up the old and useless ones.",
+          "hi": "जैसे मनुष्य नए वस्त्र पहनकर पुराने वस्त्र त्यागता है, वैसे ही देही नए शरीरों को प्राप्त करता है, पुराने और बेकार शरीरों को त्यागकर।"
+        },
+        "gita:2.23": {
+          "en": "Weapons do not cut it, fire does not burn it, water does not wet it, and the wind does not dry it.",
+          "hi": "शस्त्र इसे काट नहीं पाते, अग्नि इसे जला नहीं पाती, जल इसे गीला नहीं करता और वायु इसे सूखा नहीं करती।"
+        },
+        "gita:2.24": {
+          "en": "It is uncutable, it is unburnable, it is unwettable, and it is un-dryable. It is eternal, all-pervading, stable, immovable, and eternal.",
+          "hi": "यह अछेद्य, अदाह्य, अक्लेद्य और अशोष्य है। यह नित्य, सर्वगत, स्थानुर, अचल और सनातन है।"
+        },
+        "gita:2.25": {
+          "en": "This is said to be unmanifest, unthinkable, and unchangeable. Therefore, having known the Lord to be such, you should not grieve.",
+          "hi": "यह अविद्यमान, अचिंत्य और अविचल कहा जाता है। इसलिए, भगवान को इस प्रकार जानकर, तुम्हें शोक करना नहीं चाहिए।"
+        },
+        "gita:2.26": {
+          "en": "But if you consider this to be eternally born or eternally dead, O great-armed one, even then you should not grieve.",
+          "hi": "परंतु यदि तुम इसे नित्यज या नित्यमृत मानते हो, हे महाबाहु, तब भी तुम्हें शोक करना नहीं चाहिए।"
+        },
+        "gita:2.27": {
+          "en": "For death is certain for the born, and birth is certain for the dead. Therefore, you should not grieve over what is inevitable.",
+          "hi": "क्योंकि जन्मे के लिए मृत्यु निश्चित है और मृत के लिए जन्म निश्चित है। इसलिए, तुम्हें अपरिहार्य विषय पर शोक करना नहीं चाहिए।"
+        },
+        "gita:2.28": {
+          "en": "Beings are unmanifest in the beginning, manifest in the middle, and unmanifest at the end, O Bharata. So why grieve over them?",
+          "hi": "हे भरत, प्राणी आदि में अविद्यमान, मध्य में प्रकट और अंत में अविद्यमान होते हैं। इसलिए उन पर शोक क्यों करते हो?"
+        },
+        "gita:2.29": {
+          "en": "Some see this as wondrous, some speak of it as wondrous, and others hear it as wondrous. But no one truly understands it, even after hearing.",
+          "hi": "कुछ लोग इसे अद्भुत देखते हैं, कुछ इसे अद्भुत कहते हैं, और कुछ इसे अद्भुत सुनते हैं। परंतु कोई भी इसे सुनकर भी वास्तव में नहीं जानता।"
+        },
+        "gita:2.30": {
+          "en": "The embodied self is eternal and indestructible in all bodies, O Bharata. Therefore, you should not grieve over all beings.",
+          "hi": "हे भरत, देहवाला आत्मा सभी देहों में नित्य और अविनाशी है। इसलिए, तुम्हें सभी प्राणियों पर शोक करना नहीं चाहिए।"
+        },
+        "gita:2.31": {
+          "en": "Considering also your own duty, you should not falter. For a Kshatriya, there is no better thing than a righteous war.",
+          "hi": "अपने धर्म का भी विचार कर, तुम्हें डरना नहीं चाहिए। क्योंकि क्षत्रिय के लिए धार्मिक युद्ध से बेहतर कुछ और नहीं है।"
+        },
+        "gita:2.32": {
+          "en": "The door of heaven has opened for you by chance. O Partha, fortunate Kshatriyas obtain such a war.",
+          "hi": "भाग्यवश स्वर्ग का द्वार तुम्हारे लिए खुल गया है। हे पार्थ, सुखी क्षत्रिय ऐसे युद्ध को प्राप्त करते हैं।"
+        },
+        "gita:2.33": {
+          "en": "But if you do not fight this righteous battle, then you will abandon your own duty and fame, and you will incur sin.",
+          "hi": "लेकिन यदि तुम इस धार्मिक संग्राम को नहीं करते हो, तो तब तुम अपने धर्म और कीर्ति को छोड़कर पाप को प्राप्त करोगे।"
+        },
+        "gita:2.34": {
+          "en": "And the beings will speak of your imperishable infamy. And the infamy of one who is respected is worse than death.",
+          "hi": "और भूतगण तुम्हारी अविनाशी अकीर्ति का वर्णन करेंगे। और सम्मानित व्यक्ति की अकीर्ति मृत्यु से भी अधिक भयानक है।"
+        },
+        "gita:2.35": {
+          "en": "Out of fear, the great charioteers will consider you as one who has stopped fighting. And you, having been considered by many, will go into contempt.",
+          "hi": "भय से महारथी तुम्हें युद्ध छोड़ने वाले समझेंगे। और तुम, जिनके द्वारा तुम बहुतों के लिए मान्यता प्राप्त हो, उनका अवमानन करोगे।"
+        },
+        "gita:2.36": {
+          "en": "And your enemies will speak many unutterable words, disparaging your strength. What is more painful than that?",
+          "hi": "और तुम्हारे शत्रु तुम्हारी शक्ति का निंदा करते हुए बहुत से अवाच्य वाक्य बोलेंगे। उससे अधिक दुःखद क्या हो सकता है?"
+        },
+        "gita:2.37": {
+          "en": "If you are killed, you will attain heaven; if you conquer, you will enjoy the earth. Therefore, arise, O son of Kunti, for battle with a firm resolve.",
+          "hi": "हते वा प्राप्स्यसि स्वर्गं, जित्वा वा भोक्ष्यसे महीम्। तस्मादुत्तिष्ठ कौन्तेय, युद्धाय कृतनिश्चयः।"
+        },
+        "gita:2.38": {
+          "en": "Considering pleasure and pain, gain and loss, victory and defeat as equal, then engage in battle; thus you will not incur sin.",
+          "hi": "सुखदुःखे समे कृत्वा, लाभालाभौ जयाजयौ। ततो युद्धाय युज्यस्व, नैवं पापमवाप्स्यसि।"
+        },
+        "gita:2.39": {
+          "en": "This knowledge has been told to you in Sankhya; now listen to it in Yoga. United with this knowledge, O Partha, you will abandon the bondage of action.",
+          "hi": "एषा ते अभिहिता सांख्ये बुद्धिः, योगे त्विमां शृणु। बुद्ध्या युक्तो यया पार्थ, कर्मबन्धं प्रहास्यसि।"
+        },
+        "gita:2.40": {
+          "en": "There is no loss of progress here, nor is there any drawback. Even a little of this dharma protects one from great fear.",
+          "hi": "नेहाभिक्रमनाशोऽस्ति, प्रत्यवायो न विद्यते। स्वल्पमप्यस्य धर्मस्य, त्रायते महतो भयात्।"
+        },
+        "gita:2.41": {
+          "en": "The intellect is of the nature of resolve here, O son of Kuru; for the irresolute, intellects are many and endless.",
+          "hi": "व्यवसायात्मिका बुद्धिः, एकेह कुरुनन्दन। बहुशाखा ह्यनन्ताश्च, बुद्धयोऽव्यवसायिनाम्।"
+        },
+        "gita:2.42": {
+          "en": "The wise, who are devoted to the words of the Vedas, speak this flowery speech, O Partha, saying, 'There is nothing else.'",
+          "hi": "यामिमां पुष्पितां वाचं, प्रवदन्त्यविपश्चितः। वेदवादरताः पार्थ, नान्यदस्तीति वादिनः।"
+        },
+        "gita:2.49": {
+          "en": "Action is far inferior to the union of the intellect, O Dhananjaya. Seek refuge in the intellect; the miserable are those who are motivated by the fruit of action.",
+          "hi": "हे धनञ्जय, कर्म बुद्धियोग से बहुत ही निचला है। बुद्धि में शरण लो; फल हेतु वाले दुर्भाग्यवाले हैं।"
+        },
+        "gita:2.50": {
+          "en": "United with the intellect, one here abandons both good and bad deeds. Therefore, strive for yoga; yoga is skill in action.",
+          "hi": "बुद्धि से युक्त होकर यहाँ अच्छे और बुरे दोनों कर्मों को त्यागता है। इसलिए योग के लिए प्रयत्न करो; योग कर्मों में कौशल है।"
+        },
+        "gita:2.51": {
+          "en": "United with the intellect, the wise renounce the fruit of action and are liberated from the bondage of birth; they go to the imperishable state.",
+          "hi": "बुद्धि से युक्त होकर मनीषी कर्म के फल को त्यागते हैं और जन्म के बंधन से मुक्त होकर अनामय पद को प्राप्त करते हैं।"
+        },
+        "gita:2.52": {
+          "en": "When your intellect crosses over the delusion of ignorance, then you will become indifferent to what has been heard and what is to be heard.",
+          "hi": "जब तुम्हारी बुद्धि मोह के कलिल (अज्ञान) को पार कर लेगी, तब तुम श्रोतव्य और श्रुत दोनों के प्रति निर्वेद प्राप्त करोगे।"
+        },
+        "gita:2.53": {
+          "en": "When your intellect, contrary to the teachings, becomes firm and immovable in samadhi, then you will attain yoga.",
+          "hi": "जब तुम्हारी बुद्धि, श्रुति के विपरीत, समाधि में स्थिर और अचल हो जाए, तब तुम योग को प्राप्त करोगे।"
+        },
+        "gita:2.54": {
+          "en": "Arjuna said: What is the sign of one who is established in wisdom? What is the state of one who is established in samadhi, O Keshava? How does one of steady intellect speak? How does one sit? How does one walk?",
+          "hi": "अर्जुन ने कहा: स्थितप्रज्ञ का क्या भाव है? समाधिस्थ का क्या भाव है, हे केशव? स्थितधी किस प्रकार प्रभाषित करता है? किस प्रकार आसित होता है? किस प्रकार व्रजित होता है?"
+        },
+        "gita:2.55": {
+          "en": "The Blessed Lord said: When one abandons all desires of the mind, O Partha, and is satisfied in the Self alone by the Self, then one is said to be of steady wisdom.",
+          "hi": "श्रीभगवान् बोले: हे पार्थ, जब कोई मन में उठने वाले सभी कामों को त्याग देता है और आत्मा में ही आत्मा से संतुष्ट हो जाता है, तब उसे स्थितप्रज्ञ कहा जाता है।"
+        },
+        "gita:2.56": {
+          "en": "One whose mind is not disturbed by sufferings, who is free from desire in happiness, and who is free from attachment, fear, and anger, is called a sage of steady intellect.",
+          "hi": "जिसका मन दुःखों से अद्विग्न न हो, जो सुखों में स्पृहा रहित हो, और जो राग, भय और क्रोध से रहित हो, उसे स्थितधी मुनि कहा जाता है।"
+        },
+        "gita:2.57": {
+          "en": "One who is free from attachment everywhere, and who neither rejoices nor hates upon obtaining the auspicious or the inauspicious, that person's wisdom is established.",
+          "hi": "जो सर्वत्र अभिसनेह रहित है, जो शुभ या अशुभ प्राप्त करने पर न आनंदित होता है और न द्वेष करता है, उसकी प्रज्ञा प्रतिष्ठित है।"
+        },
+        "gita:2.58": {
+          "en": "When this person, like a tortoise drawing in its limbs, withdraws the senses completely from the sense objects, that person's wisdom is established.",
+          "hi": "जब यह व्यक्ति कूर्म के अंगों को अंदर खींचने की भांति इन्द्रियों को इन्द्रियार्थों से सर्वथा संहर लेता है, तब उसकी प्रज्ञा प्रतिष्ठित है।"
+        },
+        "gita:2.59": {
+          "en": "The sense objects withdraw for the embodied being who is without food, but even the taste withdraws from him after seeing the Supreme.",
+          "hi": "निराहार देहिन के लिए विषय निवर्तित हो जाते हैं, परन्तु उसका रस भी परम को देखकर निवर्तित हो जाता है।"
+        },
+        "gita:2.60": {
+          "en": "For the man of knowledge who is trying, O Kaunteya, the restless senses carry away the mind by force.",
+          "hi": "हे कौन्तेय, प्रयत्नशील विपश्चित पुरुष के लिए भी प्रमाथी इन्द्रियाँ मन को प्रसभ हर लेती हैं।"
+        },
+        "gita:2.61": {
+          "en": "Restraining all these, one should sit as a yogi, devoted to Me. For whose senses are under control, his wisdom is established.",
+          "hi": "इन सभी को संयम करके, योगी बनकर, मुझे समर्पित होकर बैठना चाहिए। क्योंकि जिसके इंद्रियाँ वश में हैं, उसकी प्रज्ञा प्रतिष्ठित है।"
+        },
+        "gita:2.62": {
+          "en": "When a man thinks of the objects of the senses, attachment to them is born. From attachment desire is born, and from desire anger is born.",
+          "hi": "जब मनुष्य विषयों का ध्यान करता है, तो उनमें संयोग उत्पन्न होता है। संयोग से काम उत्पन्न होता है, और काम से क्रोध उत्पन्न होता है।"
+        },
+        "gita:2.63": {
+          "en": "From anger delusion is born, from delusion confusion of memory. From loss of memory destruction of intellect, and from destruction of intellect he perishes.",
+          "hi": "क्रोध से संमोह होता है, संमोह से स्मृति का भ्रम होता है। स्मृति के भ्रंश से बुद्धि का नाश होता है, और बुद्धि के नाश से वह प्रणश्यता है।"
+        },
+        "gita:2.64": {
+          "en": "But those who are free from attachment and aversion, moving about with the senses controlled by the self, attain peace.",
+          "hi": "लेकिन जो राग और द्वेष से वियुक्त हैं, और स्वयं द्वारा वश में किए गए इंद्रियों के साथ चलते हैं, वे प्रसाद को प्राप्त करते हैं।"
+        },
+        "gita:2.65": {
+          "en": "In peace the destruction of all sorrows is born. For the mind of one who is peaceful, intellect quickly becomes established.",
+          "hi": "प्रसाद में सभी दुःखों का हानि उत्पन्न होती है। क्योंकि प्रसन्न चेतना वाले की बुद्धि शीघ्र पर्यवतिष्ठता है।"
+        },
+        "gita:2.66": {
+          "en": "There is no wisdom for the unyoked, nor contemplation for the unyoked. For one who is not unyoked, there is no peace, and how can there be happiness for one who is not peaceful?",
+          "hi": "अयुक्त के लिए बुद्धि नहीं है, न अयुक्त के लिए भावना है। जो अयुक्त नहीं है, उसके लिए शान्ति नहीं है, और अशान्त के लिए सुख कैसे हो सकता है?"
+        },
+        "gita:2.67": {
+          "en": "For, when the mind follows the moving senses, it takes away a person's intelligence, just as a wind takes away a boat on the water.",
+          "hi": "क्योंकि जब मन चलते इन्द्रियों के पीछे चलता है, तो वह व्यक्ति की प्रज्ञा को हर लेता है, बिल्कुल वैसे ही जैसे पानी में नाव को हवा ले जाती है।"
+        },
+        "gita:2.68": {
+          "en": "Therefore, O mighty-armed one, whose senses are all restrained from their objects, that person's intelligence is indeed established.",
+          "hi": "इसलिए, हे महाबाहु, जिसके सभी इन्द्रियाँ इन्द्रिय-वस्तुओं से नियंत्रित हैं, उसकी प्रज्ञा निश्चय ही स्थापित है।"
+        },
+        "gita:2.69": {
+          "en": "That which is night for all living beings is the time to awake for the self-restrained. And that which is day for all living beings is night for the seer who is awake.",
+          "hi": "जो समय सभी प्राणियों के लिए रात है, वह संयमी के लिए जागने का समय है। और जो समय सभी प्राणियों के लिए दिन है, वह जागृत मुनि के लिए रात है।"
+        },
+        "gita:2.70": {
+          "en": "As rivers enter the ocean, which is ever full yet immovable, and as winds enter all-pervasive space, so desires enter him who is steady in knowledge, and he attains peace, not the desirer of desires.",
+          "hi": "जैसे नदियाँ समुद्र में प्रवेश करती हैं, जो सदा भरा हुआ और अचल है, और जैसे हवाएँ सर्वव्यापी आकाश में प्रवेश करती हैं, वैसे ही सभी कामनाएँ उसमें प्रवेश करती हैं जो ज्ञान में स्थिर है, और वह शान्ति प्राप्त करता है, कामनाओं के कामुक नहीं।"
+        },
+        "gita:2.71": {
+          "en": "One who has given up all desires of the senses and moves about without desire, without egoism, without the sense of 'I' and 'mine', that person attains peace.",
+          "hi": "जो पुरुष सभी इन्द्रिय-कामनाओं को त्यागकर निष्स्पृह, निर्मम और निरहंकार होकर चलता है, वह शान्ति को प्राप्त करता है।"
+        },
+        "gita:2.72": {
+          "en": "This is the highest state of being, O Partha. One who has attained it does not become deluded even at the time of death. This is called the state of Brahman.",
+          "hi": "हे पार्थ, यह ब्राह्मी स्थिति है। जो इसे प्राप्त कर लेता है, वह मृत्यु के समय भी विमूढ़ नहीं होता। इसे ब्रह्मनिर्वाण कहते हैं।"
+        },
+        "gita:2.43": {
+          "en": "Desiring the self, heaven-oriented, giving the fruit of birth and action, full of specific actions, leading to the path of enjoyment and lordship.",
+          "hi": "आत्म-कामना वाले, स्वर्ग-पर, जन्म और कर्म के फल देने वाली, क्रियाओं के विशेष रूप से भरपूर, भोग और ऐश्वर्य की गति की ओर।"
+        },
+        "gita:2.44": {
+          "en": "For those attached to enjoyment and lordship, whose intellect is carried away by it, an intellect of resolve is not established in samadhi.",
+          "hi": "भोग और ऐश्वर्य में प्रसक्त, जिनका चेतन उससे अपहृत हो गया है, उनके लिए व्यवसायात्मक बुद्धि समाधि में स्थापित नहीं होती।"
+        },
+        "gita:2.45": {
+          "en": "The Vedas are related to the three gunas; be free from the three gunas, Arjuna. Be free from duality, established in the eternal sattva, possessing the self, free from attachment and fear.",
+          "hi": "वेद त्रिगुण-विषयक हैं; त्रिगुण-रहित बनो, अर्जुन। निर्द्वन्द्व, नित्य सत्त्व में स्थित, आत्मवान, योग और क्षेम से रहित रहो।"
+        },
+        "gita:2.46": {
+          "en": "As much is the use of a pond filled with water from all sides, so much is the use of all the Vedas for a Brahmin who knows.",
+          "hi": "जितना उपयोग एक तालाब का है जो चारों ओर से पानी से भरा हुआ है, वितना ही उपयोग सभी वेदों का है एक ब्राह्मण के लिए जो जानता है।"
+        },
+        "gita:2.47": {
+          "en": "Your right is to action alone, never to its fruits. Do not be motivated by the fruit of action, nor let your attachment be to inaction.",
+          "hi": "तुम्हारा अधिकार केवल कर्म में है, कभी उसके फलों में नहीं। कर्म के फल से प्रेरित मत बनो, और न ही तुम्हारा संयोग अकर्म में हो।"
+        },
+        "gita:2.48": {
+          "en": "Established in yoga, perform actions, abandoning attachment, O Dhananjaya. Being equal in success and failure, equanimity is called yoga.",
+          "hi": "योग में स्थित होकर कर्म करो, संयम त्यागकर, हे धनंजय। सिद्धि और असिद्धि में सम होकर, समता को योग कहते हैं।"
+        }
+      },
+      "saved_at": "2026-12-19T00:11:43Z"
+    }
+  }
+}
