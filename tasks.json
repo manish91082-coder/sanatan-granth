@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "24c72f7f47175034",
-  "digest": "4241746915f60240",
+  "digest": "36f1202bae376b4d",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T05:45:38Z"
+  "updated_at": "2026-12-19T05:46:22Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -52,7 +52,7 @@
  },
  "gita-1-e2e-v08": {
   "batch_id": "gita-1-e2e-v08.20261219.1",
-  "blocked_until": "2026-12-19T04:31:50Z",
+  "blocked_until": "2026-12-19T05:46:50Z",
   "enabled": true,
   "fails": 0,
   "job_key": "6bec7e14d9f29464fef4304d28a1caa1494f0a76cc8d701839fa311bd558a28d",
@@ -67,7 +67,7 @@
    "summary": null
   },
   "queued_at": "2026-12-19T04:00:27Z",
-  "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
   "replans": 1,
   "seq": 1,
   "status": "blocked",
@@ -75,20 +75,21 @@
  },
  "gita-2-e2e": {
   "batch_id": "gita-2-e2e.20261219.5",
+  "blocked_until": "2026-12-19T05:46:50Z",
   "enabled": true,
   "fails": 1,
   "job_key": "634170535dc818063db1c925fc608fdefbf1370e182b51c657e87e5f5ea01dd6",
   "last": {
-   "at": "2026-12-19T04:00:09Z",
-   "batch_id": "gita-2-e2e.20261219.4",
+   "at": "2026-12-19T05:46:06Z",
+   "batch_id": "gita-2-e2e.20261219.5",
    "rc": 75,
-   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
-   "ref": "blocked:run50439265637",
-   "run": "50439265637",
-   "status": "failed",
+   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
+   "ref": "blocked:run50450576283",
+   "run": "50450576283",
+   "status": "blocked",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 14,
+    "api_calls": 3,
     "badges": {
      "C": 0,
      "D": 72
@@ -106,18 +107,19 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 951.2,
+    "seconds": 12.8,
     "segments": 72
    }
   },
   "queued_at": "2026-12-19T05:45:38Z",
-  "replans": 0,
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
+  "replans": 1,
   "seq": 5,
-  "status": "queued",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
-  "blocked_until": "2026-12-18T22:58:51Z",
+  "blocked_until": "2026-12-19T05:46:50Z",
   "enabled": true,
   "fails": 0,
   "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",

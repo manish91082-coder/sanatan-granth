@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 19 Dec 2026 11:15 IST (2026-12-19T05:45:38Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 19 Dec 2026 11:16 IST (2026-12-19T05:46:22Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -11,9 +11,9 @@
 | `isha-e2e` | pilot_e2e · daily | पूरा | — | 19 Dec 06:21 IST |  |
 | `judge-requal` | judge_test · weekly | पूरा | — | 19 Dec 06:56 IST |  |
 | `gita-1-e2e` | pilot_e2e · once | मालिक की ज़रूरत | — | — | लगातार 3 विफलताएँ |
-| `gita-2-e2e` | pilot_e2e · once | चल रहा / कतार में | — | — |  |
-| `gita-1-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 10:01 IST | — | ड्राफ़्ट B नहीं बना (आधे से कम खंड) |
-| `gita-2-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 04:28 IST | — | कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर) |
+| `gita-2-e2e` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 11:16 IST | — | कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर) |
+| `gita-1-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 11:16 IST | — | कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर) |
+| `gita-2-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 11:16 IST | — | कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर) |
 
 ## मॉडल
 
@@ -22,7 +22,7 @@
 | `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | चल सकता है | 30 / 300 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 30 / 40 |
 | `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | रुका: gone → 20 Dec 06:43 IST | 1 / 40 |
-| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 39 / 800 |
+| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | रुका: daily_quota → 19 Dec 11:33 IST | 42 / 800 |
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 15 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 0 / 2000 |
 | `gpt-oss-120b` | ovh | openai | जज | रुका: rate_limited → 19 Dec 11:16 IST | 50 / 400 |
@@ -36,11 +36,7 @@ OpenRouter ने बताया: खाते के आज के मुफ�
 
 ## अभी की रचना
 
-चुनी गई: draft_a = `gemini-3.5-flash-lite`, draft_b = `nvidia/nemotron-3-ultra-550b-a55b:free`, judge = `openai/gpt-oss-120b`, draft_c = `qwen/qwen3.8-27b`
-
-## इस चक्कर में
-
-- gita-2-e2e: कतार में → gita-2-e2e.20261219.5
+कोई रचना नहीं: कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर). अगली जाँच: 19 Dec 11:16 IST
 
 ## ध्यान चाहिए
 
