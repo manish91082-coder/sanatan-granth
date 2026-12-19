@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "f8d1d6f84e0269cd",
-  "digest": "72d8c68a66b302ff",
+  "digest": "b81d0af83fb4a334",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T14:23:31Z"
+  "updated_at": "2026-12-19T14:46:40Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -52,20 +52,21 @@
  },
  "gita-1-e2e-v08": {
   "batch_id": "gita-1-e2e-v08.20261219.9",
+  "blocked_until": "2026-12-19T14:47:32Z",
   "enabled": true,
   "fails": 2,
   "job_key": "eee321d6e8573a08627c1e63446015e3aeb32e86e67f94695867c91e056488ed",
   "last": {
-   "at": "2026-12-19T12:53:27Z",
-   "batch_id": "gita-1-e2e-v08.20261219.8",
+   "at": "2026-12-19T14:46:19Z",
+   "batch_id": "gita-1-e2e-v08.20261219.9",
    "rc": 75,
-   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
-   "ref": "blocked:run50488272052",
-   "run": "50488272052",
-   "status": "failed",
+   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
+   "ref": "blocked:run50497438641",
+   "run": "50497438641",
+   "status": "blocked",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 11,
+    "api_calls": 27,
     "badges": {
      "C": 0,
      "D": 47
@@ -83,14 +84,15 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 941.5,
+    "seconds": 1976.8,
     "segments": 47
    }
   },
   "queued_at": "2026-12-19T14:03:31Z",
-  "replans": 0,
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
+  "replans": 1,
   "seq": 9,
-  "status": "queued",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
@@ -139,7 +141,7 @@
  },
  "gita-2-e2e-v08": {
   "batch_id": "gita-2-e2e-v08.20261219.4",
-  "blocked_until": "2026-12-19T14:43:02Z",
+  "blocked_until": "2026-12-19T14:47:32Z",
   "enabled": true,
   "fails": 1,
   "job_key": "438e6ac0d9d3e1d0c819e0b8fe841641e0ac0e964fd8a3d678a9a3889033e8e6",
@@ -154,10 +156,10 @@
    "summary": null
   },
   "queued_at": "2026-12-19T13:41:22Z",
-  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
   "replans": 0,
   "seq": 4,
-  "status": "failed",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "isha-e2e": {
