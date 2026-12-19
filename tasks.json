@@ -1,17 +1,16 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "e05e2772f0e1139c",
+  "digest": "16bf9ca7ed55bc4c",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T01:13:42Z"
+  "updated_at": "2026-12-19T01:26:25Z"
  },
  "gita-1-e2e": {
-  "batch_id": "gita-1-e2e.20261219.5",
-  "blocked_until": "2026-12-19T01:13:18Z",
+  "batch_id": "gita-1-e2e.20261219.6",
   "enabled": true,
   "fails": 1,
-  "job_key": "9c4ab0c74d6c7542fccb9e09e42224533f948891f82215f7ff22a75386ec13b5",
+  "job_key": "e7921dabf5dedc20076556b9407e9dd2a38730c789374c6f0b6317e6faa57541",
   "last": {
    "at": "2026-12-19T01:13:18Z",
    "batch_id": "gita-1-e2e.20261219.5",
@@ -44,11 +43,10 @@
     "segments": 47
    }
   },
-  "queued_at": "2026-12-19T00:51:49Z",
-  "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
+  "queued_at": "2026-12-19T01:26:25Z",
   "replans": 1,
-  "seq": 5,
-  "status": "blocked",
+  "seq": 6,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
@@ -155,9 +153,54 @@
   "enabled": true,
   "fails": 0,
   "job_key": "7842dbe0fa9ab7ce3ff7c9d5e5e25875aa8223c13a3466b92e0c9d3f504d15b0",
+  "last": {
+   "at": "2026-12-19T01:26:10Z",
+   "batch_id": "judge-requal.20261219.1",
+   "rc": 0,
+   "reason": null,
+   "ref": "run:50423761674",
+   "run": "50423761674",
+   "status": "done",
+   "summary": {
+    "items": 17,
+    "judges": [
+     {
+      "catch_rate": 1.0,
+      "judge": "ovh:DeepSeek-V4.1-Flash-1017",
+      "judged": 17,
+      "verdict": "सीमा के ऊपर"
+     },
+     {
+      "catch_rate": 1.0,
+      "judge": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "judged": 17,
+      "verdict": "सीमा के ऊपर"
+     },
+     {
+      "catch_rate": 0.882,
+      "judge": "google_ai_studio:gemini-3.5-flash-lite",
+      "judged": 17,
+      "verdict": "सीमा के ऊपर"
+     },
+     {
+      "catch_rate": 0.882,
+      "judge": "ovh:gpt-oss-120b",
+      "judged": 17,
+      "verdict": "सीमा के ऊपर"
+     },
+     {
+      "judge": "ovh:Qwen3.5-397B-A17B",
+      "judged": 0,
+      "verdict": "फ़ैसला नहीं (कम उत्तर)"
+     }
+    ]
+   }
+  },
+  "last_done": "2026-12-19T01:26:10Z",
   "queued_at": "2026-12-19T01:01:38Z",
+  "replans": 0,
   "seq": 1,
-  "status": "queued",
+  "status": "done",
   "step": "judge_test"
  }
 }
