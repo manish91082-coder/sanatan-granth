@@ -17,14 +17,14 @@
    "window": "2026-11-17"
   },
   "groq:openai/gpt-oss-120b": {
-   "cooldown_until": "2026-12-19T01:28:07Z",
-   "fails": 4,
-   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199936, Requested 1983. Please try again in 13",
-   "last_error_at": "2026-12-19T01:13:18Z",
+   "cooldown_until": "2026-12-19T02:58:51Z",
+   "fails": 5,
+   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199935, Requested 3800. Please try again in 26",
+   "last_error_at": "2026-12-19T02:30:58Z",
    "last_ok": "2026-12-18T20:59:44Z",
-   "output_tokens": 10220,
+   "output_tokens": 17739,
    "reason": "daily_quota",
-   "requests": 13,
+   "requests": 24,
    "window": "2026-12-19"
   },
   "groq:qwen/qwen3.8-27b": {
@@ -66,14 +66,14 @@
    "window": "2026-12-19"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-12-19T01:36:05Z",
-   "fails": 7,
+   "cooldown_until": "2026-12-19T02:40:58Z",
+   "fails": 8,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-19T01:26:05Z",
+   "last_error_at": "2026-12-19T02:30:58Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 0,
+   "output_tokens": 5908,
    "reason": "rate_limited",
-   "requests": 10,
+   "requests": 21,
    "window": "2026-12-19"
   },
   "ovh:Qwen3.8-27B": {
@@ -102,25 +102,25 @@
    "window": "2026-12-18"
   },
   "groq": {
-   "output_tokens": 19366,
-   "requests": 28,
+   "output_tokens": 26885,
+   "requests": 39,
    "window": "2026-12-19"
   },
   "openrouter": {
    "exhausted_until": "2026-11-18T00:05:00Z",
    "output_tokens": 221209,
-   "reported_at": "2026-12-19T01:26:25Z",
-   "reported_used": 15,
+   "reported_at": "2026-12-19T02:13:21Z",
+   "reported_used": 22,
    "reported_window": "2026-12-19",
    "requests": 31,
    "window": "2026-12-19"
   },
   "ovh": {
-   "output_tokens": 31455,
-   "requests": 46,
+   "output_tokens": 37363,
+   "requests": 57,
    "window": "2026-12-19"
   }
  },
- "updated_at": "2026-12-19T02:12:58Z",
+ "updated_at": "2026-12-19T02:30:58Z",
  "version": 1
 }
