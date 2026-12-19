@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "24c72f7f47175034",
-  "digest": "cb487907921da247",
+  "digest": "4d102d2297a2f89b",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T06:48:15Z"
+  "updated_at": "2026-12-19T07:02:30Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -51,11 +51,10 @@
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
-  "batch_id": "gita-1-e2e-v08.20261219.1",
-  "blocked_until": "2026-12-19T06:51:50Z",
+  "batch_id": "gita-1-e2e-v08.20261219.2",
   "enabled": true,
   "fails": 0,
-  "job_key": "6bec7e14d9f29464fef4304d28a1caa1494f0a76cc8d701839fa311bd558a28d",
+  "job_key": "feeebe2591286d4e2f7bdd9af46d77740bcf7245bb40fcb24b4ed22eeda08fef",
   "last": {
    "at": "2026-12-19T04:31:50Z",
    "batch_id": "gita-1-e2e-v08.20261219.1",
@@ -66,11 +65,10 @@
    "status": "blocked",
    "summary": null
   },
-  "queued_at": "2026-12-19T04:00:27Z",
-  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
+  "queued_at": "2026-12-19T07:02:30Z",
   "replans": 1,
-  "seq": 1,
-  "status": "blocked",
+  "seq": 2,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
