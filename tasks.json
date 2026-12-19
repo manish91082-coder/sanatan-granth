@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "f8d1d6f84e0269cd",
-  "digest": "47c34929858c950e",
+  "digest": "a3cf23f667bdecbf",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T10:22:57Z"
+  "updated_at": "2026-12-19T10:43:08Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -140,12 +140,13 @@
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
-  "blocked_until": "2026-12-19T10:26:27Z",
+  "batch_id": "gita-2-e2e-v08.20261219.1",
   "enabled": true,
   "fails": 0,
-  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
-  "seq": 0,
-  "status": "blocked",
+  "job_key": "e09caa096cec02c7b00ee41bf918190e2c7d9f459ddce87705f87f1d3e940b36",
+  "queued_at": "2026-12-19T10:43:08Z",
+  "seq": 1,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "isha-e2e": {
