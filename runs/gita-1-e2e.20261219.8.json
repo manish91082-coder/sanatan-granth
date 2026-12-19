@@ -1,0 +1,36 @@
+{
+ "at": "2026-12-19T03:02:58Z",
+ "batch_id": "gita-1-e2e.20261219.8",
+ "blocked_until": "2026-12-19T03:02:58Z",
+ "rc": 75,
+ "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
+ "ref": "blocked:run50432110382",
+ "run": "50432110382",
+ "status": "blocked",
+ "step": "pilot_e2e",
+ "summary": {
+  "agreement_rate": 0.0,
+  "api_calls": 22,
+  "badges": {
+   "C": 0,
+   "D": 47
+  },
+  "first_pass": 0,
+  "models": {
+   "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+   "draft_b": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+   "draft_c": "groq:qwen/qwen3.8-27b",
+   "judge1": null
+  },
+  "pipeline_version": "pilot-e2e-0.8",
+  "resumed": [
+   "draft_a",
+   "draft_b",
+   "draft_c"
+  ],
+  "seconds": 1884.7,
+  "segments": 47
+ },
+ "task": "gita-1-e2e",
+ "text_id": "gita"
+}
