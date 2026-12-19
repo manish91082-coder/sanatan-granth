@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "626a9592c6f700de",
-  "digest": "c2b0983b071a54ba",
+  "digest": "c6c0ec816cd4d3a6",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T19:04:32Z"
+  "updated_at": "2026-12-19T19:11:05Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -140,23 +140,25 @@
  },
  "gita-2-e2e-v08": {
   "batch_id": "gita-2-e2e-v08.20261219.8",
+  "blocked_until": "2026-12-19T20:11:05Z",
   "enabled": true,
-  "fails": 1,
+  "fails": 2,
   "job_key": "39f4df54f3e2a0c0c9b597c8d164ce4ad30a176f32f97c93c6745913838717ab",
   "last": {
-   "at": "2026-12-19T18:38:37Z",
-   "batch_id": "gita-2-e2e-v08.20261219.7",
+   "at": "2026-12-19T19:10:40Z",
+   "batch_id": "gita-2-e2e-v08.20261219.8",
    "rc": 75,
-   "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
-   "ref": "blocked:run50521449367",
-   "run": "50521449367",
-   "status": "blocked",
+   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
+   "ref": "blocked:run50524810122",
+   "run": "50524810122",
+   "status": "failed",
    "summary": null
   },
   "queued_at": "2026-12-19T18:39:01Z",
-  "replans": 3,
+  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "replans": 0,
   "seq": 8,
-  "status": "queued",
+  "status": "failed",
   "step": "pilot_e2e"
  },
  "isha-e2e": {
