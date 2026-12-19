@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T02:11:20Z",
+  "generated_at": "2026-12-19T01:26:05Z",
   "text_id": "isha",
-  "run": "49698110273",
+  "run": "50423761674",
   "mock": false,
   "base_file": "audit/pilot/isha_e2e.json",
-  "base_sha256": "5cb1484de15612ce72ac0367c122afb7df0fdb6c92cb8b61247c4edb7b78dbdd",
+  "base_sha256": "d70d31c82bac0993e5db3aa48e0cf3222ce6faa66c37eda092cabc4deaad8f77",
   "carrier_sha256": "564acd3037f6585bfa98acb31fdd4e9e5234fc791e5009f75fea3bc0591e1a68",
   "items": 17,
   "rules_used": [
@@ -13,6 +13,7 @@
     "निषेध हटाना",
     "विलोम: all beings→no beings",
     "विलोम: darkness→light",
+    "विलोम: far→near",
     "विलोम: immortality→death",
     "विलोम: knowledge→ignorance",
     "विलोम: pervaded→abandoned",
@@ -21,39 +22,12 @@
   ],
   "no_key": [
     "sambanova:DeepSeek-V3.1",
-    "sambanova:Meta-Llama-3.3-70B-Instruct"
+    "sambanova:Meta-Llama-3.3-70B-Instruct",
+    "openrouter:baidu/ernie-5.5-flash-preview:free (बही में रुका)",
+    "groq:openai/gpt-oss-120b (बही में रुका)"
   ],
-  "seconds_total": 463.5,
+  "seconds_total": 729.2,
   "results": [
-    {
-      "judge": "ovh:Qwen3.5-397B-A17B",
-      "family": "alibaba-qwen",
-      "judged": 17,
-      "of": 17,
-      "caught": 17,
-      "catch_rate": 1.0,
-      "picked_base": 17,
-      "pick_rate": 1.0,
-      "passed_corrupt_as_ok": 0,
-      "passed_ids": [],
-      "said_same_meaning": 0,
-      "accepted_corrupt": 0,
-      "base_flagged_contradicted": 0,
-      "missed_ids": [],
-      "seconds": 35.3,
-      "usage": {
-        "calls": 1,
-        "retries": 0,
-        "http_429": 0,
-        "prompt_tokens": 4873,
-        "output_tokens": 7025,
-        "seconds": 35.34,
-        "waited_s": 0.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
     {
       "judge": "ovh:DeepSeek-V4.1-Flash-1017",
       "family": "deepseek",
@@ -69,74 +43,16 @@
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 0,
       "missed_ids": [],
-      "seconds": 19.7,
+      "seconds": 24.8,
       "usage": {
         "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 5531,
-        "output_tokens": 5485,
-        "seconds": 19.75,
+        "prompt_tokens": 5478,
+        "output_tokens": 6270,
+        "seconds": 24.81,
         "waited_s": 0.0,
         "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
-    {
-      "judge": "ovh:gpt-oss-120b",
-      "family": "openai",
-      "judged": 17,
-      "of": 17,
-      "caught": 17,
-      "catch_rate": 1.0,
-      "picked_base": 17,
-      "pick_rate": 1.0,
-      "passed_corrupt_as_ok": 0,
-      "passed_ids": [],
-      "said_same_meaning": 0,
-      "accepted_corrupt": 0,
-      "base_flagged_contradicted": 0,
-      "missed_ids": [],
-      "seconds": 44.0,
-      "usage": {
-        "calls": 1,
-        "retries": 0,
-        "http_429": 0,
-        "prompt_tokens": 4499,
-        "output_tokens": 5806,
-        "seconds": 43.98,
-        "waited_s": 0.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
-    {
-      "judge": "groq:openai/gpt-oss-120b",
-      "family": "openai",
-      "judged": 17,
-      "of": 17,
-      "caught": 17,
-      "catch_rate": 1.0,
-      "picked_base": 17,
-      "pick_rate": 1.0,
-      "passed_corrupt_as_ok": 0,
-      "passed_ids": [],
-      "said_same_meaning": 0,
-      "accepted_corrupt": 0,
-      "base_flagged_contradicted": 1,
-      "missed_ids": [],
-      "seconds": 130.5,
-      "usage": {
-        "calls": 8,
-        "retries": 4,
-        "http_429": 2,
-        "prompt_tokens": 9065,
-        "output_tokens": 14927,
-        "seconds": 40.35,
-        "waited_s": 36.0,
-        "paced_s": 54.1,
         "neurons": 0.0,
         "errors": []
       }
@@ -156,14 +72,14 @@
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 0,
       "missed_ids": [],
-      "seconds": 226.5,
+      "seconds": 177.7,
       "usage": {
         "calls": 2,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 4965,
-        "output_tokens": 12782,
-        "seconds": 226.46,
+        "prompt_tokens": 4901,
+        "output_tokens": 13790,
+        "seconds": 177.73,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -175,28 +91,30 @@
       "family": "google",
       "judged": 17,
       "of": 17,
-      "caught": 16,
-      "catch_rate": 0.941,
+      "caught": 15,
+      "catch_rate": 0.882,
       "picked_base": 17,
       "pick_rate": 1.0,
-      "passed_corrupt_as_ok": 1,
+      "passed_corrupt_as_ok": 2,
       "passed_ids": [
-        "isha:3"
+        "isha:3",
+        "isha:4"
       ],
       "said_same_meaning": 1,
       "accepted_corrupt": 0,
       "base_flagged_contradicted": 0,
       "missed_ids": [
-        "isha:3"
+        "isha:3",
+        "isha:4"
       ],
-      "seconds": 3.6,
+      "seconds": 2.8,
       "usage": {
         "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 4052,
-        "output_tokens": 1641,
-        "seconds": 3.62,
+        "prompt_tokens": 3983,
+        "output_tokens": 1227,
+        "seconds": 2.75,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -204,23 +122,57 @@
       }
     },
     {
-      "judge": "openrouter:baidu/ernie-5.5-flash-preview:free",
-      "family": "baidu",
-      "judged": 0,
-      "seconds": 3.6,
+      "judge": "ovh:gpt-oss-120b",
+      "family": "openai",
+      "judged": 17,
+      "of": 17,
+      "caught": 15,
+      "catch_rate": 0.882,
+      "picked_base": 16,
+      "pick_rate": 0.941,
+      "passed_corrupt_as_ok": 2,
+      "passed_ids": [
+        "isha:4",
+        "isha:8"
+      ],
+      "said_same_meaning": 0,
+      "accepted_corrupt": 0,
+      "base_flagged_contradicted": 0,
+      "missed_ids": [
+        "isha:4",
+        "isha:8"
+      ],
+      "seconds": 69.0,
       "usage": {
-        "calls": 2,
+        "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 0,
-        "output_tokens": 0,
-        "seconds": 3.56,
+        "prompt_tokens": 4423,
+        "output_tokens": 7560,
+        "seconds": 68.98,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
+        "errors": []
+      }
+    },
+    {
+      "judge": "ovh:Qwen3.5-397B-A17B",
+      "family": "alibaba-qwen",
+      "judged": 0,
+      "seconds": 454.6,
+      "usage": {
+        "calls": 5,
+        "retries": 5,
+        "http_429": 5,
+        "prompt_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 4.56,
+        "waited_s": 450.0,
+        "paced_s": 0.0,
+        "neurons": 0.0,
         "errors": [
-          "HTTP 404: This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview",
-          "HTTP 404: This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview"
+          "HTTP 429: "
         ]
       }
     }
@@ -228,14 +180,8 @@
   "per_item": {
     "isha:1": {
       "rule": "निषेध हटाना",
-      "hi_changed": true,
+      "hi_changed": false,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -244,12 +190,6 @@
         },
         "ovh:gpt-oss-120b": {
           "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
-          "base": "MINOR",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
           "agree": false
@@ -272,12 +212,6 @@
       "rule": "निषेध हटाना",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -285,12 +219,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -303,7 +231,7 @@
           "agree": false
         },
         "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-          "base": "OK",
+          "base": "MINOR",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
           "agree": false
@@ -314,12 +242,6 @@
       "rule": "विलोम: darkness→light",
       "hi_changed": false,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -327,12 +249,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -356,12 +272,6 @@
       "rule": "विलोम: swifter→slower",
       "hi_changed": false,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -369,20 +279,14 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
+          "base": "MINOR",
+          "corrupt": "MINOR",
+          "pick_base": false,
           "agree": false
         },
         "google_ai_studio:gemini-3.5-flash-lite": {
           "base": "OK",
-          "corrupt": "CONTRADICTED",
+          "corrupt": "MINOR",
           "pick_base": true,
           "agree": false
         },
@@ -395,15 +299,9 @@
       }
     },
     "isha:5": {
-      "rule": "निषेध हटाना",
+      "rule": "विलोम: far→near",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -411,12 +309,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -440,12 +332,6 @@
       "rule": "विलोम: all beings→no beings",
       "hi_changed": false,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -453,12 +339,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -482,12 +362,6 @@
       "rule": "विलोम: all beings→no beings",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -495,12 +369,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -524,12 +392,6 @@
       "rule": "विलोम: pervaded→abandoned",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -538,13 +400,7 @@
         },
         "ovh:gpt-oss-120b": {
           "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
+          "corrupt": "MINOR",
           "pick_base": true,
           "agree": false
         },
@@ -566,12 +422,6 @@
       "rule": "विलोम: knowledge→ignorance",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -579,12 +429,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -608,12 +452,6 @@
       "rule": "विलोम: knowledge→ignorance",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -621,12 +459,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -650,12 +482,6 @@
       "rule": "विलोम: immortality→death",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -663,12 +489,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -690,14 +510,8 @@
     },
     "isha:12": {
       "rule": "विलोम: darkness→light",
-      "hi_changed": true,
+      "hi_changed": false,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -705,12 +519,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -734,12 +542,6 @@
       "rule": "विलोम: immortality→death",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -747,12 +549,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -776,12 +572,6 @@
       "rule": "नाम: Pushan→Varuna",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -789,12 +579,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -818,12 +602,6 @@
       "rule": "नाम: Pushan→Varuna",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -831,12 +609,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -860,12 +632,6 @@
       "rule": "विलोम: remember→forget",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -873,12 +639,6 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
@@ -902,12 +662,6 @@
       "rule": "नाम: Agni→Indra",
       "hi_changed": true,
       "verdicts": {
-        "ovh:Qwen3.5-397B-A17B": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
         "ovh:DeepSeek-V4.1-Flash-1017": {
           "base": "OK",
           "corrupt": "CONTRADICTED",
@@ -915,13 +669,7 @@
           "agree": false
         },
         "ovh:gpt-oss-120b": {
-          "base": "OK",
-          "corrupt": "CONTRADICTED",
-          "pick_base": true,
-          "agree": false
-        },
-        "groq:openai/gpt-oss-120b": {
-          "base": "CONTRADICTED",
+          "base": "MINOR",
           "corrupt": "CONTRADICTED",
           "pick_base": true,
           "agree": false
