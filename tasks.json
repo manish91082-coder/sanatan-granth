@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "24c72f7f47175034",
-  "digest": "e7814ce160577f7a",
+  "digest": "cb487907921da247",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T06:47:27Z"
+  "updated_at": "2026-12-19T06:48:15Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -52,7 +52,7 @@
  },
  "gita-1-e2e-v08": {
   "batch_id": "gita-1-e2e-v08.20261219.1",
-  "blocked_until": "2026-12-19T06:47:14Z",
+  "blocked_until": "2026-12-19T06:51:50Z",
   "enabled": true,
   "fails": 0,
   "job_key": "6bec7e14d9f29464fef4304d28a1caa1494f0a76cc8d701839fa311bd558a28d",
@@ -75,17 +75,18 @@
  },
  "gita-2-e2e": {
   "batch_id": "gita-2-e2e.20261219.8",
+  "blocked_until": "2026-12-19T07:48:15Z",
   "enabled": true,
-  "fails": 1,
+  "fails": 2,
   "job_key": "f4bb882a7d90b7c0409624e9e1659d830a82ae0fd596e02e0bcf143b1051cc35",
   "last": {
-   "at": "2026-12-19T06:42:54Z",
-   "batch_id": "gita-2-e2e.20261219.7",
+   "at": "2026-12-19T06:47:57Z",
+   "batch_id": "gita-2-e2e.20261219.8",
    "rc": 75,
-   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50455774759",
-   "run": "50455774759",
-   "status": "blocked",
+   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
+   "ref": "blocked:run50456243690",
+   "run": "50456243690",
+   "status": "failed",
    "summary": {
     "agreement_rate": 0.0,
     "api_calls": 3,
@@ -106,18 +107,19 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 27.9,
+    "seconds": 12.9,
     "segments": 72
    }
   },
   "queued_at": "2026-12-19T06:47:27Z",
-  "replans": 3,
+  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "replans": 0,
   "seq": 8,
-  "status": "queued",
+  "status": "failed",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
-  "blocked_until": "2026-12-19T06:47:14Z",
+  "blocked_until": "2026-12-19T06:51:50Z",
   "enabled": true,
   "fails": 0,
   "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
