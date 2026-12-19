@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 19 Dec 2026 13:25 IST (2026-12-19T07:55:42Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 19 Dec 2026 13:32 IST (2026-12-19T08:02:37Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -19,7 +19,7 @@
 
 | मॉडल | स्रोत | परिवार | भूमिका (roster) | अभी | आज के अनुरोध / हमारा हिस्सा |
 |---|---|---|---|---|---|
-| `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | चल सकता है | 30 / 300 |
+| `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | चल सकता है | 0 / 300 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 30 / 40 |
 | `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | रुका: gone → 20 Dec 06:43 IST | 1 / 40 |
 | `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 49 / 800 |
@@ -33,14 +33,6 @@
 | `Meta-Llama-3.3-70B-Instruct` | sambanova | meta | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
 
 OpenRouter ने बताया: खाते के आज के मुफ़्त अनुरोध 28 (मालिक की दूसरी keys समेत)।
-
-## अभी की रचना
-
-चुनी गई: draft_a = `gemini-3.5-flash-lite`, draft_b = `nvidia/nemotron-3-ultra-550b-a55b:free`, judge = `Qwen3.5-397B-A17B`, draft_c = `DeepSeek-V4.1-Flash-1017`
-
-## इस चक्कर में
-
-- gita-2-e2e: कतार में → gita-2-e2e.20261219.9
 
 ## ध्यान चाहिए
 
