@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "534263e0a21f51a0",
+  "digest": "3ce621a790b3de97",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T00:01:29Z"
+  "updated_at": "2026-12-19T00:12:08Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261218.4",
@@ -62,12 +62,43 @@
  },
  "gita-2-e2e": {
   "batch_id": "gita-2-e2e.20261218.1",
+  "blocked_until": "2026-12-19T00:11:43Z",
   "enabled": true,
   "fails": 0,
   "job_key": "2365e64f60cf9bb697558cb354e2e985da58136c119b9423cfd8a9c851cf76a7",
+  "last": {
+   "at": "2026-12-19T00:11:43Z",
+   "batch_id": "gita-2-e2e.20261218.1",
+   "rc": 75,
+   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
+   "ref": "blocked:run50413254750",
+   "run": "50413254750",
+   "status": "blocked",
+   "summary": {
+    "agreement_rate": 0.0,
+    "api_calls": 34,
+    "badges": {
+     "C": 0,
+     "D": 72
+    },
+    "first_pass": 0,
+    "models": {
+     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+     "draft_b": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+     "draft_c": "groq:qwen/qwen3.8-27b",
+     "judge1": null
+    },
+    "pipeline_version": "pilot-e2e-0.8",
+    "resumed": [],
+    "seconds": 1352.6,
+    "segments": 72
+   }
+  },
   "queued_at": "2026-12-18T23:48:56Z",
+  "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
+  "replans": 1,
   "seq": 1,
-  "status": "queued",
+  "status": "blocked",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
