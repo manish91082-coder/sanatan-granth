@@ -1,30 +1,30 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "0d27b744ab3ffb85",
+  "digest": "395cfc82d4fb75b5",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T02:12:12Z"
+  "updated_at": "2026-12-19T02:13:21Z"
  },
  "gita-1-e2e": {
-  "batch_id": "gita-1-e2e.20261219.6",
+  "batch_id": "gita-1-e2e.20261219.7",
   "enabled": true,
   "fails": 1,
-  "job_key": "e7921dabf5dedc20076556b9407e9dd2a38730c789374c6f0b6317e6faa57541",
+  "job_key": "628e88913363c948aa5225683c3a44054833703228bb9b6b241dde8bb84333fd",
   "last": {
-   "at": "2026-12-19T01:13:18Z",
-   "batch_id": "gita-1-e2e.20261219.5",
+   "at": "2026-12-19T02:12:58Z",
+   "batch_id": "gita-1-e2e.20261219.6",
    "rc": 75,
    "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50421184450",
-   "run": "50421184450",
+   "ref": "blocked:run50425217176",
+   "run": "50425217176",
    "status": "blocked",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 16,
+    "api_calls": 29,
     "badges": {
-     "C": 19,
-     "D": 28
+     "C": 23,
+     "D": 24
     },
     "first_pass": 0,
     "models": {
@@ -39,13 +39,13 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 1258.3,
+    "seconds": 2775.4,
     "segments": 47
    }
   },
-  "queued_at": "2026-12-19T01:26:25Z",
-  "replans": 1,
-  "seq": 6,
+  "queued_at": "2026-12-19T02:13:21Z",
+  "replans": 2,
+  "seq": 7,
   "status": "queued",
   "step": "pilot_e2e"
  },
