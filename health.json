@@ -17,14 +17,14 @@
    "window": "2026-11-17"
   },
   "groq:openai/gpt-oss-120b": {
-   "cooldown_until": "2026-12-19T06:47:14Z",
-   "fails": 11,
-   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198227, Requested 2238. Please try again in 3m",
-   "last_error_at": "2026-12-19T06:42:54Z",
+   "cooldown_until": "2026-12-19T07:06:41Z",
+   "fails": 12,
+   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199984, Requested 2479. Please try again in 17",
+   "last_error_at": "2026-12-19T06:47:57Z",
    "last_ok": "2026-12-18T20:59:44Z",
-   "output_tokens": 33936,
+   "output_tokens": 36773,
    "reason": "daily_quota",
-   "requests": 46,
+   "requests": 49,
    "window": "2026-12-19"
   },
   "groq:qwen/qwen3.8-27b": {
@@ -102,8 +102,8 @@
    "window": "2026-12-18"
   },
   "groq": {
-   "output_tokens": 43082,
-   "requests": 61,
+   "output_tokens": 45919,
+   "requests": 64,
    "window": "2026-12-19"
   },
   "openrouter": {
@@ -121,6 +121,6 @@
    "window": "2026-12-19"
   }
  },
- "updated_at": "2026-12-19T06:42:54Z",
+ "updated_at": "2026-12-19T06:47:57Z",
  "version": 1
 }
