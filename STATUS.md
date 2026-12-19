@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 19 Dec 2026 13:32 IST (2026-12-19T08:02:37Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 19 Dec 2026 13:58 IST (2026-12-19T08:28:15Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -12,7 +12,7 @@
 | `judge-requal` | judge_test · weekly | पूरा | — | 19 Dec 06:56 IST |  |
 | `gita-1-e2e` | pilot_e2e · once | मालिक की ज़रूरत | — | — | लगातार 3 विफलताएँ |
 | `gita-2-e2e` | pilot_e2e · once | चल रहा / कतार में | — | — |  |
-| `gita-1-e2e-v08` | pilot_e2e · once | चल रहा / कतार में | — | — |  |
+| `gita-1-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 13:57 IST | — | run के बीच मॉडल रुक गए; बचा काम state में है |
 | `gita-2-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 12:21 IST | — | कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर) |
 
 ## मॉडल
@@ -20,14 +20,14 @@
 | मॉडल | स्रोत | परिवार | भूमिका (roster) | अभी | आज के अनुरोध / हमारा हिस्सा |
 |---|---|---|---|---|---|
 | `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | चल सकता है | 0 / 300 |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 30 / 40 |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 36 / 40 |
 | `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | रुका: gone → 20 Dec 06:43 IST | 1 / 40 |
-| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 49 / 800 |
-| `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 15 / 800 |
+| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | रुका: daily_quota → 19 Dec 14:05 IST | 62 / 800 |
+| `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 34 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 0 / 2000 |
-| `gpt-oss-120b` | ovh | openai | जज | चल सकता है | 55 / 400 |
+| `gpt-oss-120b` | ovh | openai | जज | रुका: rate_limited → 19 Dec 14:07 IST | 66 / 400 |
 | `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | चल सकता है | 109 / 400 |
-| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | चल सकता है | 70 / 400 |
+| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | रुका: rate_limited → 19 Dec 14:07 IST | 81 / 400 |
 | `Qwen3.8-27B` | ovh | alibaba-qwen | कोई नहीं | चल सकता है | 0 / 400 |
 | `DeepSeek-V3.1` | sambanova | deepseek | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
 | `Meta-Llama-3.3-70B-Instruct` | sambanova | meta | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
