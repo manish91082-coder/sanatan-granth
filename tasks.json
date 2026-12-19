@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "f8d1d6f84e0269cd",
-  "digest": "3fb3c87434266cab",
+  "digest": "c2212565e40b95d8",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T12:43:18Z"
+  "updated_at": "2026-12-19T12:53:47Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -52,20 +52,21 @@
  },
  "gita-1-e2e-v08": {
   "batch_id": "gita-1-e2e-v08.20261219.8",
+  "blocked_until": "2026-12-19T13:53:47Z",
   "enabled": true,
-  "fails": 1,
+  "fails": 2,
   "job_key": "4703298ec2d0386995d164c3afd37943883599d93ab03139abe210646a4945b4",
   "last": {
-   "at": "2026-12-19T12:37:09Z",
-   "batch_id": "gita-1-e2e-v08.20261219.7",
+   "at": "2026-12-19T12:53:27Z",
+   "batch_id": "gita-1-e2e-v08.20261219.8",
    "rc": 75,
-   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50485164561",
-   "run": "50485164561",
-   "status": "blocked",
+   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
+   "ref": "blocked:run50488272052",
+   "run": "50488272052",
+   "status": "failed",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 25,
+    "api_calls": 11,
     "badges": {
      "C": 0,
      "D": 47
@@ -83,14 +84,15 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 1910.7,
+    "seconds": 941.5,
     "segments": 47
    }
   },
   "queued_at": "2026-12-19T12:37:28Z",
-  "replans": 3,
+  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "replans": 0,
   "seq": 8,
-  "status": "queued",
+  "status": "failed",
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
@@ -138,11 +140,10 @@
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
-  "batch_id": "gita-2-e2e-v08.20261219.1",
-  "blocked_until": "2026-12-19T11:15:18Z",
+  "batch_id": "gita-2-e2e-v08.20261219.2",
   "enabled": true,
   "fails": 0,
-  "job_key": "e09caa096cec02c7b00ee41bf918190e2c7d9f459ddce87705f87f1d3e940b36",
+  "job_key": "7bed1f37e76b812653c116c42e1966181230cf166a07423bc21f8125f3740771",
   "last": {
    "at": "2026-12-19T11:15:18Z",
    "batch_id": "gita-2-e2e-v08.20261219.1",
@@ -153,11 +154,10 @@
    "status": "blocked",
    "summary": null
   },
-  "queued_at": "2026-12-19T10:43:08Z",
-  "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
+  "queued_at": "2026-12-19T12:53:47Z",
   "replans": 1,
-  "seq": 1,
-  "status": "blocked",
+  "seq": 2,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "isha-e2e": {
