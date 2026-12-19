@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "a8805e4455781d77",
+  "digest": "31a0bd76bb4417d1",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T03:44:01Z"
+  "updated_at": "2026-12-19T04:00:27Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.8",
@@ -52,30 +52,32 @@
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
-  "blocked_until": "2026-12-18T22:58:51Z",
+  "batch_id": "gita-1-e2e-v08.20261219.1",
   "enabled": true,
   "fails": 0,
-  "reason": "कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर)",
-  "seq": 0,
-  "status": "blocked",
+  "job_key": "6bec7e14d9f29464fef4304d28a1caa1494f0a76cc8d701839fa311bd558a28d",
+  "queued_at": "2026-12-19T04:00:27Z",
+  "seq": 1,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
   "batch_id": "gita-2-e2e.20261219.4",
+  "blocked_until": "2026-12-19T04:30:27Z",
   "enabled": true,
-  "fails": 0,
+  "fails": 1,
   "job_key": "81b4a47012d141e0fd2ac4c65059507514e8fe29e83ea8525f56886bd8eae2d4",
   "last": {
-   "at": "2026-12-19T03:43:43Z",
-   "batch_id": "gita-2-e2e.20261219.3",
+   "at": "2026-12-19T04:00:09Z",
+   "batch_id": "gita-2-e2e.20261219.4",
    "rc": 75,
-   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50436967558",
-   "run": "50436967558",
-   "status": "blocked",
+   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
+   "ref": "blocked:run50439265637",
+   "run": "50439265637",
+   "status": "failed",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 16,
+    "api_calls": 14,
     "badges": {
      "C": 0,
      "D": 72
@@ -93,14 +95,15 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 1393.8,
+    "seconds": 951.2,
     "segments": 72
    }
   },
   "queued_at": "2026-12-19T03:44:01Z",
-  "replans": 3,
+  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "replans": 0,
   "seq": 4,
-  "status": "queued",
+  "status": "failed",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
