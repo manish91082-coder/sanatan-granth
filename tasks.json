@@ -1,27 +1,28 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "2dbd3cfe4387de1e",
+  "digest": "5f6b26bb57bffd8b",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T03:01:56Z"
+  "updated_at": "2026-12-19T03:03:20Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.8",
+  "blocked_until": "2026-12-19T04:03:20Z",
   "enabled": true,
-  "fails": 1,
+  "fails": 2,
   "job_key": "42d0f55a17d3da57827e2cbd52d9b1e79d78e5c3b8e4d8b4420f779bda59ef44",
   "last": {
-   "at": "2026-12-19T02:30:58Z",
-   "batch_id": "gita-1-e2e.20261219.7",
+   "at": "2026-12-19T03:02:58Z",
+   "batch_id": "gita-1-e2e.20261219.8",
    "rc": 75,
-   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50430226598",
-   "run": "50430226598",
-   "status": "blocked",
+   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
+   "ref": "blocked:run50432110382",
+   "run": "50432110382",
+   "status": "failed",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 21,
+    "api_calls": 22,
     "badges": {
      "C": 0,
      "D": 47
@@ -39,14 +40,15 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 1037.5,
+    "seconds": 1884.7,
     "segments": 47
    }
   },
   "queued_at": "2026-12-19T02:31:19Z",
-  "replans": 3,
+  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "replans": 0,
   "seq": 8,
-  "status": "queued",
+  "status": "failed",
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
@@ -59,11 +61,10 @@
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
-  "batch_id": "gita-2-e2e.20261218.1",
-  "blocked_until": "2026-12-19T00:11:43Z",
+  "batch_id": "gita-2-e2e.20261219.2",
   "enabled": true,
   "fails": 0,
-  "job_key": "2365e64f60cf9bb697558cb354e2e985da58136c119b9423cfd8a9c851cf76a7",
+  "job_key": "2f7abc60c5e243a48692a281db2178156a1ef1b9fce5bc0235074d7e9ff20ce8",
   "last": {
    "at": "2026-12-19T00:11:43Z",
    "batch_id": "gita-2-e2e.20261218.1",
@@ -92,11 +93,10 @@
     "segments": 72
    }
   },
-  "queued_at": "2026-12-18T23:48:56Z",
-  "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
+  "queued_at": "2026-12-19T03:03:20Z",
   "replans": 1,
-  "seq": 1,
-  "status": "blocked",
+  "seq": 2,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
