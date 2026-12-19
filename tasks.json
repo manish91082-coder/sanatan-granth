@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "0392e097ccd2566d",
+  "digest": "1df20c2471d3867c",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T00:51:49Z"
+  "updated_at": "2026-12-19T01:01:38Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.5",
@@ -149,12 +149,13 @@
   "step": "pilot_e2e"
  },
  "judge-requal": {
-  "blocked_until": "2026-12-19T01:01:28Z",
+  "batch_id": "judge-requal.20261219.1",
   "enabled": true,
   "fails": 0,
-  "reason": "जज-परीक्षा: कड़ी के जज (roster) अभी सब उपलब्ध नहीं",
-  "seq": 0,
-  "status": "blocked",
+  "job_key": "7842dbe0fa9ab7ce3ff7c9d5e5e25875aa8223c13a3466b92e0c9d3f504d15b0",
+  "queued_at": "2026-12-19T01:01:38Z",
+  "seq": 1,
+  "status": "queued",
   "step": "judge_test"
  }
 }
