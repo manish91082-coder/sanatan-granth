@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "626a9592c6f700de",
-  "digest": "54c90fd4ac447dfe",
+  "digest": "ac50d1b25a49750d",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T18:04:06Z"
+  "updated_at": "2026-12-19T18:07:22Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -139,23 +139,23 @@
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
-  "batch_id": "gita-2-e2e-v08.20261219.6",
+  "batch_id": "gita-2-e2e-v08.20261219.7",
   "enabled": true,
   "fails": 1,
-  "job_key": "90088b634377a69e119341de2af535701aeb92cab2bda78e5d355f654f89509c",
+  "job_key": "66163fa3b1df1f56b00f9edb7bd022fe5657f0ad67e5ebac9e982d024acadef0",
   "last": {
-   "at": "2026-12-19T17:35:23Z",
-   "batch_id": "gita-2-e2e-v08.20261219.5",
+   "at": "2026-12-19T18:07:03Z",
+   "batch_id": "gita-2-e2e-v08.20261219.6",
    "rc": 75,
    "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
-   "ref": "blocked:run50514825645",
-   "run": "50514825645",
+   "ref": "blocked:run50518174344",
+   "run": "50518174344",
    "status": "blocked",
    "summary": null
   },
-  "queued_at": "2026-12-19T17:35:42Z",
-  "replans": 1,
-  "seq": 6,
+  "queued_at": "2026-12-19T18:07:22Z",
+  "replans": 2,
+  "seq": 7,
   "status": "queued",
   "step": "pilot_e2e"
  },
