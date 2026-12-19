@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 19 Dec 2026 20:16 IST (2026-12-19T14:46:40Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 19 Dec 2026 20:33 IST (2026-12-19T15:03:38Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -12,7 +12,7 @@
 | `judge-requal` | judge_test · weekly | पूरा | — | 19 Dec 06:56 IST |  |
 | `gita-1-e2e` | pilot_e2e · once | मालिक की ज़रूरत | — | — | लगातार 3 विफलताएँ |
 | `gita-2-e2e` | pilot_e2e · once | मालिक की ज़रूरत | — | — | लगातार 3 विफलताएँ |
-| `gita-1-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 20:17 IST | — | कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर) |
+| `gita-1-e2e-v08` | pilot_e2e · once | चल रहा / कतार में | — | — |  |
 | `gita-2-e2e-v08` | pilot_e2e · once | रुका (मॉडल या quota) | 19 Dec 20:17 IST | — | कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर) |
 
 ## मॉडल
@@ -22,11 +22,11 @@
 | `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | चल सकता है | 9 / 300 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 36 / 40 |
 | `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | रुका: gone → 20 Dec 06:43 IST | 1 / 40 |
-| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | रुका: daily_quota → 19 Dec 20:17 IST | 90 / 800 |
+| `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 90 / 800 |
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 34 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 0 / 2000 |
-| `gpt-oss-120b` | ovh | openai | जज | रुका: rate_limited → 19 Dec 20:26 IST | 121 / 400 |
-| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | रुका: rate_limited → 19 Dec 20:26 IST | 217 / 400 |
+| `gpt-oss-120b` | ovh | openai | जज | चल सकता है | 121 / 400 |
+| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | चल सकता है | 217 / 400 |
 | `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | चल सकता है | 156 / 400 |
 | `Qwen3.8-27B` | ovh | alibaba-qwen | कोई नहीं | चल सकता है | 0 / 400 |
 | `DeepSeek-V3.1` | sambanova | deepseek | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
@@ -36,7 +36,11 @@ OpenRouter ने बताया: खाते के आज के मुफ�
 
 ## अभी की रचना
 
-कोई रचना नहीं: कोई योग्य रचना अभी नहीं बनती (अलग परिवार + योग्य जज + पहले दर्जे का ड्राफ़्टर). अगली जाँच: 19 Dec 20:17 IST
+चुनी गई: draft_a = `gemini-3.5-flash-lite`, draft_b = `nvidia/nemotron-3-ultra-550b-a55b:free`, judge = `Qwen3.5-397B-A17B`, draft_c = `DeepSeek-V4.1-Flash-1017`
+
+## इस चक्कर में
+
+- gita-1-e2e-v08: कतार में → gita-1-e2e-v08.20261219.10
 
 ## ध्यान चाहिए
 
