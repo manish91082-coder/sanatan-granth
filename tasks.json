@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "bc623c296319e766",
+  "digest": "534263e0a21f51a0",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-18T23:48:56Z"
+  "updated_at": "2026-12-19T00:01:29Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261218.4",
@@ -80,10 +80,10 @@
   "step": "pilot_e2e"
  },
  "isha-e2e": {
-  "batch_id": "isha-e2e.20261218.1",
+  "batch_id": "isha-e2e.20261219.2",
   "enabled": true,
   "fails": 0,
-  "job_key": "8df215ef0fc5ee1e2621a1d06a4074488d3f197c061dcc7252cc4b10e3918862",
+  "job_key": "9b4e23cdf66eb77e93ac48862c20d3143654488b64ff01c36a45d68b03a5d7d2",
   "last": {
    "at": "2026-12-18T20:59:49Z",
    "batch_id": "isha-e2e.20261218.1",
@@ -113,10 +113,10 @@
    }
   },
   "last_done": "2026-12-18T20:59:49Z",
-  "queued_at": "2026-12-18T20:00:55Z",
+  "queued_at": "2026-12-19T00:01:29Z",
   "replans": 0,
-  "seq": 1,
-  "status": "done",
+  "seq": 2,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "judge-requal": {
