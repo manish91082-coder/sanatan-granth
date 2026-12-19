@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 19 Dec 2026 11:52 IST (2026-12-19T06:22:24Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 19 Dec 2026 12:12 IST (2026-12-19T06:42:12Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -25,14 +25,22 @@
 | `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 42 / 800 |
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 15 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 0 / 2000 |
-| `gpt-oss-120b` | ovh | openai | जज | चल सकता है | 50 / 400 |
-| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | चल सकता है | 77 / 400 |
-| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | चल सकता है | 59 / 400 |
+| `gpt-oss-120b` | ovh | openai | जज | रुका: rate_limited → 19 Dec 12:21 IST | 55 / 400 |
+| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | रुका: rate_limited → 19 Dec 12:21 IST | 88 / 400 |
+| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | रुका: rate_limited → 19 Dec 12:21 IST | 70 / 400 |
 | `Qwen3.8-27B` | ovh | alibaba-qwen | कोई नहीं | चल सकता है | 0 / 400 |
 | `DeepSeek-V3.1` | sambanova | deepseek | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
 | `Meta-Llama-3.3-70B-Instruct` | sambanova | meta | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
 
 OpenRouter ने बताया: खाते के आज के मुफ़्त अनुरोध 22 (मालिक की दूसरी keys समेत)।
+
+## अभी की रचना
+
+चुनी गई: draft_a = `gemini-3.5-flash-lite`, draft_b = `nvidia/nemotron-3-ultra-550b-a55b:free`, judge = `openai/gpt-oss-120b`, draft_c = `qwen/qwen3.8-27b`
+
+## इस चक्कर में
+
+- gita-2-e2e: कतार में → gita-2-e2e.20261219.7
 
 ## ध्यान चाहिए
 
