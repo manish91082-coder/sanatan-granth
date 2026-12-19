@@ -4,9 +4,9 @@
    "fails": 0,
    "last_error": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
    "last_error_at": "2026-12-04T00:03:59Z",
-   "last_ok": "2026-12-19T01:26:05Z",
-   "output_tokens": 20269,
-   "requests": 27,
+   "last_ok": "2026-12-19T04:31:50Z",
+   "output_tokens": 24725,
+   "requests": 30,
    "window": "2026-12-18"
   },
   "google_ai_studio:gemma-4-31b-it": {
@@ -55,14 +55,14 @@
    "window": "2026-12-19"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "cooldown_until": "2026-12-19T03:53:42Z",
-   "fails": 3,
+   "cooldown_until": "2026-12-19T04:41:50Z",
+   "fails": 4,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-19T03:43:42Z",
+   "last_error_at": "2026-12-19T04:31:50Z",
    "last_ok": "2026-12-19T01:26:05Z",
-   "output_tokens": 21888,
+   "output_tokens": 31474,
    "reason": "rate_limited",
-   "requests": 40,
+   "requests": 61,
    "window": "2026-12-19"
   },
   "ovh:Qwen3.5-397B-A17B": {
@@ -97,8 +97,8 @@
  },
  "providers": {
   "google_ai_studio": {
-   "output_tokens": 20269,
-   "requests": 27,
+   "output_tokens": 24725,
+   "requests": 30,
    "window": "2026-12-18"
   },
   "groq": {
@@ -116,11 +116,11 @@
    "window": "2026-12-19"
   },
   "ovh": {
-   "output_tokens": 50456,
-   "requests": 117,
+   "output_tokens": 60042,
+   "requests": 138,
    "window": "2026-12-19"
   }
  },
- "updated_at": "2026-12-19T04:00:08Z",
+ "updated_at": "2026-12-19T04:31:50Z",
  "version": 1
 }
