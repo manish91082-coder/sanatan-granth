@@ -1,27 +1,27 @@
 {
  "_meta": {
-  "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "6f3bd577254c4ad8",
+  "alert_sha": "24c72f7f47175034",
+  "digest": "4241746915f60240",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T05:42:22Z"
+  "updated_at": "2026-12-19T05:45:38Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
   "enabled": true,
-  "fails": 2,
+  "fails": 3,
   "job_key": "faa3b191a770585d2adc2aad0d786adc360606939c2096ea11ceb9687d7d3644",
   "last": {
-   "at": "2026-12-19T05:36:50Z",
-   "batch_id": "gita-1-e2e.20261219.11",
+   "at": "2026-12-19T05:45:19Z",
+   "batch_id": "gita-1-e2e.20261219.12",
    "rc": 75,
-   "reason": "run के बीच मॉडल रुक गए; बचा काम state में है",
-   "ref": "blocked:run50448353163",
-   "run": "50448353163",
-   "status": "blocked",
+   "reason": "चार बार रचना बदली, काम पूरा नहीं हुआ",
+   "ref": "blocked:run50449822218",
+   "run": "50449822218",
+   "status": "failed",
    "summary": {
     "agreement_rate": 0.0,
-    "api_calls": 13,
+    "api_calls": 5,
     "badges": {
      "C": 0,
      "D": 47
@@ -39,14 +39,15 @@
      "draft_b",
      "draft_c"
     ],
-    "seconds": 910.7,
+    "seconds": 454.3,
     "segments": 47
    }
   },
   "queued_at": "2026-12-19T05:37:11Z",
-  "replans": 3,
+  "reason": "लगातार 3 विफलताएँ",
+  "replans": 0,
   "seq": 12,
-  "status": "queued",
+  "status": "needs_owner",
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
@@ -73,11 +74,10 @@
   "step": "pilot_e2e"
  },
  "gita-2-e2e": {
-  "batch_id": "gita-2-e2e.20261219.4",
-  "blocked_until": "2026-12-19T04:30:27Z",
+  "batch_id": "gita-2-e2e.20261219.5",
   "enabled": true,
   "fails": 1,
-  "job_key": "81b4a47012d141e0fd2ac4c65059507514e8fe29e83ea8525f56886bd8eae2d4",
+  "job_key": "634170535dc818063db1c925fc608fdefbf1370e182b51c657e87e5f5ea01dd6",
   "last": {
    "at": "2026-12-19T04:00:09Z",
    "batch_id": "gita-2-e2e.20261219.4",
@@ -110,11 +110,10 @@
     "segments": 72
    }
   },
-  "queued_at": "2026-12-19T03:44:01Z",
-  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "queued_at": "2026-12-19T05:45:38Z",
   "replans": 0,
-  "seq": 4,
-  "status": "failed",
+  "seq": 5,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "gita-2-e2e-v08": {
