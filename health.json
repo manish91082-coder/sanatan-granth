@@ -17,14 +17,14 @@
    "window": "2026-11-17"
   },
   "groq:openai/gpt-oss-120b": {
-   "cooldown_until": "2026-12-19T05:16:59Z",
-   "fails": 8,
-   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199291, Requested 2289. Please try again in 11",
-   "last_error_at": "2026-12-19T05:04:37Z",
+   "cooldown_until": "2026-12-19T05:39:53Z",
+   "fails": 9,
+   "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198101, Requested 2184. Please try again in 2m",
+   "last_error_at": "2026-12-19T05:36:50Z",
    "last_ok": "2026-12-18T20:59:44Z",
-   "output_tokens": 26782,
+   "output_tokens": 28678,
    "reason": "daily_quota",
-   "requests": 36,
+   "requests": 39,
    "window": "2026-12-19"
   },
   "groq:qwen/qwen3.8-27b": {
@@ -66,14 +66,14 @@
    "window": "2026-12-19"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-12-19T05:14:37Z",
-   "fails": 11,
+   "cooldown_until": "2026-12-19T05:46:50Z",
+   "fails": 12,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-19T05:04:37Z",
+   "last_error_at": "2026-12-19T05:36:50Z",
    "last_ok": "2026-12-16T02:11:20Z",
    "output_tokens": 20676,
    "reason": "rate_limited",
-   "requests": 54,
+   "requests": 59,
    "window": "2026-12-19"
   },
   "ovh:Qwen3.8-27B": {
@@ -84,14 +84,14 @@
    "window": "2026-11-17"
   },
   "ovh:gpt-oss-120b": {
-   "cooldown_until": "2026-12-19T05:14:37Z",
-   "fails": 4,
+   "cooldown_until": "2026-12-19T05:46:50Z",
+   "fails": 5,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-19T05:04:37Z",
+   "last_error_at": "2026-12-19T05:36:50Z",
    "last_ok": "2026-12-19T01:26:05Z",
    "output_tokens": 16859,
    "reason": "rate_limited",
-   "requests": 45,
+   "requests": 50,
    "window": "2026-12-19"
   }
  },
@@ -102,8 +102,8 @@
    "window": "2026-12-18"
   },
   "groq": {
-   "output_tokens": 35928,
-   "requests": 51,
+   "output_tokens": 37824,
+   "requests": 54,
    "window": "2026-12-19"
   },
   "openrouter": {
@@ -117,10 +117,10 @@
   },
   "ovh": {
    "output_tokens": 70378,
-   "requests": 171,
+   "requests": 181,
    "window": "2026-12-19"
   }
  },
- "updated_at": "2026-12-19T05:20:54Z",
+ "updated_at": "2026-12-19T05:36:50Z",
  "version": 1
 }
