@@ -55,14 +55,14 @@
    "window": "2026-12-19"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "cooldown_until": "2026-12-19T09:43:16Z",
-   "fails": 10,
+   "cooldown_until": "2026-12-19T10:32:01Z",
+   "fails": 11,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-19T09:33:16Z",
+   "last_error_at": "2026-12-19T10:22:01Z",
    "last_ok": "2026-12-19T01:26:05Z",
-   "output_tokens": 49587,
+   "output_tokens": 51320,
    "reason": "rate_limited",
-   "requests": 131,
+   "requests": 142,
    "window": "2026-12-19"
   },
   "ovh:Qwen3.5-397B-A17B": {
@@ -116,11 +116,11 @@
    "window": "2026-12-19"
   },
   "ovh": {
-   "output_tokens": 116293,
-   "requests": 322,
+   "output_tokens": 118026,
+   "requests": 333,
    "window": "2026-12-19"
   }
  },
- "updated_at": "2026-12-19T10:05:44Z",
+ "updated_at": "2026-12-19T10:22:01Z",
  "version": 1
 }
