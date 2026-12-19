@@ -1,17 +1,16 @@
 {
  "_meta": {
   "alert_sha": "4d0efbf8e9ffe856",
-  "digest": "3334a0e1c0dd89a1",
+  "digest": "0392e097ccd2566d",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-19T00:41:37Z"
+  "updated_at": "2026-12-19T00:51:49Z"
  },
  "gita-1-e2e": {
-  "batch_id": "gita-1-e2e.20261218.4",
-  "blocked_until": "2026-12-19T00:18:56Z",
+  "batch_id": "gita-1-e2e.20261219.5",
   "enabled": true,
   "fails": 1,
-  "job_key": "722493ed84ba93c25ac05f9e6ee98b6f6ed7b421200d9f12e3b9dd09ab813a35",
+  "job_key": "9c4ab0c74d6c7542fccb9e09e42224533f948891f82215f7ff22a75386ec13b5",
   "last": {
    "at": "2026-12-18T23:48:36Z",
    "batch_id": "gita-1-e2e.20261218.4",
@@ -44,11 +43,10 @@
     "segments": 47
    }
   },
-  "queued_at": "2026-12-18T23:01:22Z",
-  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "queued_at": "2026-12-19T00:51:49Z",
   "replans": 0,
-  "seq": 4,
-  "status": "failed",
+  "seq": 5,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "gita-1-e2e-v08": {
@@ -116,42 +114,42 @@
   "fails": 0,
   "job_key": "9b4e23cdf66eb77e93ac48862c20d3143654488b64ff01c36a45d68b03a5d7d2",
   "last": {
-   "at": "2026-12-18T20:59:49Z",
-   "batch_id": "isha-e2e.20261218.1",
+   "at": "2026-12-19T00:51:33Z",
+   "batch_id": "isha-e2e.20261219.2",
    "rc": 0,
    "reason": null,
-   "ref": "pr:114",
-   "run": "50378130938",
+   "ref": "pr:115",
+   "run": "50416235881",
    "status": "done",
    "summary": {
-    "agreement_rate": 0.778,
-    "api_calls": 62,
+    "agreement_rate": 0.667,
+    "api_calls": 26,
     "badges": {
-     "C": 16,
-     "D": 2
+     "C": 14,
+     "D": 4
     },
-    "first_pass": 14,
+    "first_pass": 12,
     "models": {
      "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
      "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
      "draft_c": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-     "judge1": "groq:openai/gpt-oss-120b"
+     "judge1": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free"
     },
     "pipeline_version": "pilot-e2e-0.8",
     "resumed": [],
-    "seconds": 3192.7,
+    "seconds": 2342.2,
     "segments": 18
    }
   },
-  "last_done": "2026-12-18T20:59:49Z",
+  "last_done": "2026-12-19T00:51:33Z",
   "queued_at": "2026-12-19T00:01:29Z",
   "replans": 0,
   "seq": 2,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
-  "blocked_until": "2026-12-19T00:48:34Z",
+  "blocked_until": "2026-12-19T01:01:28Z",
   "enabled": true,
   "fails": 0,
   "reason": "जज-परीक्षा: कड़ी के जज (roster) अभी सब उपलब्ध नहीं",
