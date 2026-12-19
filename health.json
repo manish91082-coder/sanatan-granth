@@ -66,14 +66,14 @@
    "window": "2026-12-19"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-12-19T19:20:40Z",
-   "fails": 24,
+   "cooldown_until": "2026-12-19T21:37:17Z",
+   "fails": 25,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-19T19:10:40Z",
+   "last_error_at": "2026-12-19T21:27:17Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 102814,
+   "output_tokens": 113063,
    "reason": "rate_limited",
-   "requests": 220,
+   "requests": 241,
    "window": "2026-12-19"
   },
   "ovh:Qwen3.8-27B": {
@@ -116,11 +116,11 @@
    "window": "2026-12-19"
   },
   "ovh": {
-   "output_tokens": 245162,
-   "requests": 665,
+   "output_tokens": 255411,
+   "requests": 686,
    "window": "2026-12-19"
   }
  },
- "updated_at": "2026-12-19T20:55:27Z",
+ "updated_at": "2026-12-19T21:27:17Z",
  "version": 1
 }

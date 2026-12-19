@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-19T21:27:17Z",
+ "batch_id": "gita-2-e2e-v08.20261219.10",
+ "blocked_until": "2026-12-19T21:27:17Z",
+ "rc": 75,
+ "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
+ "ref": "blocked:run50538667097",
+ "run": "50538667097",
+ "status": "blocked",
+ "step": "pilot_e2e",
+ "task": "gita-2-e2e-v08",
+ "text_id": "gita"
+}
