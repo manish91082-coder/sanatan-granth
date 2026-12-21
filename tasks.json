@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "alert_sha": "c2af05f149b6e0fc",
-  "digest": "590da12e5dd0a908",
+  "alert_sha": "54ee97cf3a18f540",
+  "digest": "6d9003d26b5c827f",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-21T01:03:55Z"
+  "updated_at": "2026-12-21T01:20:59Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -163,23 +163,43 @@
  "isha-e2e": {
   "batch_id": "isha-e2e.20261221.6",
   "enabled": true,
-  "fails": 1,
+  "fails": 0,
   "job_key": "9694cd3ba61841c86bd6687ed881fc4039c480c0b0347d4a4c8c720c791142e8",
   "last": {
-   "at": "2026-12-21T00:12:55Z",
-   "batch_id": "isha-e2e.20261221.5",
-   "rc": 1,
+   "at": "2026-12-21T01:20:37Z",
+   "batch_id": "isha-e2e.20261221.6",
+   "rc": 0,
    "reason": null,
-   "ref": "run:50699306553",
-   "run": "50699306553",
-   "status": "failed",
-   "summary": null
+   "ref": "pr:118",
+   "run": "50702817134",
+   "status": "done",
+   "summary": {
+    "agreement_rate": 0.722,
+    "api_calls": 51,
+    "badges": {
+     "C": 13,
+     "D": 5
+    },
+    "first_pass": 13,
+    "models": {
+     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+     "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
+     "draft_c": "groq:openai/gpt-oss-120b",
+     "judge1": "groq:openai/gpt-oss-120b"
+    },
+    "pipeline_version": "pilot-e2e-0.8",
+    "resumed": [
+     "draft_a"
+    ],
+    "seconds": 2165.7,
+    "segments": 18
+   }
   },
-  "last_done": "2026-12-20T00:37:11Z",
+  "last_done": "2026-12-21T01:20:37Z",
   "queued_at": "2026-12-21T00:44:09Z",
-  "replans": 1,
+  "replans": 0,
   "seq": 6,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
