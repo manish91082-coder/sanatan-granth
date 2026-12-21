@@ -51,8 +51,8 @@
    "last_error_at": "2026-11-18T09:40:37Z",
    "last_ok": "2026-12-19T08:27:34Z",
    "output_tokens": 0,
-   "requests": 1,
-   "window": "2026-12-20"
+   "requests": 2,
+   "window": "2026-12-21"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
    "cooldown_until": "2026-12-21T00:22:04Z",
@@ -112,8 +112,8 @@
    "reported_at": "2026-12-21T00:03:46Z",
    "reported_used": 0,
    "reported_window": "2026-12-21",
-   "requests": 1,
-   "window": "2026-12-20"
+   "requests": 2,
+   "window": "2026-12-21"
   },
   "ovh": {
    "output_tokens": 0,
@@ -121,6 +121,6 @@
    "window": "2026-12-21"
   }
  },
- "updated_at": "2026-12-21T00:12:04Z",
+ "updated_at": "2026-12-21T00:12:55Z",
  "version": 1
 }
