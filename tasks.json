@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "c2af05f149b6e0fc",
-  "digest": "c181cbf33c434dc0",
+  "digest": "24170299f21a49b1",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-21T00:12:31Z"
+  "updated_at": "2026-12-21T00:13:22Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -162,24 +162,26 @@
  },
  "isha-e2e": {
   "batch_id": "isha-e2e.20261221.5",
+  "blocked_until": "2026-12-21T00:43:22Z",
   "enabled": true,
-  "fails": 0,
+  "fails": 1,
   "job_key": "8087b8e70f187ff9c3ae4e084adbdc8832fb7f2813f49250e0792832baf99839",
   "last": {
-   "at": "2026-12-21T00:12:05Z",
-   "batch_id": "isha-e2e.20261221.4",
-   "rc": 75,
-   "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
-   "ref": "blocked:run50698340590",
-   "run": "50698340590",
-   "status": "blocked",
+   "at": "2026-12-21T00:12:55Z",
+   "batch_id": "isha-e2e.20261221.5",
+   "rc": 1,
+   "reason": null,
+   "ref": "run:50699306553",
+   "run": "50699306553",
+   "status": "failed",
    "summary": null
   },
   "last_done": "2026-12-20T00:37:11Z",
   "queued_at": "2026-12-21T00:12:31Z",
+  "reason": "विफल; थोड़ी देर बाद दोबारा",
   "replans": 1,
   "seq": 5,
-  "status": "queued",
+  "status": "failed",
   "step": "pilot_e2e"
  },
  "judge-requal": {
