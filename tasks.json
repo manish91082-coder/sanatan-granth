@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "c2af05f149b6e0fc",
-  "digest": "3a8c81d3bddd2a09",
+  "digest": "58953db091b4b776",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-21T00:23:46Z"
+  "updated_at": "2026-12-21T00:44:09Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -161,11 +161,10 @@
   "step": "pilot_e2e"
  },
  "isha-e2e": {
-  "batch_id": "isha-e2e.20261221.5",
-  "blocked_until": "2026-12-21T00:43:22Z",
+  "batch_id": "isha-e2e.20261221.6",
   "enabled": true,
   "fails": 1,
-  "job_key": "8087b8e70f187ff9c3ae4e084adbdc8832fb7f2813f49250e0792832baf99839",
+  "job_key": "9694cd3ba61841c86bd6687ed881fc4039c480c0b0347d4a4c8c720c791142e8",
   "last": {
    "at": "2026-12-21T00:12:55Z",
    "batch_id": "isha-e2e.20261221.5",
@@ -177,11 +176,10 @@
    "summary": null
   },
   "last_done": "2026-12-20T00:37:11Z",
-  "queued_at": "2026-12-21T00:12:31Z",
-  "reason": "विफल; थोड़ी देर बाद दोबारा",
+  "queued_at": "2026-12-21T00:44:09Z",
   "replans": 1,
-  "seq": 5,
-  "status": "failed",
+  "seq": 6,
+  "status": "queued",
   "step": "pilot_e2e"
  },
  "judge-requal": {
