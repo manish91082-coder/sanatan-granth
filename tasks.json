@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "alert_sha": "54ee97cf3a18f540",
-  "digest": "38088702cc962db5",
+  "alert_sha": "ce7468fff7820729",
+  "digest": "2d82e76da6281f6e",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-24T00:25:11Z"
+  "updated_at": "2026-12-24T00:38:37Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -166,21 +166,21 @@
   "fails": 0,
   "job_key": "988f710d8ff2f0270c984365b474bf9b72996a9734e9f4fa8b4856b066a57fd9",
   "last": {
-   "at": "2026-12-23T00:42:06Z",
-   "batch_id": "isha-e2e.20261223.8",
+   "at": "2026-12-24T00:38:16Z",
+   "batch_id": "isha-e2e.20261224.9",
    "rc": 0,
    "reason": null,
-   "ref": "pr:120",
-   "run": "51203658865",
+   "ref": "pr:121",
+   "run": "51469565962",
    "status": "done",
    "summary": {
-    "agreement_rate": 0.556,
-    "api_calls": 66,
+    "agreement_rate": 0.722,
+    "api_calls": 44,
     "badges": {
-     "C": 13,
-     "D": 5
+     "C": 15,
+     "D": 3
     },
-    "first_pass": 10,
+    "first_pass": 13,
     "models": {
      "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
      "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
@@ -189,15 +189,15 @@
     },
     "pipeline_version": "pilot-e2e-0.8",
     "resumed": [],
-    "seconds": 2427.8,
+    "seconds": 1968.5,
     "segments": 18
    }
   },
-  "last_done": "2026-12-23T00:42:06Z",
+  "last_done": "2026-12-24T00:38:16Z",
   "queued_at": "2026-12-24T00:05:06Z",
   "replans": 0,
   "seq": 9,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
