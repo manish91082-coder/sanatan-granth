@@ -4,10 +4,10 @@
    "fails": 0,
    "last_error": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
    "last_error_at": "2026-12-04T00:03:59Z",
-   "last_ok": "2026-12-23T00:42:00Z",
-   "output_tokens": 2440,
-   "requests": 4,
-   "window": "2026-12-22"
+   "last_ok": "2026-12-24T00:38:10Z",
+   "output_tokens": 2912,
+   "requests": 5,
+   "window": "2026-12-23"
   },
   "google_ai_studio:gemma-4-31b-it": {
    "fails": 0,
@@ -20,10 +20,10 @@
    "fails": 0,
    "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197332, Requested 3366. Please try again in 5m",
    "last_error_at": "2026-12-20T00:37:07Z",
-   "last_ok": "2026-12-23T00:42:00Z",
-   "output_tokens": 43479,
-   "requests": 61,
-   "window": "2026-12-23"
+   "last_ok": "2026-12-24T00:38:10Z",
+   "output_tokens": 27792,
+   "requests": 27,
+   "window": "2026-12-24"
   },
   "groq:qwen/qwen3.8-27b": {
    "fails": 0,
@@ -44,37 +44,37 @@
    "window": "2026-12-23"
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "cooldown_until": "2026-12-23T00:39:10Z",
-   "fails": 1,
+   "cooldown_until": "2026-12-25T00:38:10Z",
+   "fails": 2,
    "last_error": "HTTP 404: Provider returned error",
-   "last_error_at": "2026-12-22T00:39:10Z",
+   "last_error_at": "2026-12-24T00:38:10Z",
    "last_ok": "2026-12-19T08:27:34Z",
    "output_tokens": 0,
    "reason": "gone",
    "requests": 1,
-   "window": "2026-12-22"
+   "window": "2026-12-24"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "cooldown_until": "2026-12-23T00:52:00Z",
-   "fails": 27,
+   "cooldown_until": "2026-12-24T00:48:10Z",
+   "fails": 28,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-23T00:42:00Z",
+   "last_error_at": "2026-12-24T00:38:10Z",
    "last_ok": "2026-12-19T01:26:05Z",
-   "output_tokens": 8828,
+   "output_tokens": 10035,
    "reason": "rate_limited",
    "requests": 6,
-   "window": "2026-12-23"
+   "window": "2026-12-24"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-12-23T00:52:00Z",
-   "fails": 30,
+   "cooldown_until": "2026-12-24T00:48:10Z",
+   "fails": 31,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-23T00:42:00Z",
+   "last_error_at": "2026-12-24T00:38:10Z",
    "last_ok": "2026-12-16T02:11:20Z",
-   "output_tokens": 4887,
+   "output_tokens": 5743,
    "reason": "rate_limited",
    "requests": 6,
-   "window": "2026-12-23"
+   "window": "2026-12-24"
   },
   "ovh:Qwen3.8-27B": {
    "fails": 0,
@@ -84,43 +84,43 @@
    "window": "2026-11-17"
   },
   "ovh:gpt-oss-120b": {
-   "cooldown_until": "2026-12-23T00:52:00Z",
-   "fails": 18,
+   "cooldown_until": "2026-12-24T00:48:10Z",
+   "fails": 19,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-23T00:42:00Z",
+   "last_error_at": "2026-12-24T00:38:10Z",
    "last_ok": "2026-12-19T01:26:05Z",
-   "output_tokens": 2583,
+   "output_tokens": 2423,
    "reason": "rate_limited",
    "requests": 6,
-   "window": "2026-12-23"
+   "window": "2026-12-24"
   }
  },
  "providers": {
   "google_ai_studio": {
-   "output_tokens": 2440,
-   "requests": 4,
-   "window": "2026-12-22"
+   "output_tokens": 2912,
+   "requests": 5,
+   "window": "2026-12-23"
   },
   "groq": {
-   "output_tokens": 43479,
-   "requests": 61,
-   "window": "2026-12-23"
+   "output_tokens": 27792,
+   "requests": 27,
+   "window": "2026-12-24"
   },
   "openrouter": {
    "exhausted_until": "2026-11-18T00:05:00Z",
    "output_tokens": 0,
-   "reported_at": "2026-12-23T00:01:12Z",
+   "reported_at": "2026-12-24T00:05:06Z",
    "reported_used": 0,
-   "reported_window": "2026-12-23",
+   "reported_window": "2026-12-24",
    "requests": 1,
-   "window": "2026-12-23"
+   "window": "2026-12-24"
   },
   "ovh": {
-   "output_tokens": 16298,
+   "output_tokens": 18201,
    "requests": 18,
-   "window": "2026-12-23"
+   "window": "2026-12-24"
   }
  },
- "updated_at": "2026-12-23T00:42:00Z",
+ "updated_at": "2026-12-24T00:38:10Z",
  "version": 1
 }
