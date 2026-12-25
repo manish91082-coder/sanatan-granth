@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-25T00:45:21Z",
+ "batch_id": "isha-e2e.20261225.10",
+ "rc": 0,
+ "ref": "pr:122",
+ "run": "51690992374",
+ "status": "done",
+ "step": "pilot_e2e",
+ "summary": {
+  "agreement_rate": 0.667,
+  "api_calls": 63,
+  "badges": {
+   "C": 12,
+   "D": 6
+  },
+  "first_pass": 12,
+  "models": {
+   "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+   "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
+   "draft_c": "groq:openai/gpt-oss-120b",
+   "judge1": "groq:openai/gpt-oss-120b"
+  },
+  "pipeline_version": "pilot-e2e-0.8",
+  "resumed": [],
+  "seconds": 2423.9,
+  "segments": 18
+ },
+ "task": "isha-e2e",
+ "text_id": "isha"
+}
