@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-26T00:04:10Z",
+ "batch_id": "isha-e2e.20261226.11",
+ "blocked_until": "2026-12-26T00:04:10Z",
+ "rc": 75,
+ "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
+ "ref": "blocked:run51868134327",
+ "run": "51868134327",
+ "status": "blocked",
+ "step": "pilot_e2e",
+ "task": "isha-e2e",
+ "text_id": "isha"
+}
