@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-26T00:47:58Z",
+ "batch_id": "isha-e2e.20261226.12",
+ "rc": 0,
+ "ref": "pr:123",
+ "run": "51868268935",
+ "status": "done",
+ "step": "pilot_e2e",
+ "summary": {
+  "agreement_rate": 0.611,
+  "api_calls": 60,
+  "badges": {
+   "C": 11,
+   "D": 7
+  },
+  "first_pass": 11,
+  "models": {
+   "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
+   "draft_b": "ovh:Qwen3.5-397B-A17B",
+   "draft_c": "groq:openai/gpt-oss-120b",
+   "judge1": "groq:openai/gpt-oss-120b"
+  },
+  "pipeline_version": "pilot-e2e-0.8",
+  "resumed": [
+   "draft_a"
+  ],
+  "seconds": 2591.0,
+  "segments": 18
+ },
+ "task": "isha-e2e",
+ "text_id": "isha"
+}
