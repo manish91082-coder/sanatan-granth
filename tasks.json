@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "alert_sha": "54ee97cf3a18f540",
-  "digest": "094af6f73bfcaec3",
+  "alert_sha": "ce7468fff7820729",
+  "digest": "39e48c89e032e3f5",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-26T00:03:12Z"
+  "updated_at": "2026-12-26T00:04:27Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -161,42 +161,24 @@
   "step": "pilot_e2e"
  },
  "isha-e2e": {
-  "batch_id": "isha-e2e.20261226.11",
+  "batch_id": "isha-e2e.20261226.12",
   "enabled": true,
   "fails": 0,
-  "job_key": "84d9d6251b555371ecd330cb3a73c239d2e677fb6385930daa1dd57741eadbe3",
+  "job_key": "fd3757ac17e850625e533b732186674d321ca6257001eee47cb490e49ae10fdb",
   "last": {
-   "at": "2026-12-25T00:45:21Z",
-   "batch_id": "isha-e2e.20261225.10",
-   "rc": 0,
-   "reason": null,
-   "ref": "pr:122",
-   "run": "51690992374",
-   "status": "done",
-   "summary": {
-    "agreement_rate": 0.667,
-    "api_calls": 63,
-    "badges": {
-     "C": 12,
-     "D": 6
-    },
-    "first_pass": 12,
-    "models": {
-     "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
-     "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
-     "draft_c": "groq:openai/gpt-oss-120b",
-     "judge1": "groq:openai/gpt-oss-120b"
-    },
-    "pipeline_version": "pilot-e2e-0.8",
-    "resumed": [],
-    "seconds": 2423.9,
-    "segments": 18
-   }
+   "at": "2026-12-26T00:04:10Z",
+   "batch_id": "isha-e2e.20261226.11",
+   "rc": 75,
+   "reason": "ड्राफ़्ट B नहीं बना (आधे से कम खंड)",
+   "ref": "blocked:run51868134327",
+   "run": "51868134327",
+   "status": "blocked",
+   "summary": null
   },
   "last_done": "2026-12-25T00:45:21Z",
-  "queued_at": "2026-12-26T00:03:12Z",
-  "replans": 0,
-  "seq": 11,
+  "queued_at": "2026-12-26T00:04:27Z",
+  "replans": 1,
+  "seq": 12,
   "status": "queued",
   "step": "pilot_e2e"
  },
