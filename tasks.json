@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "alert_sha": "c2af05f149b6e0fc",
-  "digest": "24df9c23cd082ee9",
+  "alert_sha": "54ee97cf3a18f540",
+  "digest": "77e691d8f8611a72",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-27T00:22:37Z"
+  "updated_at": "2026-12-27T00:42:33Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -166,21 +166,21 @@
   "fails": 0,
   "job_key": "dac24d4bd315506b2b48f4ec0032215d0fda4043d9e68808494d93efa57b3bcc",
   "last": {
-   "at": "2026-12-26T00:47:58Z",
-   "batch_id": "isha-e2e.20261226.12",
+   "at": "2026-12-27T00:42:12Z",
+   "batch_id": "isha-e2e.20261227.13",
    "rc": 0,
    "reason": null,
-   "ref": "pr:123",
-   "run": "51868268935",
+   "ref": "pr:124",
+   "run": "52028738279",
    "status": "done",
    "summary": {
-    "agreement_rate": 0.611,
-    "api_calls": 60,
+    "agreement_rate": 0.722,
+    "api_calls": 55,
     "badges": {
-     "C": 11,
-     "D": 7
+     "C": 13,
+     "D": 5
     },
-    "first_pass": 11,
+    "first_pass": 13,
     "models": {
      "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
      "draft_b": "ovh:Qwen3.5-397B-A17B",
@@ -188,23 +188,21 @@
      "judge1": "groq:openai/gpt-oss-120b"
     },
     "pipeline_version": "pilot-e2e-0.8",
-    "resumed": [
-     "draft_a"
-    ],
-    "seconds": 2591.0,
+    "resumed": [],
+    "seconds": 2360.2,
     "segments": 18
    }
   },
-  "last_done": "2026-12-26T00:47:58Z",
+  "last_done": "2026-12-27T00:42:12Z",
   "queued_at": "2026-12-27T00:02:29Z",
   "replans": 0,
   "seq": 13,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
   "batch_id": "judge-requal.20261219.1",
-  "blocked_until": "2026-12-27T00:04:10Z",
+  "blocked_until": "2026-12-28T00:42:07Z",
   "enabled": true,
   "fails": 0,
   "job_key": "7842dbe0fa9ab7ce3ff7c9d5e5e25875aa8223c13a3466b92e0c9d3f504d15b0",
