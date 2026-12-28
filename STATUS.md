@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 28 Dec 2026 05:31 IST (2026-12-28T00:01:25Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 28 Dec 2026 05:39 IST (2026-12-28T00:09:34Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -26,7 +26,7 @@
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 0 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 0 / 2000 |
 | `gpt-oss-120b` | ovh | openai | जज | चल सकता है | 0 / 400 |
-| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | चल सकता है | 0 / 400 |
+| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | रुका: rate_limited → 28 Dec 05:49 IST | 5 / 400 |
 | `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | चल सकता है | 0 / 400 |
 | `Qwen3.8-27B` | ovh | alibaba-qwen | कोई नहीं | चल सकता है | 0 / 400 |
 | `DeepSeek-V3.1` | sambanova | deepseek | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
@@ -36,11 +36,11 @@ OpenRouter ने बताया: खाते के आज के मुफ�
 
 ## अभी की रचना
 
-चुनी गई: draft_a = `DeepSeek-V4.1-Flash-1017`, draft_b = `nvidia/nemotron-3-ultra-550b-a55b:free`, judge = `Qwen3.5-397B-A17B`, draft_c = `openai/gpt-oss-120b`
+चुनी गई: draft_a = `nvidia/nemotron-3-ultra-550b-a55b:free`, draft_b = `Qwen3.5-397B-A17B`, judge = `gpt-oss-120b`, draft_c = `gemma-4-31b-it`
 
 ## इस चक्कर में
 
-- isha-e2e: कतार में → isha-e2e.20261228.14
+- isha-e2e: कतार में → isha-e2e.20261228.15
 
 ## ध्यान चाहिए
 
