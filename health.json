@@ -23,14 +23,12 @@
    "window": "2026-12-27"
   },
   "groq:openai/gpt-oss-120b": {
-   "cooldown_until": "2026-12-28T00:47:37Z",
-   "fails": 1,
+   "fails": 0,
    "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4524, Requested 4820. Please try again in 10.",
    "last_error_at": "2026-12-28T00:37:37Z",
-   "last_ok": "2026-12-27T00:42:07Z",
-   "output_tokens": 8868,
-   "reason": "rate_limited",
-   "requests": 14,
+   "last_ok": "2026-12-28T01:38:54Z",
+   "output_tokens": 55287,
+   "requests": 67,
    "window": "2026-12-28"
   },
   "groq:qwen/qwen3.8-27b": {
@@ -41,15 +39,15 @@
    "window": "2026-12-20"
   },
   "openrouter:baidu/ernie-5.5-flash-preview:free": {
-   "cooldown_until": "2026-12-28T00:42:07Z",
-   "fails": 12,
+   "cooldown_until": "2026-12-29T01:38:54Z",
+   "fails": 13,
    "last_error": "HTTP 404: This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview",
-   "last_error_at": "2026-12-27T00:42:07Z",
+   "last_error_at": "2026-12-28T01:38:54Z",
    "last_ok": "2026-12-07T00:45:30Z",
    "output_tokens": 0,
    "reason": "gone",
    "requests": 1,
-   "window": "2026-12-27"
+   "window": "2026-12-28"
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
    "cooldown_until": "2026-12-29T00:09:52Z",
@@ -63,21 +61,25 @@
    "window": "2026-12-28"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "fails": 0,
+   "cooldown_until": "2026-12-28T01:48:54Z",
+   "fails": 1,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-28T00:09:19Z",
+   "last_error_at": "2026-12-28T01:38:54Z",
    "last_ok": "2026-12-28T00:37:37Z",
-   "output_tokens": 13667,
-   "requests": 6,
+   "output_tokens": 15116,
+   "reason": "rate_limited",
+   "requests": 12,
    "window": "2026-12-28"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "fails": 0,
+   "cooldown_until": "2026-12-28T01:48:54Z",
+   "fails": 1,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-27T00:42:07Z",
+   "last_error_at": "2026-12-28T01:38:54Z",
    "last_ok": "2026-12-28T00:37:37Z",
-   "output_tokens": 13733,
-   "requests": 1,
+   "output_tokens": 18018,
+   "reason": "rate_limited",
+   "requests": 7,
    "window": "2026-12-28"
   },
   "ovh:Qwen3.8-27B": {
@@ -88,14 +90,14 @@
    "window": "2026-11-17"
   },
   "ovh:gpt-oss-120b": {
-   "cooldown_until": "2026-12-28T00:47:37Z",
-   "fails": 23,
+   "cooldown_until": "2026-12-28T01:48:54Z",
+   "fails": 24,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-28T00:37:37Z",
+   "last_error_at": "2026-12-28T01:38:54Z",
    "last_ok": "2026-12-19T01:26:05Z",
-   "output_tokens": 0,
+   "output_tokens": 2349,
    "reason": "rate_limited",
-   "requests": 5,
+   "requests": 11,
    "window": "2026-12-28"
   }
  },
@@ -106,8 +108,8 @@
    "window": "2026-12-27"
   },
   "groq": {
-   "output_tokens": 8868,
-   "requests": 14,
+   "output_tokens": 55287,
+   "requests": 67,
    "window": "2026-12-28"
   },
   "openrouter": {
@@ -116,15 +118,15 @@
    "reported_at": "2026-12-28T00:01:25Z",
    "reported_used": 0,
    "reported_window": "2026-12-28",
-   "requests": 2,
+   "requests": 3,
    "window": "2026-12-28"
   },
   "ovh": {
-   "output_tokens": 27400,
-   "requests": 12,
+   "output_tokens": 35483,
+   "requests": 30,
    "window": "2026-12-28"
   }
  },
- "updated_at": "2026-12-28T00:37:37Z",
+ "updated_at": "2026-12-28T01:38:54Z",
  "version": 1
 }
