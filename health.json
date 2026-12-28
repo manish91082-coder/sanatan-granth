@@ -50,15 +50,15 @@
    "window": "2026-12-27"
   },
   "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
-   "cooldown_until": "2026-12-27T00:04:10Z",
-   "fails": 3,
+   "cooldown_until": "2026-12-29T00:09:52Z",
+   "fails": 4,
    "last_error": "HTTP 404: Provider returned error",
-   "last_error_at": "2026-12-26T00:04:10Z",
+   "last_error_at": "2026-12-28T00:09:52Z",
    "last_ok": "2026-12-19T08:27:34Z",
    "output_tokens": 0,
    "reason": "gone",
    "requests": 2,
-   "window": "2026-12-26"
+   "window": "2026-12-28"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
    "cooldown_until": "2026-12-28T00:19:19Z",
@@ -118,8 +118,8 @@
    "reported_at": "2026-12-28T00:01:25Z",
    "reported_used": 0,
    "reported_window": "2026-12-28",
-   "requests": 1,
-   "window": "2026-12-27"
+   "requests": 2,
+   "window": "2026-12-28"
   },
   "ovh": {
    "output_tokens": 0,
@@ -127,6 +127,6 @@
    "window": "2026-12-28"
   }
  },
- "updated_at": "2026-12-28T00:09:19Z",
+ "updated_at": "2026-12-28T00:09:52Z",
  "version": 1
 }
