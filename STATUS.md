@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 28 Dec 2026 07:09 IST (2026-12-28T01:39:22Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 28 Dec 2026 07:31 IST (2026-12-28T02:01:40Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -25,9 +25,9 @@
 | `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 67 / 800 |
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 0 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 3 / 2000 |
-| `gpt-oss-120b` | ovh | openai | जज | रुका: rate_limited → 28 Dec 07:18 IST | 11 / 400 |
-| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | रुका: rate_limited → 28 Dec 07:18 IST | 12 / 400 |
-| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | रुका: rate_limited → 28 Dec 07:18 IST | 7 / 400 |
+| `gpt-oss-120b` | ovh | openai | जज | चल सकता है | 11 / 400 |
+| `DeepSeek-V4.1-Flash-1017` | ovh | deepseek | ड्राफ़्ट + जज | चल सकता है | 12 / 400 |
+| `Qwen3.5-397B-A17B` | ovh | alibaba-qwen | ड्राफ़्ट + जज | चल सकता है | 7 / 400 |
 | `Qwen3.8-27B` | ovh | alibaba-qwen | कोई नहीं | चल सकता है | 0 / 400 |
 | `DeepSeek-V3.1` | sambanova | deepseek | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
 | `Meta-Llama-3.3-70B-Instruct` | sambanova | meta | कोई नहीं | key नहीं (यह स्रोत अभी जुड़ा नहीं) | 0 / 18 |
