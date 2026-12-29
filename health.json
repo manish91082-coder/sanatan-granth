@@ -12,24 +12,22 @@
    "window": "2026-12-24"
   },
   "google_ai_studio:gemma-4-31b-it": {
-   "cooldown_until": "2026-12-28T01:07:37Z",
-   "fails": 2,
+   "fails": 0,
    "last_error": "HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
    "last_error_at": "2026-12-28T00:37:37Z",
-   "last_ok": "2026-11-18T00:11:46Z",
-   "output_tokens": 0,
-   "reason": "overloaded",
+   "last_ok": "2026-12-29T00:40:23Z",
+   "output_tokens": 2013,
    "requests": 3,
-   "window": "2026-12-27"
+   "window": "2026-12-28"
   },
   "groq:openai/gpt-oss-120b": {
    "fails": 0,
    "last_error": "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4524, Requested 4820. Please try again in 10.",
    "last_error_at": "2026-12-28T00:37:37Z",
-   "last_ok": "2026-12-28T01:38:54Z",
-   "output_tokens": 55287,
-   "requests": 67,
-   "window": "2026-12-28"
+   "last_ok": "2026-12-29T00:40:23Z",
+   "output_tokens": 47904,
+   "requests": 44,
+   "window": "2026-12-29"
   },
   "groq:qwen/qwen3.8-27b": {
    "fails": 0,
@@ -61,26 +59,26 @@
    "window": "2026-12-28"
   },
   "ovh:DeepSeek-V4.1-Flash-1017": {
-   "cooldown_until": "2026-12-28T01:48:54Z",
-   "fails": 1,
+   "cooldown_until": "2026-12-29T00:50:23Z",
+   "fails": 2,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-28T01:38:54Z",
+   "last_error_at": "2026-12-29T00:40:23Z",
    "last_ok": "2026-12-28T00:37:37Z",
-   "output_tokens": 15116,
+   "output_tokens": 15806,
    "reason": "rate_limited",
-   "requests": 12,
-   "window": "2026-12-28"
+   "requests": 6,
+   "window": "2026-12-29"
   },
   "ovh:Qwen3.5-397B-A17B": {
-   "cooldown_until": "2026-12-28T01:48:54Z",
-   "fails": 1,
+   "cooldown_until": "2026-12-29T00:50:23Z",
+   "fails": 2,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-28T01:38:54Z",
+   "last_error_at": "2026-12-29T00:40:23Z",
    "last_ok": "2026-12-28T00:37:37Z",
-   "output_tokens": 18018,
+   "output_tokens": 11939,
    "reason": "rate_limited",
-   "requests": 7,
-   "window": "2026-12-28"
+   "requests": 6,
+   "window": "2026-12-29"
   },
   "ovh:Qwen3.8-27B": {
    "fails": 0,
@@ -90,43 +88,43 @@
    "window": "2026-11-17"
   },
   "ovh:gpt-oss-120b": {
-   "cooldown_until": "2026-12-28T01:48:54Z",
-   "fails": 24,
+   "cooldown_until": "2026-12-29T00:50:23Z",
+   "fails": 25,
    "last_error": "HTTP 429: ",
-   "last_error_at": "2026-12-28T01:38:54Z",
+   "last_error_at": "2026-12-29T00:40:23Z",
    "last_ok": "2026-12-19T01:26:05Z",
-   "output_tokens": 2349,
+   "output_tokens": 2098,
    "reason": "rate_limited",
-   "requests": 11,
-   "window": "2026-12-28"
+   "requests": 6,
+   "window": "2026-12-29"
   }
  },
  "providers": {
   "google_ai_studio": {
-   "output_tokens": 0,
+   "output_tokens": 2013,
    "requests": 3,
-   "window": "2026-12-27"
+   "window": "2026-12-28"
   },
   "groq": {
-   "output_tokens": 55287,
-   "requests": 67,
-   "window": "2026-12-28"
+   "output_tokens": 47904,
+   "requests": 44,
+   "window": "2026-12-29"
   },
   "openrouter": {
    "exhausted_until": "2026-11-18T00:05:00Z",
    "output_tokens": 0,
-   "reported_at": "2026-12-28T00:01:25Z",
+   "reported_at": "2026-12-29T00:01:02Z",
    "reported_used": 0,
-   "reported_window": "2026-12-28",
+   "reported_window": "2026-12-29",
    "requests": 3,
    "window": "2026-12-28"
   },
   "ovh": {
-   "output_tokens": 35483,
-   "requests": 30,
-   "window": "2026-12-28"
+   "output_tokens": 29843,
+   "requests": 18,
+   "window": "2026-12-29"
   }
  },
- "updated_at": "2026-12-28T01:38:54Z",
+ "updated_at": "2026-12-29T00:40:23Z",
  "version": 1
 }
