@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "54ee97cf3a18f540",
-  "digest": "737c7b5f7786df49",
+  "digest": "19a09ecca7d6debb",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-29T00:20:44Z"
+  "updated_at": "2026-12-29T00:40:47Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
@@ -166,41 +166,38 @@
   "fails": 0,
   "job_key": "ba6d31d846ca65fcd089aa50d24c30db28a7bbf55781a2107c155a1c91fa6d02",
   "last": {
-   "at": "2026-12-28T01:38:59Z",
-   "batch_id": "isha-e2e.20261228.17",
+   "at": "2026-12-29T00:40:28Z",
+   "batch_id": "isha-e2e.20261229.18",
    "rc": 0,
    "reason": null,
-   "ref": "pr:125",
-   "run": "52199160752",
+   "ref": "pr:126",
+   "run": "52413225169",
    "status": "done",
    "summary": {
-    "agreement_rate": 0.556,
-    "api_calls": 59,
+    "agreement_rate": 0.611,
+    "api_calls": 53,
     "badges": {
-     "C": 10,
-     "D": 8
+     "C": 14,
+     "D": 4
     },
-    "first_pass": 10,
+    "first_pass": 11,
     "models": {
      "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
      "draft_b": "ovh:Qwen3.5-397B-A17B",
-     "draft_c": "groq:openai/gpt-oss-120b",
+     "draft_c": "google_ai_studio:gemma-4-31b-it",
      "judge1": "groq:openai/gpt-oss-120b"
     },
     "pipeline_version": "pilot-e2e-0.8",
-    "resumed": [
-     "draft_a",
-     "draft_b"
-    ],
-    "seconds": 2225.7,
+    "resumed": [],
+    "seconds": 2342.4,
     "segments": 18
    }
   },
-  "last_done": "2026-12-28T01:38:59Z",
+  "last_done": "2026-12-29T00:40:28Z",
   "queued_at": "2026-12-29T00:01:02Z",
   "replans": 0,
   "seq": 18,
-  "status": "queued",
+  "status": "done",
   "step": "pilot_e2e"
  },
  "judge-requal": {
