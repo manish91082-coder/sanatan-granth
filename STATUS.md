@@ -1,6 +1,6 @@
 # स्वार्म की हालत
 
-अपडेट: 29 Dec 2026 06:30 IST (2026-12-29T01:00:52Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
+अपडेट: 29 Dec 2026 07:11 IST (2026-12-29T01:41:02Z). यह मशीन की प्रक्रिया-स्थिति है; कोई त्रुटि-दर या सत्यापन का दावा नहीं।
 
 **लक्ष्य:** P2 pilot: कड़ी को नापना और go/no-go की रिपोर्ट तक पहुँचना (मास्टर योजना §9 P2)। उत्पादन नहीं।
 
@@ -9,7 +9,7 @@
 | काम | step | स्थिति | अगला समय | पिछली बार पूरा | कारण / टिप्पणी |
 |---|---|---|---|---|---|
 | `isha-e2e` | pilot_e2e · daily | पूरा | — | 29 Dec 06:10 IST |  |
-| `judge-requal` | judge_test · weekly | रुका (मॉडल या quota) | 29 Dec 07:08 IST | 19 Dec 06:56 IST | जज-परीक्षा: कड़ी के जज (roster) अभी सब उपलब्ध नहीं |
+| `judge-requal` | judge_test · weekly | चल रहा / कतार में | — | 19 Dec 06:56 IST |  |
 | `gita-1-e2e` | pilot_e2e · once | मालिक की ज़रूरत | — | — | लगातार 3 विफलताएँ |
 | `gita-2-e2e` | pilot_e2e · once | मालिक की ज़रूरत | — | — | लगातार 3 विफलताएँ |
 | `gita-1-e2e-v08` | pilot_e2e · once | मालिक की ज़रूरत | — | — | लगातार 3 विफलताएँ |
@@ -21,7 +21,7 @@
 |---|---|---|---|---|---|
 | `gemini-3.5-flash-lite` | google_ai_studio | google | ड्राफ़्ट + जज | रुका: quality → 01 Jan 06:15 IST | 0 / 300 |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | openrouter | nvidia | ड्राफ़्ट + जज | चल सकता है | 0 / 40 |
-| `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | रुका: gone → 29 Dec 07:08 IST | 0 / 40 |
+| `baidu/ernie-5.5-flash-preview:free` | openrouter | baidu | जज | चल सकता है | 0 / 40 |
 | `openai/gpt-oss-120b` | groq | openai | ड्राफ़्ट + जज | चल सकता है | 44 / 800 |
 | `qwen/qwen3.8-27b` | groq | alibaba-qwen | ड्राफ़्ट | चल सकता है | 0 / 800 |
 | `gemma-4-31b-it` | google_ai_studio | google | ड्राफ़्ट | चल सकता है | 3 / 2000 |
@@ -34,10 +34,13 @@
 
 OpenRouter ने बताया: खाते के आज के मुफ़्त अनुरोध 0 (मालिक की दूसरी keys समेत)।
 
+## इस चक्कर में
+
+- judge-requal: कतार में → judge-requal.20261229.2
+
 ## ध्यान चाहिए
 
 - काम `gita-1-e2e` रुका है: लगातार 3 विफलताएँ. अंतिम चक्कर: blocked:run50449822218
 - काम `gita-2-e2e` रुका है: लगातार 3 विफलताएँ. अंतिम चक्कर: blocked:run50471321917
 - काम `gita-1-e2e-v08` रुका है: लगातार 3 विफलताएँ. अंतिम चक्कर: blocked:run50513517865
 - काम `gita-2-e2e-v08` रुका है: लगातार 3 विफलताएँ. अंतिम चक्कर: blocked:run50544972510
-- मॉडल `openrouter:baidu/ernie-5.5-flash-preview:free` पर `gone`: key या मॉडल की उपलब्धता देखनी होगी
