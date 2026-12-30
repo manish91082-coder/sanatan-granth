@@ -1,10 +1,10 @@
 {
  "_meta": {
   "alert_sha": "ce7468fff7820729",
-  "digest": "a8e47398001ddfb2",
+  "digest": "ea20070f302ed920",
   "foreman_unreachable": 0,
   "roster_version": "0.3",
-  "updated_at": "2026-12-30T00:44:30Z"
+  "updated_at": "2026-12-30T01:04:47Z"
  },
  "gita-1-e2e": {
   "batch_id": "gita-1-e2e.20261219.12",
