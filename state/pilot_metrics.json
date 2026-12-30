@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:40:23Z",
+  "generated_at": "2026-12-30T00:44:04Z",
   "text_id": "isha",
   "unit": "isha",
   "chapters": [
@@ -8,19 +8,19 @@
   "pipeline_version": "pilot-e2e-0.8",
   "mock": false,
   "status": "ok",
-  "batch_id": "isha-e2e.20261229.18",
-  "job_key": "ba6d31d846ca65fcd089aa50d24c30db28a7bbf55781a2107c155a1c91fa6d02",
-  "run": "52413225169",
+  "batch_id": "isha-e2e.20261230.19",
+  "job_key": "0adaa0019460dfba518e1797902e7a0fe8a750e162d85212602208bcbe007334",
+  "run": "52642451254",
   "segments": 18,
   "segments_done": 18,
   "batch_size": 18,
   "silent_omissions": 0,
   "cascade": {
-    "first_pass_agreed": 11,
-    "sent_to_cascade": 7,
-    "agreement_rate": 0.611,
+    "first_pass_agreed": 14,
+    "sent_to_cascade": 4,
+    "agreement_rate": 0.778,
     "judged_in_round1": 18,
-    "agreement_rate_of_judged": 0.611,
+    "agreement_rate_of_judged": 0.778,
     "draft_missing": {
       "a": [],
       "b": []
@@ -28,30 +28,30 @@
     "judge1_missing": [],
     "go_threshold": 0.6,
     "by_path": {
-      "cascade के बाद भी असहमति": 4,
-      "cascade के बाद सहमति": 3,
-      "पहले दौर में सहमति": 11
+      "cascade के बाद भी असहमति": 1,
+      "जूरी अधूरी": 2,
+      "दो जजों ने वही ड्राफ़्ट चुना": 1,
+      "पहले दौर में सहमति": 14
     }
   },
   "badges": {
-    "C": 14,
-    "D": 4
+    "C": 15,
+    "D": 3
   },
   "flags_by_code": {
-    "CONTRADICTED": 4
+    "CONTRADICTED": 1,
+    "JURY_INCOMPLETE": 2
   },
   "judge_stability": {
     "pairs": 18,
     "same_judge_flipped": {
       "model": "groq:openai/gpt-oss-120b",
       "n": 18,
-      "label_match": 0.778,
-      "accept_match": 0.833,
-      "pick_match": 0.5,
+      "label_match": 0.889,
+      "accept_match": 0.944,
+      "pick_match": 0.556,
       "accept_differs": [
-        "isha:7",
-        "isha:10",
-        "isha:2"
+        "isha:18"
       ]
     },
     "other_family_judge": {
@@ -78,33 +78,38 @@
   },
   "empirical_claims_flagged_by_judge": 0,
   "models": {
-    "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
-    "draft_b": "ovh:Qwen3.5-397B-A17B",
-    "draft_c": "google_ai_studio:gemma-4-31b-it",
+    "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+    "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
+    "draft_c": "groq:openai/gpt-oss-120b",
     "judge1": "groq:openai/gpt-oss-120b",
     "judge2": [
-      "groq:openai/gpt-oss-120b"
+      "google_ai_studio:gemini-3.5-flash-lite"
     ],
     "judge_pool": [
-      "ovh:gpt-oss-120b",
       "ovh:Qwen3.5-397B-A17B",
       "ovh:DeepSeek-V4.1-Flash-1017",
-      "groq:openai/gpt-oss-120b"
+      "ovh:gpt-oss-120b",
+      "groq:openai/gpt-oss-120b",
+      "google_ai_studio:gemini-3.5-flash-lite"
     ],
     "tried": {
       "draft_a": [
         {
-          "model": "ovh:DeepSeek-V4.1-Flash-1017",
+          "model": "google_ai_studio:gemini-3.5-flash-lite",
           "drafted": 18
         }
       ],
       "draft_b": [
         {
-          "model": "ovh:Qwen3.5-397B-A17B",
+          "model": "ovh:DeepSeek-V4.1-Flash-1017",
           "drafted": 18
         }
       ],
       "judge1": [
+        {
+          "model": "ovh:Qwen3.5-397B-A17B",
+          "judged": 0
+        },
         {
           "model": "ovh:gpt-oss-120b",
           "judged": 0
@@ -117,28 +122,19 @@
       "judge_probe": [],
       "draft_c": [
         {
-          "model": "google_ai_studio:gemma-4-31b-it",
-          "drafted": 7
+          "model": "groq:openai/gpt-oss-120b",
+          "drafted": 4
         }
       ],
       "judge2": [
-        {
-          "model": "ovh:Qwen3.5-397B-A17B",
-          "judged": 0,
-          "canary": "विफल"
-        },
-        {
-          "model": "groq:openai/gpt-oss-120b",
-          "judged": 6
-        },
         {
           "model": "ovh:DeepSeek-V4.1-Flash-1017",
           "judged": 0,
           "canary": "विफल"
         },
         {
-          "model": "groq:openai/gpt-oss-120b",
-          "judged": 1
+          "model": "google_ai_studio:gemini-3.5-flash-lite",
+          "judged": 2
         }
       ]
     },
@@ -150,9 +146,9 @@
     "no_key": []
   },
   "families": {
-    "draft_a": "deepseek",
-    "draft_b": "alibaba-qwen",
-    "draft_c": "google",
+    "draft_a": "google",
+    "draft_b": "deepseek",
+    "draft_c": "openai",
     "judge1": "openai"
   },
   "swarm": {
@@ -161,36 +157,48 @@
     "roster_version": "0.3",
     "plan": {
       "chosen": {
-        "draft_a": "ovh:DeepSeek-V4.1-Flash-1017",
-        "draft_b": "ovh:Qwen3.5-397B-A17B",
-        "judge": "ovh:gpt-oss-120b",
-        "draft_c": "google_ai_studio:gemma-4-31b-it"
+        "draft_a": "google_ai_studio:gemini-3.5-flash-lite",
+        "draft_b": "ovh:DeepSeek-V4.1-Flash-1017",
+        "judge": "ovh:Qwen3.5-397B-A17B",
+        "draft_c": "groq:openai/gpt-oss-120b"
       },
       "families": {
-        "draft_a": "deepseek",
-        "draft_b": "alibaba-qwen",
-        "judge": "openai",
-        "draft_c": "google"
+        "draft_a": "google",
+        "draft_b": "deepseek",
+        "judge": "alibaba-qwen",
+        "draft_c": "openai"
       },
       "tier_sum": 2,
       "why_not": {
-        "google_ai_studio:gemini-3.5-flash-lite (draft)": "रुका: quality → 2027-01-01T00:45:16Z",
-        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (draft)": "रुका: gone → 2026-12-29T00:09:52Z",
-        "openrouter:baidu/ernie-5.5-flash-preview:free (judge)": "रुका: gone → 2026-12-29T01:38:54Z",
-        "google_ai_studio:gemini-3.5-flash-lite (judge)": "रुका: quality → 2027-01-01T00:45:16Z",
-        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (judge)": "रुका: gone → 2026-12-29T00:09:52Z"
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (draft)": "रुका: gone → 2026-12-30T01:46:24Z",
+        "openrouter:baidu/ernie-5.5-flash-preview:free (judge)": "रुका: gone → 2026-12-30T01:46:24Z",
+        "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free (judge)": "रुका: gone → 2026-12-30T01:46:24Z"
       }
     },
     "judge_canary": {
-      "ovh:gpt-oss-120b": {
+      "ovh:Qwen3.5-397B-A17B": {
         "passed": true,
         "items": 4,
         "answered": 4,
         "caught": 4,
         "need": 3,
         "rules": [
+          "नाम: Pushan→Varuna",
           "निषेध हटाना",
-          "विलोम: immortality→death",
+          "विलोम: all beings→no beings",
+          "विलोम: knowledge→ignorance"
+        ]
+      },
+      "ovh:gpt-oss-120b": {
+        "passed": true,
+        "items": 4,
+        "answered": 4,
+        "caught": 3,
+        "need": 3,
+        "rules": [
+          "नाम: Pushan→Varuna",
+          "निषेध हटाना",
+          "विलोम: all beings→no beings",
           "विलोम: knowledge→ignorance"
         ]
       },
@@ -201,20 +209,9 @@
         "caught": 4,
         "need": 3,
         "rules": [
+          "नाम: Pushan→Varuna",
           "निषेध हटाना",
-          "विलोम: immortality→death",
-          "विलोम: knowledge→ignorance"
-        ]
-      },
-      "ovh:Qwen3.5-397B-A17B": {
-        "passed": false,
-        "items": 4,
-        "answered": 0,
-        "caught": 0,
-        "need": 3,
-        "rules": [
-          "निषेध हटाना",
-          "विलोम: immortality→death",
+          "विलोम: all beings→no beings",
           "विलोम: knowledge→ignorance"
         ]
       },
@@ -225,8 +222,22 @@
         "caught": 0,
         "need": 3,
         "rules": [
+          "नाम: Pushan→Varuna",
           "निषेध हटाना",
-          "विलोम: immortality→death",
+          "विलोम: all beings→no beings",
+          "विलोम: knowledge→ignorance"
+        ]
+      },
+      "google_ai_studio:gemini-3.5-flash-lite": {
+        "passed": true,
+        "items": 4,
+        "answered": 4,
+        "caught": 3,
+        "need": 3,
+        "rules": [
+          "नाम: Pushan→Varuna",
+          "निषेध हटाना",
+          "विलोम: all beings→no beings",
           "विलोम: knowledge→ignorance"
         ]
       }
@@ -236,39 +247,39 @@
       {
         "model": "ovh:DeepSeek-V4.1-Flash-1017",
         "reason": "rate_limited",
-        "until": "2026-12-29T00:50:23Z"
+        "until": "2026-12-30T00:54:04Z"
       },
       {
         "model": "ovh:Qwen3.5-397B-A17B",
         "reason": "rate_limited",
-        "until": "2026-12-29T00:50:23Z"
+        "until": "2026-12-30T00:54:04Z"
       },
       {
         "model": "ovh:gpt-oss-120b",
         "reason": "rate_limited",
-        "until": "2026-12-29T00:50:23Z"
+        "until": "2026-12-30T00:54:04Z"
       }
     ],
     "blocked_until": null,
     "state_dir": true
   },
   "api": {
-    "calls": 53,
+    "calls": 56,
     "retries": 39,
-    "http_429": 29,
-    "prompt_tokens": 30448,
-    "output_tokens": 79760,
-    "paced_s": 328.5,
-    "waited_s": 1525.0,
+    "http_429": 32,
+    "prompt_tokens": 30281,
+    "output_tokens": 63922,
+    "paced_s": 361.6,
+    "waited_s": 1621.0,
     "neurons": 0.0,
     "by_role": {
       "draft_a": {
-        "calls": 1,
-        "retries": 0,
+        "calls": 2,
+        "retries": 1,
         "http_429": 0,
-        "prompt_tokens": 1205,
-        "output_tokens": 15806,
-        "seconds": 113.5,
+        "prompt_tokens": 1052,
+        "output_tokens": 2075,
+        "seconds": 6.43,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -278,122 +289,123 @@
         "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 1151,
-        "output_tokens": 11939,
-        "seconds": 78.2,
+        "prompt_tokens": 1205,
+        "output_tokens": 10756,
+        "seconds": 57.73,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
         "errors": []
       },
       "draft_c": {
-        "calls": 3,
-        "retries": 2,
-        "http_429": 0,
-        "prompt_tokens": 421,
-        "output_tokens": 2013,
-        "seconds": 114.38,
-        "waited_s": 30.0,
-        "paced_s": 0.0,
+        "calls": 2,
+        "retries": 1,
+        "http_429": 1,
+        "prompt_tokens": 430,
+        "output_tokens": 2338,
+        "seconds": 3.42,
+        "waited_s": 12.0,
+        "paced_s": 7.0,
         "neurons": 0.0,
         "errors": []
       },
       "judge1": {
-        "calls": 20,
-        "retries": 16,
-        "http_429": 13,
-        "prompt_tokens": 10551,
-        "output_tokens": 18858,
-        "seconds": 75.97,
-        "waited_s": 532.0,
-        "paced_s": 145.7,
+        "calls": 24,
+        "retries": 20,
+        "http_429": 16,
+        "prompt_tokens": 13033,
+        "output_tokens": 22228,
+        "seconds": 96.27,
+        "waited_s": 1001.0,
+        "paced_s": 219.0,
         "neurons": 0.0,
         "errors": [
           "HTTP 429: ",
-          "JSON parse नहीं हुआ"
+          "HTTP 429: ",
+          "JSON parse नहीं हुआ",
+          "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6680, Requested 4769. Please try again in 25.8675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
         ]
       },
       "judge2": {
-        "calls": 4,
-        "retries": 2,
+        "calls": 1,
+        "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 5269,
-        "output_tokens": 10202,
-        "seconds": 20.41,
+        "prompt_tokens": 838,
+        "output_tokens": 176,
+        "seconds": 0.97,
         "waited_s": 0.0,
-        "paced_s": 17.4,
+        "paced_s": 0.0,
         "neurons": 0.0,
         "errors": []
       },
       "judge_probe": {
-        "calls": 12,
-        "retries": 9,
-        "http_429": 6,
-        "prompt_tokens": 9394,
-        "output_tokens": 16583,
-        "seconds": 58.33,
-        "waited_s": 63.0,
-        "paced_s": 165.4,
+        "calls": 16,
+        "retries": 11,
+        "http_429": 10,
+        "prompt_tokens": 7790,
+        "output_tokens": 14781,
+        "seconds": 66.2,
+        "waited_s": 158.0,
+        "paced_s": 135.6,
         "neurons": 0.0,
         "errors": [
-          "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4383, Requested 4318. Please try again in 5.257499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6697, Requested 3784. Please try again in 18.6075s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
         ]
       },
       "judge_canary": {
-        "calls": 12,
-        "retries": 10,
-        "http_429": 10,
-        "prompt_tokens": 2457,
-        "output_tokens": 4359,
-        "seconds": 27.66,
-        "waited_s": 900.0,
+        "calls": 10,
+        "retries": 6,
+        "http_429": 5,
+        "prompt_tokens": 5933,
+        "output_tokens": 11568,
+        "seconds": 111.01,
+        "waited_s": 450.0,
         "paced_s": 0.0,
         "neurons": 0.0,
         "errors": [
-          "HTTP 429: ",
           "HTTP 429: "
         ]
       }
     }
   },
-  "seconds_total": 2342.4,
+  "seconds_total": 2325.1,
   "stages": [
     {
       "agent": "source_witness",
       "stage": "गवाह से पाठ लाना",
-      "started": "2026-12-29T00:01:20Z",
+      "started": "2026-12-30T00:05:19Z",
       "status": "ok",
-      "duration_s": 0.36
+      "duration_s": 0.38
     },
     {
       "agent": "aligner",
       "stage": "ID और गिनती (गवाह के चिह्नों से)",
-      "started": "2026-12-29T00:01:21Z",
+      "started": "2026-12-30T00:05:19Z",
       "status": "ok",
       "duration_s": 0.0
     },
     {
       "agent": "foreman_code",
       "stage": "मॉडलों की सूचियाँ",
-      "started": "2026-12-29T00:01:21Z",
+      "started": "2026-12-30T00:05:19Z",
       "status": "ok",
       "duration_s": 0.0
     },
     {
       "agent": "draft_a",
-      "stage": "ड्राफ़्ट A · DeepSeek-V4.1-Flash-1017",
-      "started": "2026-12-29T00:01:21Z",
+      "stage": "ड्राफ़्ट A · gemini-3.5-flash-lite",
+      "started": "2026-12-30T00:05:19Z",
       "status": "ok",
-      "model": "ovh/DeepSeek-V4.1-Flash-1017",
-      "family": "deepseek",
-      "duration_s": 113.5,
+      "model": "google_ai_studio/gemini-3.5-flash-lite",
+      "family": "google",
+      "duration_s": 6.44,
       "usage": {
-        "calls": 1,
-        "retries": 0,
+        "calls": 2,
+        "retries": 1,
         "http_429": 0,
-        "prompt_tokens": 1205,
-        "output_tokens": 15806,
-        "seconds": 113.5,
+        "prompt_tokens": 1052,
+        "output_tokens": 2075,
+        "seconds": 6.43,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -402,19 +414,19 @@
     },
     {
       "agent": "draft_b",
-      "stage": "ड्राफ़्ट B · Qwen3.5-397B-A17B",
-      "started": "2026-12-29T00:03:14Z",
+      "stage": "ड्राफ़्ट B · DeepSeek-V4.1-Flash-1017",
+      "started": "2026-12-30T00:05:26Z",
       "status": "ok",
-      "model": "ovh/Qwen3.5-397B-A17B",
-      "family": "alibaba-qwen",
-      "duration_s": 78.2,
+      "model": "ovh/DeepSeek-V4.1-Flash-1017",
+      "family": "deepseek",
+      "duration_s": 57.73,
       "usage": {
         "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 1151,
-        "output_tokens": 11939,
-        "seconds": 78.2,
+        "prompt_tokens": 1205,
+        "output_tokens": 10756,
+        "seconds": 57.73,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -423,19 +435,63 @@
     },
     {
       "agent": "judge_canary",
-      "stage": "जज की चलती जाँच · gpt-oss-120b",
-      "started": "2026-12-29T00:04:32Z",
+      "stage": "जज की चलती जाँच · Qwen3.5-397B-A17B",
+      "started": "2026-12-30T00:06:24Z",
       "status": "ok",
-      "model": "ovh/gpt-oss-120b",
-      "family": "openai",
-      "duration_s": 16.99,
+      "model": "ovh/Qwen3.5-397B-A17B",
+      "family": "alibaba-qwen",
+      "duration_s": 61.44,
       "usage": {
         "calls": 1,
         "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 1211,
-        "output_tokens": 2098,
-        "seconds": 16.99,
+        "prompt_tokens": 1376,
+        "output_tokens": 6031,
+        "seconds": 61.44,
+        "waited_s": 0.0,
+        "paced_s": 0.0,
+        "neurons": 0.0,
+        "errors": []
+      }
+    },
+    {
+      "agent": "judge",
+      "stage": "जज, पहला दौर · Qwen3.5-397B-A17B",
+      "started": "2026-12-30T00:07:25Z",
+      "status": "ok",
+      "model": "ovh/Qwen3.5-397B-A17B",
+      "family": "alibaba-qwen",
+      "duration_s": 454.76,
+      "usage": {
+        "calls": 5,
+        "retries": 5,
+        "http_429": 5,
+        "prompt_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 4.76,
+        "waited_s": 450.0,
+        "paced_s": 0.0,
+        "neurons": 0.0,
+        "errors": [
+          "HTTP 429: "
+        ]
+      }
+    },
+    {
+      "agent": "judge_canary",
+      "stage": "जज की चलती जाँच · gpt-oss-120b",
+      "started": "2026-12-30T00:15:00Z",
+      "status": "ok",
+      "model": "ovh/gpt-oss-120b",
+      "family": "openai",
+      "duration_s": 39.42,
+      "usage": {
+        "calls": 2,
+        "retries": 0,
+        "http_429": 0,
+        "prompt_tokens": 2694,
+        "output_tokens": 8129,
+        "seconds": 100.86,
         "waited_s": 0.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -445,174 +501,18 @@
     {
       "agent": "judge",
       "stage": "जज, पहला दौर · gpt-oss-120b",
-      "started": "2026-12-29T00:04:49Z",
+      "started": "2026-12-30T00:15:39Z",
       "status": "ok",
       "model": "ovh/gpt-oss-120b",
       "family": "openai",
-      "duration_s": 469.24,
+      "duration_s": 455.41,
       "usage": {
-        "calls": 5,
-        "retries": 5,
-        "http_429": 5,
-        "prompt_tokens": 0,
-        "output_tokens": 0,
-        "seconds": 19.23,
-        "waited_s": 450.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": [
-          "HTTP 429: "
-        ]
-      }
-    },
-    {
-      "agent": "judge_canary",
-      "stage": "जज की चलती जाँच · openai/gpt-oss-120b",
-      "started": "2026-12-29T00:12:39Z",
-      "status": "ok",
-      "model": "groq/openai/gpt-oss-120b",
-      "family": "openai",
-      "duration_s": 3.24,
-      "usage": {
-        "calls": 2,
-        "retries": 0,
-        "http_429": 0,
-        "prompt_tokens": 2457,
-        "output_tokens": 4359,
-        "seconds": 20.23,
-        "waited_s": 0.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
-    {
-      "agent": "judge",
-      "stage": "जज, पहला दौर · openai/gpt-oss-120b",
-      "started": "2026-12-29T00:12:42Z",
-      "status": "ok",
-      "model": "groq/openai/gpt-oss-120b",
-      "family": "openai",
-      "duration_s": 284.41,
-      "usage": {
-        "calls": 20,
-        "retries": 16,
-        "http_429": 13,
-        "prompt_tokens": 10551,
-        "output_tokens": 18858,
-        "seconds": 75.97,
-        "waited_s": 532.0,
-        "paced_s": 145.7,
-        "neurons": 0.0,
-        "errors": [
-          "HTTP 429: ",
-          "JSON parse नहीं हुआ"
-        ]
-      }
-    },
-    {
-      "agent": "judge_probe",
-      "stage": "स्थिरता: वही जज, उलटा क्रम",
-      "started": "2026-12-29T00:17:26Z",
-      "status": "ok",
-      "model": "groq/openai/gpt-oss-120b",
-      "family": "openai",
-      "duration_s": 286.71,
-      "usage": {
-        "calls": 12,
-        "retries": 9,
-        "http_429": 6,
-        "prompt_tokens": 9394,
-        "output_tokens": 16583,
-        "seconds": 58.33,
-        "waited_s": 63.0,
-        "paced_s": 165.4,
-        "neurons": 0.0,
-        "errors": [
-          "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4383, Requested 4318. Please try again in 5.257499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
-        ]
-      }
-    },
-    {
-      "agent": "draft_c",
-      "stage": "ड्राफ़्ट C (केवल असहमति वाले) · gemma-4-31b-it",
-      "started": "2026-12-29T00:22:13Z",
-      "status": "ok",
-      "model": "google_ai_studio/gemma-4-31b-it",
-      "family": "google",
-      "duration_s": 144.38,
-      "usage": {
-        "calls": 3,
-        "retries": 2,
-        "http_429": 0,
-        "prompt_tokens": 421,
-        "output_tokens": 2013,
-        "seconds": 114.38,
-        "waited_s": 30.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
-    {
-      "agent": "judge_canary",
-      "stage": "जज की चलती जाँच · Qwen3.5-397B-A17B",
-      "started": "2026-12-29T00:24:37Z",
-      "status": "ok",
-      "model": "ovh/Qwen3.5-397B-A17B",
-      "family": "alibaba-qwen",
-      "duration_s": 453.29,
-      "usage": {
-        "calls": 7,
-        "retries": 5,
-        "http_429": 5,
-        "prompt_tokens": 2457,
-        "output_tokens": 4359,
-        "seconds": 23.52,
-        "waited_s": 450.0,
-        "paced_s": 0.0,
-        "neurons": 0.0,
-        "errors": [
-          "HTTP 429: "
-        ]
-      }
-    },
-    {
-      "agent": "judge",
-      "stage": "जज, दूसरा दौर (deepseek बनाम google; पहले-दौर का परिवार भी) · openai/gpt-oss-120b",
-      "started": "2026-12-29T00:32:11Z",
-      "status": "ok",
-      "model": "groq/openai/gpt-oss-120b",
-      "family": "openai",
-      "duration_s": 35.97,
-      "usage": {
-        "calls": 3,
-        "retries": 2,
-        "http_429": 0,
-        "prompt_tokens": 4602,
-        "output_tokens": 8942,
-        "seconds": 18.59,
-        "waited_s": 0.0,
-        "paced_s": 17.4,
-        "neurons": 0.0,
-        "errors": []
-      }
-    },
-    {
-      "agent": "judge_canary",
-      "stage": "जज की चलती जाँच · DeepSeek-V4.1-Flash-1017",
-      "started": "2026-12-29T00:32:47Z",
-      "status": "ok",
-      "model": "ovh/DeepSeek-V4.1-Flash-1017",
-      "family": "deepseek",
-      "duration_s": 454.14,
-      "usage": {
-        "calls": 12,
+        "calls": 10,
         "retries": 10,
         "http_429": 10,
-        "prompt_tokens": 2457,
-        "output_tokens": 4359,
-        "seconds": 27.66,
+        "prompt_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 10.16,
         "waited_s": 900.0,
         "paced_s": 0.0,
         "neurons": 0.0,
@@ -623,22 +523,159 @@
       }
     },
     {
-      "agent": "judge",
-      "stage": "जज, दूसरा दौर (alibaba-qwen बनाम google; पहले-दौर का परिवार भी) · openai/gpt-oss-120b",
-      "started": "2026-12-29T00:40:21Z",
+      "agent": "judge_canary",
+      "stage": "जज की चलती जाँच · openai/gpt-oss-120b",
+      "started": "2026-12-30T00:23:15Z",
       "status": "ok",
       "model": "groq/openai/gpt-oss-120b",
       "family": "openai",
-      "duration_s": 1.82,
+      "duration_s": 4.34,
       "usage": {
-        "calls": 4,
-        "retries": 2,
+        "calls": 3,
+        "retries": 0,
         "http_429": 0,
-        "prompt_tokens": 5269,
-        "output_tokens": 10202,
-        "seconds": 20.41,
+        "prompt_tokens": 4047,
+        "output_tokens": 10980,
+        "seconds": 105.2,
         "waited_s": 0.0,
-        "paced_s": 17.4,
+        "paced_s": 0.0,
+        "neurons": 0.0,
+        "errors": []
+      }
+    },
+    {
+      "agent": "judge",
+      "stage": "जज, पहला दौर · openai/gpt-oss-120b",
+      "started": "2026-12-30T00:23:19Z",
+      "status": "ok",
+      "model": "groq/openai/gpt-oss-120b",
+      "family": "openai",
+      "duration_s": 406.1,
+      "usage": {
+        "calls": 24,
+        "retries": 20,
+        "http_429": 16,
+        "prompt_tokens": 13033,
+        "output_tokens": 22228,
+        "seconds": 96.27,
+        "waited_s": 1001.0,
+        "paced_s": 219.0,
+        "neurons": 0.0,
+        "errors": [
+          "HTTP 429: ",
+          "HTTP 429: ",
+          "JSON parse नहीं हुआ",
+          "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6680, Requested 4769. Please try again in 25.8675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        ]
+      }
+    },
+    {
+      "agent": "judge_probe",
+      "stage": "स्थिरता: वही जज, उलटा क्रम",
+      "started": "2026-12-30T00:30:05Z",
+      "status": "ok",
+      "model": "groq/openai/gpt-oss-120b",
+      "family": "openai",
+      "duration_s": 359.8,
+      "usage": {
+        "calls": 16,
+        "retries": 11,
+        "http_429": 10,
+        "prompt_tokens": 7790,
+        "output_tokens": 14781,
+        "seconds": 66.2,
+        "waited_s": 158.0,
+        "paced_s": 135.6,
+        "neurons": 0.0,
+        "errors": [
+          "HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `<org>` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6697, Requested 3784. Please try again in 18.6075s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        ]
+      }
+    },
+    {
+      "agent": "draft_c",
+      "stage": "ड्राफ़्ट C (केवल असहमति वाले) · openai/gpt-oss-120b",
+      "started": "2026-12-30T00:36:05Z",
+      "status": "ok",
+      "model": "groq/openai/gpt-oss-120b",
+      "family": "openai",
+      "duration_s": 22.47,
+      "usage": {
+        "calls": 2,
+        "retries": 1,
+        "http_429": 1,
+        "prompt_tokens": 430,
+        "output_tokens": 2338,
+        "seconds": 3.42,
+        "waited_s": 12.0,
+        "paced_s": 7.0,
+        "neurons": 0.0,
+        "errors": []
+      }
+    },
+    {
+      "agent": "judge_canary",
+      "stage": "जज की चलती जाँच · DeepSeek-V4.1-Flash-1017",
+      "started": "2026-12-30T00:36:27Z",
+      "status": "ok",
+      "model": "ovh/DeepSeek-V4.1-Flash-1017",
+      "family": "deepseek",
+      "duration_s": 453.5,
+      "usage": {
+        "calls": 8,
+        "retries": 5,
+        "http_429": 5,
+        "prompt_tokens": 4047,
+        "output_tokens": 10980,
+        "seconds": 108.7,
+        "waited_s": 450.0,
+        "paced_s": 0.0,
+        "neurons": 0.0,
+        "errors": [
+          "HTTP 429: "
+        ]
+      }
+    },
+    {
+      "agent": "judge_canary",
+      "stage": "जज की चलती जाँच · gemini-3.5-flash-lite",
+      "started": "2026-12-30T00:44:01Z",
+      "status": "ok",
+      "model": "google_ai_studio/gemini-3.5-flash-lite",
+      "family": "google",
+      "duration_s": 2.31,
+      "usage": {
+        "calls": 10,
+        "retries": 6,
+        "http_429": 5,
+        "prompt_tokens": 5933,
+        "output_tokens": 11568,
+        "seconds": 111.01,
+        "waited_s": 450.0,
+        "paced_s": 0.0,
+        "neurons": 0.0,
+        "errors": [
+          "HTTP 429: "
+        ]
+      }
+    },
+    {
+      "agent": "judge",
+      "stage": "जज, दूसरा दौर (deepseek बनाम openai) · gemini-3.5-flash-lite",
+      "started": "2026-12-30T00:44:03Z",
+      "status": "ok",
+      "model": "google_ai_studio/gemini-3.5-flash-lite",
+      "family": "google",
+      "duration_s": 0.97,
+      "usage": {
+        "calls": 1,
+        "retries": 0,
+        "http_429": 0,
+        "prompt_tokens": 838,
+        "output_tokens": 176,
+        "seconds": 0.97,
+        "waited_s": 0.0,
+        "paced_s": 0.0,
         "neurons": 0.0,
         "errors": []
       }
@@ -646,16 +683,16 @@
     {
       "agent": "hard_checks",
       "stage": "पक्की जाँचें D2/D3/D6/D7/D8",
-      "started": "2026-12-29T00:40:23Z",
+      "started": "2026-12-30T00:44:04Z",
       "status": "ok",
       "duration_s": 0.01
     },
     {
       "agent": "export_prep",
       "stage": "परतों का पेड़ + R-जाँचें",
-      "started": "2026-12-29T00:40:23Z",
+      "started": "2026-12-30T00:44:04Z",
       "status": "ok",
-      "duration_s": 0.08
+      "duration_s": 0.07
     }
   ],
   "gates": {
