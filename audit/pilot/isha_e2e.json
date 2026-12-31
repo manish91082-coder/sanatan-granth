@@ -3,12 +3,12 @@
     "label": "AI-मसौदा · मानव-समीक्षा नहीं",
     "ai_generated": true,
     "pipeline_version": "pilot-e2e-0.8",
-    "generated_at": "2026-12-30T00:44:04Z",
+    "generated_at": "2026-12-31T00:41:19Z",
     "licence": "LicenseRef-sanatan-granth-draft",
     "note": "पूरा संस्कृत पाठ इस फ़ाइल में नहीं है; केवल उसका hash (जज के प्रमाण में एक-दो शब्द आ सकते हैं)। अनुवाद परीक्षण के हैं।",
     "mock": false,
-    "run": "52642451254",
-    "job_key": "0adaa0019460dfba518e1797902e7a0fe8a750e162d85212602208bcbe007334"
+    "run": "52867133358",
+    "job_key": "b4cce7bee60eecdd5ee70e8d8681517cebf0b1291e0e289fe5c387f6fb95f4b6"
   },
   "segments": [
     {
@@ -20,8 +20,8 @@
       "judge1": {
         "a_label": "MINOR",
         "b_label": "MINOR",
-        "a_evidence": "vasyaṁ=clothed (misrendered)",
-        "b_evidence": "vasyaṁ=inhabited (misrendered)",
+        "a_evidence": "इदँ सर्वं rendered as 'all whatsoever moves on the earth' adds restriction",
+        "b_evidence": "इदँ सर्वं rendered as 'whatever moves in the moving world' adds restriction",
         "agree": true,
         "pick": "B",
         "has_empirical_claim": false
@@ -30,8 +30,8 @@
       "print_coverage": 0.7838,
       "final_model": "DeepSeek-V4.1-Flash-1017",
       "final_family": "deepseek",
-      "en": "Om. All this, whatever moves in the moving world, is to be inhabited by the Lord. By that renunciation enjoy; do not covet anyone's wealth.",
-      "hi": "ओम्। जो कुछ इस गतिशील जगत् में जगत् है, वह सब ईश्वर से आवासित है। उस त्याग से भोग कर; किसी के धन की लालसा मत कर।"
+      "en": "Om. All this, whatever moves in the moving world, is enveloped by the Lord. Enjoy through renunciation; do not covet anyone's wealth.",
+      "hi": "ॐ। यह सब, इस चलते हुए जगत् में जो कुछ चलता-फिरता है, ईश्वर से आवृत है। उस त्याग से भोग करो; किसी के धन की लालसा मत करो।"
     },
     {
       "id": "isha:2",
@@ -42,8 +42,8 @@
       "judge1": {
         "a_label": "MINOR",
         "b_label": "MINOR",
-        "a_evidence": "evam tvayi nānyatheto'sti rendered as ‘in you’ (awk)",
-        "b_evidence": "evam tvayi rendered as ‘in you’ (awk)",
+        "a_evidence": "कुर्वन्नेवेह कर्माणि rendered as 'Doing indeed works here' misstates 'performing actions'",
+        "b_evidence": "कुर्वन्नेवेह कर्माणि rendered as 'Doing actions here' still vague but retains meaning",
         "agree": true,
         "pick": "B",
         "has_empirical_claim": false
@@ -52,8 +52,8 @@
       "print_coverage": 0.9155,
       "final_model": "DeepSeek-V4.1-Flash-1017",
       "final_family": "deepseek",
-      "en": "Doing actions here itself, one should wish to live a hundred years. Thus it is in you; there is no other way than this. Action does not cling to man.",
-      "hi": "यहाँ कर्म करते हुए ही सौ वर्ष जीने की इच्छा करे। इस प्रकार तुम में है; इससे अन्यथा नहीं। कर्म मनुष्य से लिप्त नहीं होता।"
+      "en": "Doing actions here, one should wish to live a hundred years. Thus it is in you, not otherwise; there is no other than this. Action does not cling to the man.",
+      "hi": "यहाँ कर्म करते हुए ही सौ वर्ष जीने की इच्छा करे। तुम्हारे विषय में ऐसा ही है, इससे अन्यथा नहीं; इससे भिन्न कुछ नहीं है। कर्म मनुष्य से लिप्त नहीं होता।"
     },
     {
       "id": "isha:3",
@@ -74,32 +74,38 @@
       "print_coverage": 0.7571,
       "final_model": "DeepSeek-V4.1-Flash-1017",
       "final_family": "deepseek",
-      "en": "Those worlds are named Asurya, covered by blind darkness. Those people who are killers of the self go to them after departing.",
-      "hi": "वे लोक असुर्य नाम के हैं, अंधे तम से ढके हुए हैं। जो लोग आत्मघाती हैं, वे मरकर उन्हें प्राप्त होते हैं।"
+      "en": "Those worlds, named Asurya, are covered by blind darkness. Those people who are killers of the Self go to them after death.",
+      "hi": "वे लोक, जिनका नाम असुर्य है, अंधेरे तम से ढके हैं। जो लोग आत्म-हन्ता हैं, वे मरने के बाद उन्हीं को प्राप्त होते हैं।"
     },
     {
       "id": "isha:4",
       "sa_sha256": "6bb545081f906a4494b0924ea64bc19a47af82e70c39c6005b86394fd511b2e1",
-      "badge": "D",
-      "flags": [
-        "JURY_INCOMPLETE"
-      ],
-      "path": "जूरी अधूरी",
+      "badge": "C",
+      "flags": [],
+      "path": "cascade के बाद सहमति",
       "judge1": {
-        "a_label": "CONTRADICTED",
-        "b_label": "CONTRADICTED",
-        "a_evidence": "अनेज (unborn) rendered as 'unmoving'",
-        "b_evidence": "अनेज (unborn) rendered as 'unmoving'",
+        "a_label": "MINOR",
+        "b_label": "OK",
+        "a_evidence": "Running, it overtakes others that stand – reverses original standing/overtaking relation",
+        "b_evidence": "",
+        "agree": false,
+        "pick": "B",
+        "has_empirical_claim": false
+      },
+      "judge2": {
+        "a_label": "OK",
+        "b_label": "OK",
+        "a_evidence": "",
+        "b_evidence": "",
         "agree": true,
         "pick": "A",
         "has_empirical_claim": false
       },
-      "judge2": null,
       "print_coverage": 0.6774,
-      "final_model": "gemini-3.5-flash-lite",
-      "final_family": "google",
-      "en": "Unmoving, one, swifter than the mind; the gods did not reach it, running ahead. It, standing, outstrips others running. In it Matarisvan places water.",
-      "hi": "वह एक, बिना हिले-डुले, मन से भी तीव्र गति वाला है। देवता इसे नहीं पहुँच सके, यह पहले ही पहुँच गया था। यह स्थित रहता हुआ ही दौड़ने वाले अन्य लोगों को लाँघ जाता है। उसमें मातरिश्वा जल (क्रियाशीलता) स्थापित करता है।"
+      "final_model": "DeepSeek-V4.1-Flash-1017",
+      "final_family": "deepseek",
+      "en": "One, unmoving, swifter than the mind; the gods did not reach it; it went before them. Standing, it outruns others who run. In it Matarishvan places the waters.",
+      "hi": "एक अचल, मन से भी अधिक वेगवान्; देवता इसे प्राप्त नहीं कर सके; यह उनसे पहले दौड़ गया। खड़ा रहते हुए भी यह दौड़ने वाले अन्यों को पार कर जाता है। उसमें मातरिश्वा जलों को स्थापित करता है।"
     },
     {
       "id": "isha:5",
@@ -120,32 +126,30 @@
       "print_coverage": 0.8154,
       "final_model": "gemini-3.5-flash-lite",
       "final_family": "google",
-      "en": "That moves, that does not move; that is far, that is near. That is inside of all this, and that is outside of all this.",
-      "hi": "वह चलता है, वह नहीं चलता; वह दूर है, वह समीप है। वह इस सब के भीतर है, और वह इस सब के बाहर है।"
+      "en": "That moves, that moves not. That is far, that is near. That is inside of all this, and that is outside of all this.",
+      "hi": "वह चलता है, वह नहीं चलता है। वह दूर है, वह पास है। वह इस सबके भीतर है, और वह इस सबके बाहर है।"
     },
     {
       "id": "isha:6",
       "sa_sha256": "0484d1408b38bcbc0f6c8204022d4a2d23ec836fad2298690f51081437eb2796",
-      "badge": "D",
-      "flags": [
-        "JURY_INCOMPLETE"
-      ],
-      "path": "जूरी अधूरी",
+      "badge": "C",
+      "flags": [],
+      "path": "पहले दौर में सहमति",
       "judge1": {
-        "a_label": "OK",
-        "b_label": "CONTRADICTED",
-        "a_evidence": "",
-        "b_evidence": "विजुगुप्सते (does not hide) rendered as 'abhor'",
-        "agree": false,
-        "pick": "A",
+        "a_label": "MINOR",
+        "b_label": "OK",
+        "a_evidence": "self alone misreads 'in the Self' and awkward 'does not shrink from that'",
+        "b_evidence": "",
+        "agree": true,
+        "pick": "B",
         "has_empirical_claim": false
       },
       "judge2": null,
       "print_coverage": 0.9143,
-      "final_model": "gemini-3.5-flash-lite",
-      "final_family": "google",
-      "en": "And he who sees all beings in the self alone, and the self in all beings, then he does not shrink away from it.",
-      "hi": "और जो व्यक्ति सभी भूतों को अपनी आत्मा में ही देखता है और सभी भूतों में अपनी आत्मा को देखता है, वह इसके कारण (किसी से) घृणा नहीं करता।"
+      "final_model": "DeepSeek-V4.1-Flash-1017",
+      "final_family": "deepseek",
+      "en": "But whoever sees all beings in the Self itself, and the Self in all beings, thereafter does not abhor.",
+      "hi": "परन्तु जो सभी भूतों को आत्मा में ही देखता है, और सभी भूतों में आत्मा को, वह उसके बाद घृणा नहीं करता।"
     },
     {
       "id": "isha:7",
@@ -166,8 +170,8 @@
       "print_coverage": 0.8676,
       "final_model": "gemini-3.5-flash-lite",
       "final_family": "google",
-      "en": "In whom all beings have become the self alone for the knower, what delusion is there, what sorrow, for one who sees oneness?",
-      "hi": "जिस अवस्था में जानने वाले के लिए सभी भूत आत्मा ही हो गए हैं, उस एकत्व को देखने वाले के लिए वहाँ कौन सा मोह और कौन सा शोक है?"
+      "en": "In whom all beings have become the self alone of the knower, then what delusion, what sorrow, of one seeing oneness?",
+      "hi": "जिसमें सब भूत जानने वाले की आत्मा ही हो गए हैं, उस एकत्व को देखने वाले को वहाँ कौन सा मोह और कौन सा शोक है?"
     },
     {
       "id": "isha:8",
@@ -176,9 +180,9 @@
       "flags": [],
       "path": "पहले दौर में सहमति",
       "judge1": {
-        "a_label": "OK",
+        "a_label": "MINOR",
         "b_label": "OK",
-        "a_evidence": "",
+        "a_evidence": "पर्यगाः rendered as \"compassed\"",
         "b_evidence": "",
         "agree": true,
         "pick": "B",
@@ -188,8 +192,8 @@
       "print_coverage": 0.8246,
       "final_model": "DeepSeek-V4.1-Flash-1017",
       "final_family": "deepseek",
-      "en": "He pervaded—the bright, bodiless, woundless, sinewless, pure, unpierced by evil. The seer, the wise, the all-pervading, the self-existent, arranged objects according to their true nature for eternal years.",
-      "hi": "उसने व्याप्त किया—दीप्त, शरीररहित, व्रणरहित, स्नायुरहित, शुद्ध, पाप से अविद्ध। वह कवि, मनीषी, सर्वव्यापी, स्वयंभू, यथार्थतः अर्थों को शाश्वत वर्षों के लिए व्यवस्थित किया।"
+      "en": "He pervaded—bright, bodiless, unscarred, sinewless, pure, unpierced by evil. The seer, the thinker, the all-pervading, self-born, arranged things according to their true nature for eternal years.",
+      "hi": "उसने सबको व्याप्त किया—दीप्त, शरीररहित, व्रणरहित, स्नायुरहित, शुद्ध, पाप से अविद्ध। वह कवि, मनीषी, सर्वव्यापी, स्वयम्भू, यथार्थतः अर्थों को शाश्वत वर्षों के लिए व्यवस्थित करता है।"
     },
     {
       "id": "isha:9",
@@ -210,30 +214,40 @@
       "print_coverage": 0.8814,
       "final_model": "gemini-3.5-flash-lite",
       "final_family": "google",
-      "en": "Into blind darkness enter those who worship unknowledge. Into greater darkness than that, as it were, they who are devoted to knowledge.",
-      "hi": "वे अंधेरे (अंधे तम) में प्रवेश करते हैं जो अविद्या की उपासना करते हैं। उससे भी अधिक अंधकार में वे मानो प्रवेश करते हैं जो विद्या में रत हैं।"
+      "en": "Into blind darkness enter they who worship avidya (ignorance). Into darkness greater than that as it were, they who are devoted to vidya (knowledge).",
+      "hi": "अंधे अंधकार में वे प्रवेश करते हैं जो अविद्या की उपासना करते हैं। उससे अधिक अंधकार में मानो वे हैं जो विद्या में रत हैं।"
     },
     {
       "id": "isha:10",
       "sa_sha256": "f3d68ac9b1e2df49c0d747c10e00c516d245fca6927b237434062480848f31a9",
-      "badge": "C",
-      "flags": [],
-      "path": "पहले दौर में सहमति",
+      "badge": "D",
+      "flags": [
+        "CONTRADICTED"
+      ],
+      "path": "cascade के बाद भी असहमति",
       "judge1": {
-        "a_label": "OK",
-        "b_label": "OK",
-        "a_evidence": "",
-        "b_evidence": "",
+        "a_label": "CONTRADICTED",
+        "b_label": "CONTRADICTED",
+        "a_evidence": "ye naḥ tad vichakṣire rendered as \"who explained\"",
+        "b_evidence": "ye naḥ tad vichakṣire rendered as \"who explained\"",
         "agree": true,
+        "pick": "B",
+        "has_empirical_claim": false
+      },
+      "judge2": {
+        "a_label": "OK",
+        "b_label": "CONTRADICTED",
+        "a_evidence": "",
+        "b_evidence": "B's English 'Other indeed said' mistranslates othert, and B's Hindi mixes English and Sanskrit awkwardly.",
+        "agree": false,
         "pick": "A",
         "has_empirical_claim": false
       },
-      "judge2": null,
       "print_coverage": 0.971,
-      "final_model": "gemini-3.5-flash-lite",
-      "final_family": "google",
-      "en": "They say that the result of knowledge is different, and they say that the result of ignorance is different. Thus have we heard from the wise who have explained that to us.",
-      "hi": "विद्या से अन्य ही फल होता है ऐसा कहते हैं और अविद्या से अन्य ही फल होता है ऐसा कहते हैं। ऐसा हमने उन धीर पुरुषों से सुना है जिन्होंने हमारे लिए उसकी व्याख्या की थी।"
+      "final_model": "DeepSeek-V4.1-Flash-1017",
+      "final_family": "deepseek",
+      "en": "They say one thing by knowledge, another by ignorance. Thus we have heard from the wise who explained that to us.",
+      "hi": "विद्या से एक और कहा जाता है, अविद्या से दूसरा—ऐसा हमने उन धीरों से सुना है जिन्होंने हमें वह समझाया।"
     },
     {
       "id": "isha:11",
@@ -254,8 +268,8 @@
       "print_coverage": 0.8056,
       "final_model": "gemini-3.5-flash-lite",
       "final_family": "google",
-      "en": "Knowledge and unknowledge, he who knows both together, crossing death by unknowledge, attains immortality by knowledge.",
-      "hi": "विद्या और अविद्या—जो इन दोनों को एकसाथ जानता है, वह अविद्या से मृत्यु को पार करके विद्या से अमृतत्व को प्राप्त करता है।"
+      "en": "Vidya and avidya too, he who knows both together, by avidya crossing death, by vidya attains immortality.",
+      "hi": "विद्या को और अविद्या को भी जो इन दोनों को एकसाथ जानता है, वह अविद्या से मृत्यु को पार करके विद्या से अमृतत्व का उपभोग करता है."
     },
     {
       "id": "isha:12",
@@ -276,30 +290,40 @@
       "print_coverage": 0.9661,
       "final_model": "gemini-3.5-flash-lite",
       "final_family": "google",
-      "en": "Into blind darkness enter those who worship non-becoming. Into greater darkness than that, as it were, they who are devoted to becoming.",
-      "hi": "वे अंधेरे तम में प्रवेश करते हैं जो असम्भूति (प्रकृति/विनाश) की उपासना करते हैं। उससे भी अधिक अंधकार में वे मानो प्रवेश करते हैं जो असम्भूति (उत्पत्ति) में रत हैं।"
+      "en": "Into blind darkness enter they who worship non-becoming. Into darkness greater than that as it were, they who are devoted to becoming.",
+      "hi": "अंधे अंधकार में वे प्रवेश करते हैं जो असम्भूति (विनाश/प्रकृति) की उपासना करते हैं। उससे अधिक अंधकार में मानो वे हैं जो सम्भूति (उत्पत्ति) में रत हैं।"
     },
     {
       "id": "isha:13",
       "sa_sha256": "246e62f0bc5919e1ad7c79ab040eb4af20de8beb1566d7ccd3d54292ef267565",
-      "badge": "C",
-      "flags": [],
-      "path": "पहले दौर में सहमति",
+      "badge": "D",
+      "flags": [
+        "CONTRADICTED"
+      ],
+      "path": "cascade के बाद भी असहमति",
       "judge1": {
-        "a_label": "MINOR",
-        "b_label": "MINOR",
-        "a_evidence": "इति शुश्रुम ... rendered as 'explained' instead of 'heard'",
-        "b_evidence": "इति शुश्रुम ... rendered as 'explained' instead of 'heard'",
+        "a_label": "CONTRADICTED",
+        "b_label": "CONTRADICTED",
+        "a_evidence": "नस्तद्विचचक्षिरे rendered as 'who have explained' (should be 'who have not seen')",
+        "b_evidence": "नस्तद्विचचक्षिरे rendered as 'who explained' (should be 'who have not seen')",
+        "agree": true,
+        "pick": "A",
+        "has_empirical_claim": false
+      },
+      "judge2": {
+        "a_label": "CONTRADICTED",
+        "b_label": "CONTRADICTED",
+        "a_evidence": "नस्तद्विचचक्षिरे rendered as 'who have explained'",
+        "b_evidence": "नस्तद्विचचक्षिरे rendered as 'who declared'",
         "agree": true,
         "pick": "B",
         "has_empirical_claim": false
       },
-      "judge2": null,
       "print_coverage": 1.0,
-      "final_model": "DeepSeek-V4.1-Flash-1017",
-      "final_family": "deepseek",
-      "en": "They say one thing from becoming, another from non-becoming. Thus we have heard from the wise who explained that to us.",
-      "hi": "सम्भव से अन्य कहते हैं, असम्भव से अन्य कहते हैं। ऐसा हमने उन धीरों से सुना है जिन्होंने हमें वह समझाया।"
+      "final_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "final_family": "nvidia",
+      "en": "Other indeed said from existence, other said from non-existence. Thus we heard of the wise who declared that to us.",
+      "hi": "अन्य एव सम्भव से कहा, अन्य असम्भव से कहा । इस प्रकार हमने धीरों के वचन सुने जिन्होंने वह हमें कहा ।"
     },
     {
       "id": "isha:14",
@@ -320,8 +344,8 @@
       "print_coverage": 0.8429,
       "final_model": "DeepSeek-V4.1-Flash-1017",
       "final_family": "deepseek",
-      "en": "Whoever knows both becoming and destruction together, by destruction crosses death, by becoming attains immortality.",
-      "hi": "जो सम्भूति और विनाश दोनों को साथ जानता है, वह विनाश से मृत्यु को पार करके सम्भूति से अमृत को प्राप्त होता है।"
+      "en": "Whoever knows both becoming and destruction together—by destruction crossing over death, by becoming he attains immortality.",
+      "hi": "जो सम्भूति और विनाश दोनों को साथ-साथ जानता है, वह विनाश से मृत्यु को पार करके सम्भूति से अमृत को प्राप्त करता है।"
     },
     {
       "id": "isha:15",
@@ -342,38 +366,38 @@
       "print_coverage": 0.9412,
       "final_model": "DeepSeek-V4.1-Flash-1017",
       "final_family": "deepseek",
-      "en": "The face of truth is covered by a golden vessel. O Pushan, uncover it for the sake of truth and dharma, for seeing.",
-      "hi": "सत्य का मुख स्वर्ण के पात्र से ढका है। हे पूषन्, उसे सत्य-धर्म के लिए, देखने के लिए खोल।"
+      "en": "The face of truth is covered by a golden vessel. O Pushan, uncover it, for truth and righteousness, for seeing.",
+      "hi": "सत्य का मुख स्वर्ण के पात्र से ढका है। हे पूषन्, उसे खोल, सत्य और धर्म के लिए, दर्शन के लिए।"
     },
     {
       "id": "isha:16",
       "sa_sha256": "5a3a56847df1b668c915024c526826bc80155e27f6182177a8df444532e89075",
       "badge": "C",
       "flags": [],
-      "path": "दो जजों ने वही ड्राफ़्ट चुना",
+      "path": "cascade के बाद सहमति",
       "judge1": {
         "a_label": "CONTRADICTED",
-        "b_label": "OK",
-        "a_evidence": "व्यूह rendered as 'हटाओ' (remove) instead of spread",
-        "b_evidence": "",
+        "b_label": "MINOR",
+        "a_evidence": "\"रश्मियों को हटाओ\" contradicts \"व्यूह ... समूह\" (arrange/gather rays)",
+        "b_evidence": "\"एकमात्र ऋषि\" misrenders \"एकर्षे\" (sole charioteer)",
         "agree": false,
         "pick": "B",
         "has_empirical_claim": false
       },
       "judge2": {
         "a_label": "OK",
-        "b_label": "CONTRADICTED",
+        "b_label": "MINOR",
         "a_evidence": "",
-        "b_evidence": "'ekarshe' mistranslated as 'single attraction'; 'vyuha' mistranslated as 'array' without imperative verb sense.",
-        "agree": false,
+        "b_evidence": "A leaves 'व्यूह' and 'समूह' untranslated in the Hindi text.",
+        "agree": true,
         "pick": "A",
         "has_empirical_claim": false
       },
       "print_coverage": 0.9091,
       "final_model": "DeepSeek-V4.1-Flash-1017",
       "final_family": "deepseek",
-      "en": "O Pushan, O single seer, O Yama, O Surya, O son of Prajapati, spread out the rays, gather the light. Whatever is your most auspicious form, that I see. That Purusha there—I am he.",
-      "hi": "हे पूषन्, हे एकर्षि, हे यम, हे सूर्य, हे प्राजापत्य, किरणों को फैला, तेज को समेट। तेरा जो अत्यंत कल्याणकारी रूप है, वह मैं देखता हूँ। वह जो वहाँ पुरुष है, वह मैं हूँ।"
+      "en": "O Pushan, O sole seer, O Yama, O Surya, O son of Prajapati, spread out the rays, gather up the radiance. Whatever form of yours is most auspicious, that I see. That person yonder—that I am.",
+      "hi": "हे पूषन्, हे एकमात्र ऋषि, हे यम, हे सूर्य, हे प्राजापत्य, किरणों को फैला, तेज को समेट। तेरा जो रूप सबसे कल्याणकारी है, उसे मैं देखता हूँ। जो वहाँ वह पुरुष है, वह मैं हूँ।"
     },
     {
       "id": "isha:17",
@@ -384,28 +408,28 @@
       ],
       "path": "cascade के बाद भी असहमति",
       "judge1": {
+        "a_label": "MINOR",
+        "b_label": "CONTRADICTED",
+        "a_evidence": "अनिलम् rendered as “breath”",
+        "b_evidence": "वायुर् अनिलम् rendered as “Vayu into the wind”",
+        "agree": false,
+        "pick": "A",
+        "has_empirical_claim": false
+      },
+      "judge2": {
         "a_label": "CONTRADICTED",
         "b_label": "OK",
-        "a_evidence": "वायुरनिलम् अमृतम् rendered as 'The breath is to the immortal wind' misstates subject",
+        "a_evidence": "क्रतो rendered as 'Will'",
         "b_evidence": "",
         "agree": false,
         "pick": "B",
         "has_empirical_claim": false
       },
-      "judge2": {
-        "a_label": "CONTRADICTED",
-        "b_label": "MINOR",
-        "a_evidence": "'Vayur anilam amrtam' mistranslated as 'Vayu go into the immortal air'.",
-        "b_evidence": "Hindi leaves 'krato' and 'krtam' untranslated in B, while English translates them well.",
-        "agree": false,
-        "pick": "B",
-        "has_empirical_claim": false
-      },
       "print_coverage": 0.7576,
-      "final_model": "openai/gpt-oss-120b",
-      "final_family": "openai",
-      "en": "Wind, air, immortal, now this burnt body. Om, remember the deed, remember the act, remember the deed, remember the act.",
-      "hi": "वायु, अनिल, अमृत, अब यह भस्मांत शरीर। ॐ, क्रतो को स्मर, कृतँ को स्मर, क्रतो को स्मर, कृतँ को स्मर।"
+      "final_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "final_family": "nvidia",
+      "en": "Air, wind, immortal, then this body ending in ashes. Om, remember the ritual, remember the done, remember the ritual, remember the done, remember the ritual, remember the done.",
+      "hi": "वायु, अनिल, अमृत, फिर यह शरीर भस्मान्त है । ॐ, क्रतो स्मर करो, कृतं स्मर करो, क्रतो स्मर करो, कृतं स्मर करो, क्रतो स्मर करो, कृतं स्मर करो ।"
     },
     {
       "id": "isha:18",
@@ -414,20 +438,20 @@
       "flags": [],
       "path": "पहले दौर में सहमति",
       "judge1": {
-        "a_label": "OK",
-        "b_label": "OK",
-        "a_evidence": "",
-        "b_evidence": "",
+        "a_label": "MINOR",
+        "b_label": "MINOR",
+        "a_evidence": "विश्वानि rendered as 'all valid ways' (should be 'worlds')",
+        "b_evidence": "विश्वानि rendered as 'all the ways' (should be 'worlds')",
         "agree": true,
-        "pick": "A",
+        "pick": "B",
         "has_empirical_claim": false
       },
       "judge2": null,
       "print_coverage": 0.3333,
-      "final_model": "gemini-3.5-flash-lite",
-      "final_family": "google",
-      "en": "O Agni, lead us by the good path to wealth, O god, knowing all the ways. Remove from us the crooked sin; we offer to you the most abundant word of salutation.",
-      "hi": "हे अग्ने! हमें धन के लिए अच्छे मार्ग से ले चल, हे देव! आप सभी कर्मों (ज्ञान) को जानने वाले हैं। हमारे कुटिल पाप को दूर कीजिए। हम आपको बहुत-बहुत नमस्कारोक्ति अर्पित करते हैं।"
+      "final_model": "DeepSeek-V4.1-Flash-1017",
+      "final_family": "deepseek",
+      "en": "O Agni, lead us by a good path to wealth, O god, knowing all the ways. Remove from us the crooked sin. May we offer you the most abundant salutation.",
+      "hi": "हे अग्ने, हमें सुपथ से धन की ओर ले चल, हे देव, सभी मार्गों को जानने वाले। हमसे कुटिल पाप को दूर कर। हम तुझे सर्वाधिक नमस्कार-वाणी अर्पित करें।"
     }
   ]
 }
